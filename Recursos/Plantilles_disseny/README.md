@@ -19,6 +19,7 @@ Fitxers llestos per usar a l'aula. **Convenció de capes** per a la làser xTool
 | `rajola_exemple_SA3.svg` | SA3 | Exemple resolt de rajola (nom + estrella) |
 | `mostra_connectors_SA3.svg` | SA3 | **Mostra de connectors** (70×68 mm): 2 cupons amb osca + 4 connectors de kerf 0,0 / 0,1 / 0,2 / 0,3 mm |
 | `connectors_SA3.svg` | SA3 | Full de 24 connectors en corbatí (kerf 0,15 mm) |
+| `connector_1_SA3.dxf` · `connector_1_SA3.svg` | SA3 | **Un sol connector** (kerf 0,15 mm): 15,3 × 15,1 mm, cintura 10,3 mm. Per duplicar-lo a xTool i comprovar-ne les mides |
 | `generador_motius_SA3.py` | SA3 | Generador del **banc de motius**: 26 siluetes de 56 mm (carpeta `motius_SA3/`) + `motius_SA3_galeria.svg`. Ús i idees: `Recursos/Banc_motius_SA3.md` |
 | `rusc_esquema_SA3.svg` | SA3 | Esquema del rusc de 24 rajoles amb els connectors (per mirar, no per tallar) |
 | `mostra_encaix_kerf_SA3.svg` | SA3 | **Mostra d'encaix + regle de kerf** (90×35 mm): 5 ranures de 2,6–3,4 mm per trobar el gruix real i mesurar el kerf abans de fabricar |
