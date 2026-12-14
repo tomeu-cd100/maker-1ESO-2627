@@ -1,50 +1,71 @@
 # Exemple resolt (model per a l'alumnat) — SA6
 
-> **Nota docent:** model d'un repte amb **impacte social** (disseny centrat en l'usuari). Posa
-> el focus en l'**empatia** i en la **prova amb l'usuari**, no només en el producte.
+> **Nota docent:** model d'un repte **en equip** per a un usuari real, amb les tres novetats de
+> la SA6: **requisits amb números** (full de proves), **contracte d'interfície** validat amb una
+> proveta i un **mecanisme**. Posa el focus en la prova amb l'usuari i en l'impacte demostrat.
 
 ---
 
-## 🔑 Exemple de producte: engruixidor de llapis "Bona Lletra"
+## 🔑 Exemple de producte: el calendari giratori de P5
 
 <figure style="margin:1.2rem 0;text-align:center">
-  <img src="Recursos/imatges/exemple_SA6_agafador.svg" alt="Engruixidor de llapis ergonòmic imprès en 3D: cos bombat amb relleus antilliscants i un forat central a mida del llapis, amb un llapis travessant-lo." style="width:100%;max-width:520px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.6rem">
-  <figcaption style="font-size:.9rem;color:var(--ink-soft);margin-top:.4rem">Un engruixidor de llapis per a un <strong>usuari real</strong> (un nen de 6 anys): <strong>forat Ø 8,5 mm</strong> (8 mm + tolerància!) i <strong>cos ergonòmic</strong> amb relleus perquè no rellisqui. Provat i millorat amb l'usuari.</figcaption>
+  <img src="Recursos/imatges/sa6_exemple_calendari.svg" alt="Calendari giratori de quatre peces: una base quadrada, una roda blava amb els dies de la setmana que gira sobre un pern, una fletxa que marca el dia i un penjador; al costat, el contracte d'interfície amb les mides." style="width:100%;max-width:620px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.6rem">
+  <figcaption style="font-size:.9rem;color:var(--ink-soft);margin-top:.4rem">Quatre peces, quatre persones i un <strong>mecanisme</strong> (🌱 gir amb pern). Les peces encaixen perquè tots han seguit el <strong>contracte</strong>.</figcaption>
 </figure>
 
 **Per què és un bon producte (🌟):**
 
-- Pensat per a un **usuari concret**: un company de 1r de primària que agafa malament el llapis.
-- El forat (8 mm) es va ajustar al **diàmetre real** del llapis després de provar-ho.
-- Resol el problema de manera **senzilla i útil** → impacte real.
+- És per a un **usuari real**: la mestra de P5 i els seus alumnes. Cada matí, un nen gira la roda
+  i marca el dia.
+- Els **requisits porten números** i s'han provat amb els nens.
+- Cada membre ha fet **la seva peça sol**. Les peces han encaixat el dia d'integració perquè
+  tothom ha seguit el **contracte v2**.
+- L'**impacte es demostra**: abans de la millora, 4 de 5 nens giraven la roda; després, 5 de 5.
 
 ---
 
 ## 📝 Exemple de fitxa d'equip (emplenada)
-- **Usuari:** germà petit d'una companya, 6 anys.
-- **Necessitat:** li costa subjectar el llapis i es cansa.
-- **Requisits:** còmode, lleuger, forat a mida del llapis, sense parts que punxin.
-- **Idees:** (1) triangular (2) cilíndric amb relleus (3) amb forma d'animal → triem la **2**
-  perquè és fàcil d'agafar i d'imprimir.
 
-- **Rols:** disseny (Èric), impressió (Lia), proves amb l'usuari (Jana), documentació (Nil).
+**Usuari:** la Marta, mestra de P5, i els seus alumnes (5 anys).
+**Mecanisme:** 🌱 gir amb pern (la roda dels dies).
+**Peces:** ① base (Lia) · ② roda (Èric) · ③ fletxa amb clip (Jana) · ④ penjador (Nil).
+
+### 📋 Full de proves
+
+| # | Requisit (amb número) | Prova | Amb l'usuari | Després de la millora |
+|---|---|---|:---:|:---:|
+| 1 | Un nen de 5 anys la fa girar **amb un dit** | 5 nens ho proven: passa si ho fan tots 5 | ✘ 4 de 5 | ✔ 5 de 5 |
+| 2 | Es llegeix des de **2 metres** | La Marta ho llegeix des de la seva taula | ✔ | ✔ |
+| 3 | Aguanta **20 girs** sense que la roda surti | Girem 20 vegades | ✔ | ✔ |
+| R | Cap peça fa menys de **30 mm** (no s'han de poder empassar) | Ho mesurem amb el peu de rei | ✔ | ✔ |
+
+### 📐 Contracte d'interfície
+
+| Unió | Tipus | Peça A | Peça B | Mida | Tolerància | Proveta | v2 | Integració |
+|---|---|---|---|---|---|:---:|---|:---:|
+| base ↔ roda | gir amb pern | base (Lia) | roda (Èric) | pern Ø 8,0 | base 8,2 (fix) · roda 8,4 (gira) | ✘ la roda frega | roda **8,6** | ✔ |
+| roda ↔ fletxa | clip | roda: vora de 3 mm (Èric) | fletxa (Jana) | vora 3,0 | clip obert a 3,2 | ✔ | = | ✔ |
+| base ↔ penjador | ranura | base (Lia) | penjador (Nil) | 3,0 | ranura 3,4 | ✔ | = | ✔ |
 
 ---
 
 ## 📔 Exemple d'entrada al diari (ben feta)
-> **Sessió 4:** vam portar la primera versió al germà de la Jana. El llapis fa 8 mm i havíem
-> fet el forat de 8 mm exactes → no entrava (imprès, el forat queda una mica més estret). El
-> vam refer a **8,5 mm** (la **tolerància** que vam aprendre a la SA5!) i la segona li va anar
-> bé; deia que era "tou d'agafar". *Què ha dit l'usuari?* que rellisca una mica. *Què canviem?*
-> afegir uns **relleus** perquè no llisqui. **Evidència:** [foto de l'usuari provant-lo].
+> **Sessió 2:** a la proveta, la roda fregava amb el forat de 8,4 mm. Vam canviar el contracte a
+> **8,6 mm** i ho vam dir a tot l'equip. **Sessió 4:** el dia d'integració, les 3 unions van
+> encaixar a la primera! Amb els nens de P5, un no podia fer girar la roda amb un dit (4 de 5:
+> ✘). *Què ha passat?* La roda era llisa i el dit rellisca. *Què canviem?* Hi afegim 10 relleus
+> d'1 mm a la vora. **Sessió 5:** amb la roda nova, 5 de 5 ✔. **Evidència:** [foto de la
+> proveta, foto del full de proves i vídeo d'un nen girant la roda].
 
-**Per què és bona:** mostra el cicle de **prova amb l'usuari → feedback → millora**, que és
-l'essència del disseny centrat en les persones, i aplica la **tolerància** (forat una mica més
-gran que la mida real perquè encaixi) sense haver-ho de refer dos cops.
+**Per què és bona:** fa servir els números del contracte i del full de proves, explica el cicle
+**prova → què ha passat → què canviem → torna a provar**, i demostra l'impacte amb un abans i
+un després.
 
 ---
 
 ## ⚠️ Contraexemple
-- Dissenyar sense pensar en qui ho farà servir → solució "bonica" però inútil.
-- No provar-ho amb l'usuari real → no saps si funciona.
-- Quedar-se a la primera versió encara que no vagi bé.
+- Requisits sense número («ha de ser fàcil») → al final no es pot dir si funciona.
+- Cadascú fa el seu encaix «a ull», sense contracte → el dia d'integració res no encaixa.
+- Saltar-se la proveta → si una unió falla, cal tornar a imprimir totes les peces.
+- Un mecanisme que no fa res útil (una tapa que no tapa res) → no millora la solució.
+- No tornar a provar després de la millora → l'impacte és una opinió, no un fet.

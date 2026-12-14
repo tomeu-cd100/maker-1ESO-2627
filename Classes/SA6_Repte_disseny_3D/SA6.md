@@ -7,7 +7,7 @@
 | **Trimestre** | 2n — **Producte final de trimestre** |
 | **Temporització** | 5 sessions de 2 h (setmanes 21–25) |
 | **Eix** | Repte de disseny 3D amb impacte (resolució de problema real) |
-| **Producte final** | Solució impresa en 3D a un repte real (ajuda tècnica, joc, peça per a la comunitat) |
+| **Producte final** | Solució impresa en 3D, de diverses peces i **amb un mecanisme**, a un repte real (ajuda tècnica, joc, peça per a la comunitat), validada amb un **full de proves** |
 
 ---
 
@@ -23,6 +23,24 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 > – Una **peça per millorar el centre** (porta-cartells, organitzador, senyalística).»
 
 (Inspirat en projectes com el disseny d'un joc d'escacs en 3D.)
+
+**Per què augmenta la dificultat (2026-12-14).** La SA6 és el cim del T2 i recull el que s'ha
+après a la SA4 (encaixos: el pern i el connector) i a la SA5 (la tolerància trobada amb una
+prova). Abans, «encaixar» depenia que l'equip mirés les peces junts a la pantalla, i «funciona»
+era una opinió de l'usuari. Ara hi ha tres canvis:
+
+1. **Requisits amb números.** Cada requisit porta un número i una prova (passa / no passa) en un
+   **full de proves**. Es prova amb l'usuari a la S4 i es torna a provar després de la millora:
+   l'impacte de la Fira es presenta amb números (abans i després).
+2. **Contracte d'interfície.** Cada membre dissenya la seva peça **sol**, sense veure les dels
+   altres. Les unions segueixen un contracte escrit (tipus d'unió, mida, tolerància, qui fa cada
+   costat). Una **proveta** (només les unions, < 10 min i < 5 g per equip) el valida a la S2. A la
+   S4, el **dia d'integració** diu si encaixen a la primera.
+3. **Un mecanisme obligatori per equip**, d'un catàleg amb nivells: 🌱 gir amb pern (forat =
+   pern + 0,4) · 🙂 clip a pressió (llengüeta de 2 × 15 mm, dent d'1 mm) · 💪 lliscament (guia en
+   cua d'oronella, 0,3-0,4 mm d'aire per costat) · 🌟 frontissa (nusos amb 0,4 mm d'aire i un tros
+   de filament d'1,75 mm com a eix, forat de 2,0 mm). Il·lustració:
+   `Recursos/imatges/sa6_mecanismes.svg` (generador `generador_imatges_SA6.py`).
 
 ## 🎯 Pregunta guia
 > «Com dissenyo una solució 3D que ajudi de veritat algú?»
@@ -40,19 +58,21 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 
 **Sabré que ho he aconseguit si… (criteris d'èxit)**
 
-- [ ] Hem escrit **≥3 requisits i ≥1 restricció** que surten de parlar amb (o observar)
-  l'usuari, no inventats.
+- [ ] Hem escrit **≥3 requisits amb número i ≥1 restricció** que surten de parlar amb (o
+  observar) l'usuari, cadascun amb la seva **prova** al full de proves.
 
 - [ ] Cada peça s'imprimeix en **menys d'1 h i amb menys de 40 g** (ho diu Bambu Studio) i
   hem repartit les peces al calendari d'impressió.
 
-- [ ] La solució funciona: **cada peça fa la seva funció** i, si n'hi ha més d'una, encaixen
-  entre elles (una solució bona d'una sola peça també compleix — no afegiu peces per afegir-ne).
-- [ ] Hem provat amb l'usuari i hem aplicat **almenys una millora** a partir del que ens ha dit.
+- [ ] Hem escrit el **contracte d'interfície**, l'hem validat amb la **proveta** i les peces
+  **encaixen** el dia d'integració.
+- [ ] La solució té un **mecanisme** que funciona (10 de 10 vegades).
+- [ ] Hem passat el **full de proves** amb l'usuari, hem aplicat **almenys una millora** i l'hem
+  tornat a provar (abans / després).
 - [ ] Hem comunicat l'impacte de la solució.
 
 ## 🔑 Vocabulari clau (word wall)
-`empatia` · `disseny centrat en l'usuari` · `requisit` · `assemblatge` · `iteració` · `impacte`
+`empatia` · `disseny centrat en l'usuari` · `requisit mesurable` · `full de proves` · `interfície` · `contracte d'interfície` · `proveta` · `integració` · `mecanisme` · `assemblatge` · `iteració` · `impacte`
 
 ## 2. Competències específiques i criteris avaluats
 
@@ -73,6 +93,9 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 ## 3. Sabers
 - Disseny centrat en l'usuari (empatia, requisits).
 - Modelatge 3D de diverses peces; conjunts i col·leccions (p. ex. peces d'un joc).
+- Interfícies entre peces (contracte, tolerància, proveta) i mecanismes senzills (gir, clip,
+  lliscament, frontissa).
+- Requisits mesurables i proves de validació (passa / no passa).
 - Gestió de projecte i de la cua d'impressió en equip.
 - Comunicació i defensa del projecte.
 
@@ -87,12 +110,13 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 | Pràctica | Fitxer | Sessió |
 |----------|--------|:------:|
 | 1 · Tria el repte i l'usuari | `Practica_1_Tria_repte_i_usuari.md` | S1 |
-| 2 · Entrevista i requisits | `Practica_2_Entrevista_i_requisits.md` | S1 |
-| 3 · Idees, peces i mida comuna | `Practica_3_Idea_peces_i_mida_comuna.md` | S1 |
-| 4 · La meva peça: v1 i v2 | `Practica_4_La_meva_peca_v1_v2.md` | S2 |
-| 5 · Imprimim en equip | `Practica_5_Imprimim_en_equip.md` | S3 |
-| 6 · Munta i prova amb l'usuari | `Practica_6_Munta_i_prova_amb_usuari.md` | S4 |
-| 7 · Millora i Fira del T2 (producte) | `Practica_7_Millora_i_Fira.md` | S5 |
+| 2 · Requisits amb números | `Practica_2_Requisits_amb_numeros.md` | S1 |
+| 3 · Peces, contracte i mecanisme | `Practica_3_Peces_contracte_i_mecanisme.md` | S1 |
+| 4 · La proveta | `Practica_4_La_proveta.md` | S2 |
+| 5 · La meva peça: v1 i v2 | `Practica_5_La_meva_peca_v1_v2.md` | S2 |
+| 6 · Imprimim en equip | `Practica_6_Imprimim_en_equip.md` | S3 |
+| 7 · Integra i prova amb l'usuari | `Practica_7_Integra_i_prova_amb_usuari.md` | S4 |
+| 8 · Millora i Fira del T2 (producte) | `Practica_8_Millora_i_Fira.md` | S5 |
 
 > 🔁 **En desdoblament:** la seqüència està escrita en lineal (2 h); el repartiment real per
 > estacions (qui fa què a cada torn de 50', dia a dia) és al `00_Diari_de_classe_docent.md`,
@@ -100,26 +124,28 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 
 ### Sessió 1 — Triar repte i empatitzar (2 h)
 1. **Catàleg de reptes (20')**: presentació d'opcions; cada equip en tria un.
-2. **Empatia i requisits (50')**: qui ho farà servir? què necessita? requisits i restriccions
-   (miniguió d'entrevista de la fitxa).
+2. **Empatia i requisits amb números (50')**: entrevista (miniguió de la fitxa), mides i
+   **requisits mesurables**, cadascun amb la seva prova al **full de proves**.
 
-3. **Idear i planificar (40')**: idees, elecció, repartiment de peces i rols, calendari d'impressió.
+3. **Idear, mecanisme i contracte (40')**: 3 idees puntuades per requisit, **mecanisme** del
+   catàleg (🌱🙂💪🌟), repartiment de peces i **contracte d'interfície** (cada unió: tipus, mida,
+   tolerància, qui fa cada costat).
 4. **Diari (10')**.
 
-> ⏸️ **Mínim d'avui**: **usuari triat + ≥3 requisits escrits** (sortits de parlar-hi o
-> observar-lo, no inventats) i les peces repartides. Sense usuari i requisits, el disseny de la
+> ⏸️ **Mínim d'avui**: **usuari triat + ≥3 requisits amb número i prova** (sortits de parlar-hi
+> o observar-lo, no inventats), mecanisme triat, peces repartides i **contracte** escrit. Sense usuari i requisits, el disseny de la
 > sessió 2 no té on ancorar-se.
 
-### Sessió 2 — Disseny (2 h)
-1. **Modelatge en equip (100')**: cada membre modela una part; coordinació de mides comunes i
-   dels **límits per peça** (< 1 h, < 40 g, sense suports si és possible). **Abans de repartir
-   les peces**, l'equip acorda i escriu a la fitxa la **mida comuna** que fa que tot encaixi
-   (p. ex. «tots els encaixos Ø 8,5 mm») — sense aquest número acordat, quatre peces perfectes
-   no fan un conjunt.
-
-2. **Revisió conjunta (20')**: encaixos, mides, imprimibilitat amb el checklist (com a SA5);
-   cada membre fa la **versió 2** de la seva peça i anota al diari què hi ha canviat (CA1.4).
-   Validació del docent.
+### Sessió 2 — Proveta i disseny (2 h)
+1. **La proveta (25')**: cada membre modela **només el tros de la seva peça que toca una unió**
+   amb les mides exactes del contracte; l'operador/a ho ajunta en una proveta d'equip (< 10 min,
+   < 5 g). **Docent:** totes les provetes en una placa durant la sessió; es proven abans d'acabar
+   (o a l'inici de la S3) i l'equip escriu el **contracte v2**.
+2. **Modelatge per membre (75')**: cadascú la seva peça, **sense veure les dels altres**, amb els
+   números del contracte v2 i els límits per peça (< 1 h, < 40 g, sense suports).
+3. **Revisió del contracte (20')**: el 📏 de mesures de l'equip comprova els números de les
+   unions de cada peça (no si és bonica); cada membre fa la **v2** i anota al diari què hi ha
+   canviat (CA1.4). Validació del docent.
 
 > ⏸️ **Mínim d'avui**: cada membre té **la seva peça imprimible** (dins els límits) i les mides
 > comunes acordades — l'optimització fina pot esperar; sense el mínim, l'equip no entra a la
@@ -140,8 +166,10 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 > queda sense peça per a la prova amb l'usuari de la sessió 4.
 
 ### Sessió 4 — Muntatge, proves i iteració (2 h)
-1. **Postprocés i muntatge (60')**.
-2. **Proves amb l'usuari (40')**: provar la solució; recollir *feedback*; iterar.
+1. **Postprocés i dia d'integració (60')**: muntar sense cola i apuntar cada unió del contracte
+   (✔ encaixa a la primera / ✘ per què); el mecanisme, 10 vegades.
+2. **Full de proves amb l'usuari (40')**: cada requisit, ✔ o ✘ amb el número obtingut; triar la
+   millora que faci passar un requisit.
    > 🅱️ **Pla B si l'usuari no pot venir a classe:** feu la prova **delegada** entre la S3 i la
    > S4 (algú de l'equip li ensenya i grava un **àudio/vídeo/foto** del que diu — és evidència
    > vàlida), o proveu-ho amb un **usuari-proxy** amb les mateixes mides/necessitat. La
@@ -153,7 +181,10 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 > pols a la Fira.
 
 ### Sessió 5 — 🎪 Fira de mostres del T2 (2 h)
-1. **Fira de solucions (60')**: cada equip presenta el repte, la solució i l'impacte —
+0. **Abans de la Fira:** cada equip torna a fer la prova que no passava amb la peça millorada
+   (abans / després).
+1. **Fira de solucions (60')**: cada equip presenta el repte, la solució i l'impacte **amb
+   números** (el full de proves, abans i després) —
    **oberta a les famílies** (segona Fira trimestral; si l'usuari real pot venir, presentar
    davant seu és l'evidència d'impacte més potent).
 
@@ -173,9 +204,11 @@ Solució 3D funcional al repte triat + evidència de proves amb l'usuari + prese
 > 📌 Adaptacions completes (per barrera i per màquina) i la fila d'aquesta SA:
 > `Programació didàctica/DUA_adaptacions_SA.md`.
 
-- Catàleg de reptes amb nivells de dificultat.
+- Catàleg de reptes amb nivells de dificultat i catàleg de mecanismes amb nivells (🌱 gir amb pern
+  → 🌟 frontissa): l'equip tria el que pot assumir.
 - Rols diferenciats segons fortaleses; peces de complexitat variable dins el mateix projecte.
-- Bastides de disseny i de laminat reutilitzades de la SA5.
+- Bastides de disseny i de laminat reutilitzades de la SA5; el contracte i el full de proves
+  tenen plantilla a la fitxa i un exemple complet a `Exemple_resolt.md`.
 
 ## 7. Recursos i materials
 - 🎬 Càpsula «Inspira't»: **Dissenyar és escoltar (dissenyadores industrials i usuari real)** — guió de 5 minuts a `Recursos/Capsules_inspirat.md` §SA6.
@@ -207,9 +240,9 @@ la persona destinatària.
 
 | Evidència (sessió d'on surt) | Instrument | Qui avalua | Criteris |
 |------------------------------|-----------|------------|----------|
-| **Solució 3D funcional** per a l'usuari (S3-S4) | `Rubrica_SA6.md` **completa** + `Avaluació/Rubrica_producte_final.md` | Docents | CA2.2, CA2.3, CA3.2, CA3.3 |
+| **Solució 3D funcional** per a l'usuari, amb mecanisme, contracte complert i integració (S2-S4) | `Rubrica_SA6.md` **completa** + `Avaluació/Rubrica_producte_final.md` | Docents | CA2.2, CA2.3, CA3.2, CA3.3 |
 | **Empatia i requisits** centrats en l'usuari (S1) | Files CA1.x de la rúbrica + fitxa d'equip | Docents | CA1.1-1.3 |
-| **Prova amb l'usuari real i iteració** (S4) | Fila «Impressió i iteració» + evidència al portafoli (què va dir, què vam canviar) | Docents + **usuari** | CA1.4, TA |
+| **Prova amb l'usuari real i iteració** (S4-S5) | Fila «Impressió i iteració» + **full de proves** abans i després de la millora | Docents + **usuari** | CA1.4, TA |
 | **Contribució individual** (taula «Peça/Responsable» + v2 de cada peça) | Fila específica de la rúbrica + diari | Docents | CA5.1, CA5.2 |
 | **Presentació de l'impacte** (S5, amb famílies presents) | Fila CA5.3 de la rúbrica | Docents + companys + públic | CA5.3 |
 | **Coavaluació d'equip** (S5, amb calibratge previ si és la 1a del T2) | `Avaluació/Autoavaluacio_coavaluacio.md` | Equip | CA5.1 (contrast) |

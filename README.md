@@ -35,7 +35,7 @@ STEAM i maker, currículum de Catalunya (Decret 175/2022, LOMLOE).
 | SA3 | Projecte làser: la meva identitat | 1 | Projecte làser | Rusc de rajoles hexagonals ⭐T1 |
 | SA4 | Del 2D al 3D | 2 | Tinkercad | Medalló 3D per al rusc |
 | SA5 | Modelatge 3D funcional | 2 | 3D + impressió | Objecte per a tu, amb encaix |
-| SA6 | Repte de disseny 3D | 2 | Repte 3D | Solució a un problema ⭐T2 |
+| SA6 | Repte de disseny 3D | 2 | Repte 3D | Solució amb mecanisme per a un usuari real ⭐T2 |
 | SA7 | Captura el món en 360 | 3 | Càmera 360 | Tour virtual |
 | SA8 | Explorem la Realitat Virtual | 3 | VR / CoSpaces | Escena VR |
 | SA9 | Projecte final Aula Maker | 3 | Integrador | Estand a la Fira ⭐curs |

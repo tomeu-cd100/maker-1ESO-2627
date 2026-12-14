@@ -37,13 +37,14 @@ _DADES = [
     (5, "S2", "Practica_6_A_la_cua.md", "Cua"),
     (5, "S3", "Practica_7_Fitxa_tecnica_i_errors.md", "Errors"),
     (5, "S4", "Practica_8_Postproces_i_prova.md", "Prova"),
-    (6, "S1", "Practica_1_Tria_repte_i_usuari.md", "Repte"),
-    (6, "S1", "Practica_2_Entrevista_i_requisits.md", "Usuari"),
-    (6, "S1", "Practica_3_Idea_peces_i_mida_comuna.md", "Peces"),
-    (6, "S2", "Practica_4_La_meva_peca_v1_v2.md", "La meva"),
-    (6, "S3", "Practica_5_Imprimim_en_equip.md", "Impressió"),
-    (6, "S4", "Practica_6_Munta_i_prova_amb_usuari.md", "Prova"),
-    (6, "S5", "Practica_7_Millora_i_Fira.md", "Fira"),
+    (6, "S1", "Practica_1_Tria_repte_i_usuari.md", "Usuari"),
+    (6, "S1", "Practica_2_Requisits_amb_numeros.md", "Requisits"),
+    (6, "S1", "Practica_3_Peces_contracte_i_mecanisme.md", "Contracte"),
+    (6, "S2", "Practica_4_La_proveta.md", "Proveta"),
+    (6, "S2", "Practica_5_La_meva_peca_v1_v2.md", "La meva"),
+    (6, "S3", "Practica_6_Imprimim_en_equip.md", "Impressió"),
+    (6, "S4", "Practica_7_Integra_i_prova_amb_usuari.md", "Integra"),
+    (6, "S5", "Practica_8_Millora_i_Fira.md", "Fira"),
 ]
 CAPITOLS: list[dict] = [
     dict(n=i + 1, sa=sa, ses=ses, src=f"Classes/{CARPETA[sa]}/{f}", curt=curt)

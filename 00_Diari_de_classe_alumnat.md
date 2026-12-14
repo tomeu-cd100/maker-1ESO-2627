@@ -176,14 +176,16 @@ menys grams?
 
 ### Setmana 21 — ⭐ Dissenyeu per a algú de veritat 🤝 👥
 **Què farem:** arrenca el projecte estrella del T2: resoldre un **problema real d'una persona
-real** (ajuda tècnica, joc, peça per al centre). Primer, **empatia**: què necessita de veritat?
-Després, pla d'equip amb signatura de peça i calendari d'impressió.
+real** (ajuda tècnica, joc, peça per al centre). Escriureu **requisits amb números** (per
+exemple: «es fa girar amb un dit»), triareu un **mecanisme** (una part que es mou) i escriureu el
+**contracte** de mides perquè les peces encaixin.
 **🎒 Vine amb:** pensat a qui podríeu ajudar. Els equips nous es presenten avui!
 
-### Setmana 22 — Cada membre, la seva peça 🧩 🔁
-**Què farem:** modelar cadascú la seva part, coordinar les **mides comunes** amb l'equip i
-passar la revisió: cada peça dins dels límits (< 1 h, < 40 g) i validada.
-**⏸️ Mínim d'avui:** la teva peça imprimible i les mides d'equip acordades — sense això,
+### Setmana 22 — La proveta i la teva peça 🧩 🔁
+**Què farem:** primer, una **proveta**: una prova petita de les unions i del mecanisme. Si no
+encaixa, corregiu el contracte. Després, cadascú modela **la seva peça sol**, amb els números del
+contracte. Cada peça, menys d'1 hora i menys de 40 g.
+**⏸️ Mínim d'avui:** proveta provada, contracte v2 i la teva peça imprimible — sense això,
 l'equip no entra a la cua d'impressió.
 
 ### Setmana 23 — Setmana de màquina 🖨️ 🔁
@@ -192,15 +194,15 @@ millores, guió de la presentació d'impacte i reptes.
 **No te n'oblidis:** la teva targeta del kanban porta el mateix nom que el teu fitxer.
 
 ### Setmana 24 — L'usuari prova la vostra solució 👀 🔁
-**Què farem:** muntar-ho tot i el moment de la veritat: **la persona destinatària ho prova**
-davant vostre. Escolteu, apunteu què diu i decidiu què canvieu — el seu feedback és or i és
-evidència del projecte.
+**Què farem:** el **dia d'integració**: ajuntareu les peces per primer cop. Encaixen a la
+primera? Després, el moment de la veritat: **l'usuari ho prova** i passeu el **full de proves**
+(cada requisit: ✔ o ✘). Decidiu una millora.
 **En sortir sabràs:** si la solució ajuda de veritat (ho decideix l'usuari, no vosaltres!).
-**🎒 No te n'oblidis:** apuntar **què diu l'usuari** i **una millora** que hi aplicareu.
+**🎒 No te n'oblidis:** el full de proves omplert (amb els números) i **una millora**.
 
 ### Setmana 25 — 🎪 Fira de mostres del T2 + tancament 👥
-**Què farem:** la **segona Fira del curs**: repte, solució i **impacte** (què va dir l'usuari
-— i si l'usuari ve, ho explica ell/a!), davant les famílies. Després: coavaluació, portafoli,
+**Què farem:** la **segona Fira del curs**: repte, solució i **impacte amb números** (abans i
+després de la millora — i si l'usuari ve, ho explica ell/a!), davant les famílies. Després: coavaluació, portafoli,
 🏆 error del trimestre, tiquet anònim, el teu full de progrés i el 🎯 objectiu per al T3.
 Rúbrica completa: és el producte final del T2.
 **🎒 Vine amb:** el guió repassat, l'evidència del feedback a punt — **i la família convidada!**

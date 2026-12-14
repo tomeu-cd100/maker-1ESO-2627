@@ -531,14 +531,15 @@ aguanta el mòbil és una iteració pendent, i dir-ho així és Gran Idea 4.
 
 **🎒 Abans:**
 
-- [ ] Catàleg de reptes (ajuda tècnica / joc / peça per al centre) amb nivells.
+- [ ] Catàleg de reptes (ajuda tècnica / joc / peça per al centre) i **catàleg de mecanismes** (`Recursos/imatges/sa6_mecanismes.svg`) projectats.
+- [ ] L'exemple resolt (calendari de P5) a mà: és el model del full de proves i del contracte.
 - [ ] **Usuaris reals contactats** si feu APS (un mestre, el conserge, un familiar…): la prova de la setmana 24 depèn d'avui.
 **▶️ Obertura (10'):** 🎯 *feed-forward* + «qui ho farà servir decideix què és bo».
 **Desenvolupament:**
 
 1. **Catàleg de reptes (20')** — cada equip (nous equips T2!) en tria un.
-2. **Empatia i requisits (50')** — qui ho farà servir? què necessita de veritat? requisits i restriccions escrits.
-3. **Idear i planificar (40')** — repartiment de peces amb **signatura de peça**, límits per peça (< 1 h/< 40 g), calendari d'impressió. **Valides cada pla.**
+2. **Empatia i requisits amb números (50', Pràctiques ①②)** — entrevista, mides i **full de proves**: cada requisit amb número i prova («ha de ser fàcil» no val).
+3. **Mecanisme i contracte (40', Pràctica ③)** — 3 idees puntuades, **mecanisme** del catàleg (🌱 gir · 🙂 clip · 💪 lliscament · 🌟 frontissa), repartiment amb **signatura de peça** i **contracte d'interfície** (cada unió: tipus, mida, tolerància, qui fa cada costat). **Valides cada contracte.**
 **⏹️ Tancament (10'):** diari.
 
 **📋 En acabar:** plans validats; confirma dates amb els usuaris reals per a la setmana 24.
@@ -547,17 +548,17 @@ es torna ficció retòrica.
 
 ---
 
-## Setmana 22 · SA6 · S2/5 — «Modelatge per membre + v2» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 22 · SA6 · S2/5 — «Proveta + modelatge per membre + v2» 🔁 rotació (obre Maker: **grup A**)
 
-**Fil del dia:** cada membre modela la seva peça; l'equip coordina mides comunes. Validació
-docent com a porta de la cua.
+**Fil del dia:** primer la **proveta** (només les unions) per validar el contracte; després,
+cadascú la seva peça **sense veure les dels altres**. Validació docent com a porta de la cua.
 
-**🎒 Abans:** checklist d'imprimibilitat a mà (el de SA5); mostres de tolerància si hi ha encaixos.
-**▶️ Obertura (10'):** mides comunes d'equip: el que no es coordina avui no encaixa la setmana 24.
+**🎒 Abans:** checklist d'imprimibilitat a mà (el de SA5); placa buida reservada per a **les provetes de tots els equips** (< 10 min i < 5 g cadascuna).
+**▶️ Obertura (10'):** el contracte mana: «ningú no mira la peça dels altres; tothom mira el contracte».
 
-- 💻 **Estudi de disseny:** **modelatge per membre** (Tinkercad) amb els límits per peça; coordinació de mides dins l'equip.
-- 🔧 **Estació Maker:** **revisió d'imprimibilitat amb tu** per equips (checklist + previsualització ràpida a Bambu Studio si cal) → cada membre fa la **v2** de la seva peça → **validació docent**.
-**⏸️ Mínim:** cada membre té **la seva peça imprimible** i les mides comunes acordades — sense això l'equip no entra a la cua de la setmana 23.
+- 💻 **Estudi de disseny:** **Pràctica ④ La proveta** (25': cadascú el tros de la seva unió, l'operador/a ho ajunta) → **Pràctica ⑤** modelatge per membre amb el contracte.
+- 🔧 **Estació Maker:** **imprimeix la placa de provetes** tan aviat com arribin; els equips les proven i escriuen el **contracte v2** → revisió amb tu (el 📏 comprova els números de les unions) → cada membre fa la **v2** → **validació docent**.
+**⏸️ Mínim:** proveta provada, contracte v2 i cada membre amb **la seva peça imprimible** — sense això l'equip no entra a la cua de la setmana 23.
 **⏹️ Tancament (5'):** diari (què ha canviat a la v2).
 
 **📋 En acabar:** llista d'equips validats → ordre inicial de la cua.
@@ -576,7 +577,7 @@ usuaris reals dels projectes!).
 **▶️ Obertura (10'):** estat de la cua en veu alta.
 
 - 🔧 **Estació Maker:** laminat de les peces validades → **batches de placa per equip** → impressió + seguiment de primera capa; postprocés del que surt.
-- 💻 **Estudi de disseny:** millores de disseny, inici del guió de la **presentació d'impacte** (què resol, per a qui, com ho sabem), reptes, Museu si cau alguna impressió.
+- 💻 **Estudi de disseny:** preparar el **full de proves** per a la setmana 24 (què farà l'usuari, què cal: rellotge, pes, 5 nens…), inici del guió de la **presentació d'impacte**, reptes, Museu si cau alguna impressió.
 **⏹️ Tancament (5'):** diari.
 
 **📋 En acabar:** kanban al dia; **plaques llargues fora d'horari** — recorda: tothom imprimeix,
@@ -594,11 +595,11 @@ prova); material de muntatge; les últimes peces impreses. Confirma l'assistènc
 de famílies a la 🎪 Fira de la setmana vinent.
 **▶️ Obertura (10'):** com es recull feedback sense defensar-se: escoltar, apuntar, donar les gràcies.
 
-- 🔧 **Estació Maker:** postprocés i **muntatge** → **prova amb l'usuari** (per torns d'equip) → decidir la iteració (què canviem?); refabricar el que sigui ràpid.
+- 🔧 **Estació Maker:** postprocés i **dia d'integració** (muntar sense cola; cada unió del contracte ✔/✘; mecanisme 10 vegades) → **full de proves amb l'usuari** (per torns d'equip; cada requisit ✔/✘ amb el número) → decidir la millora que faci passar un requisit; refabricar el que sigui ràpid.
 - 💻 **Estudi de disseny:** preparar la presentació d'impacte + **evidència del feedback** (què va dir, què canviem — foto/cita al portafoli).
 **⏹️ Tancament (5'):** diari (rutina: *Què ha dit l'usuari / Què canviem*).
 
-**📋 En acabar:** evidència del feedback recollida de tots els equips (és fila de rúbrica: CA1.4 + TA).
+**📋 En acabar:** full de proves i integració recollits de tots els equips (és fila de rúbrica: CA1.4 + TA); **imprimeix les millores fora d'horari** perquè es puguin tornar a provar abans de la Fira.
 **⚠️ Vigila:** sense usuari present, aquesta SA perd el que la fa ⭐ — mou cel i terra perquè
 la trobada passi, encara que sigui 10 minuts.
 
@@ -616,7 +617,8 @@ Classroom): la mini-lliga de la setmana de Fira.
 **▶️ Obertura (5'):** benvinguda a les famílies; ordre de presentacions i temps per equip (5').
 **Desenvolupament:**
 
-1. **Fira de solucions amb famílies (60')** — repte, solució, **impacte** (què va dir l'usuari; si l'usuari és a la sala, que ho digui ell/a!). Rúbriques en paral·lel entre els dos docents. Les famílies s'acomiaden en acabar aquest bloc.
+0. **Abans d'obrir la Fira (10')** — cada equip torna a fer la prova que no passava amb la peça millorada (abans / després).
+1. **Fira de solucions amb famílies (60')** — repte, solució, **impacte amb números** (el full de proves, abans i després; si l'usuari és a la sala, que ho digui ell/a!). Rúbriques en paral·lel entre els dos docents. Les famílies s'acomiaden en acabar aquest bloc.
 2. **Coavaluació (25')** — calibratge exprés si és la primera del T2.
 3. **Tancament T2 (25')** — portafoli, autoavaluació, 🏆 error del trimestre, tiquet anònim, full de progrés individual (el que no hi capiga, primera sessió del T3), anunci de re-formació d'equips per al T3.
 **⏹️ Tancament (5'):** diari + 🎯 objectiu personal per al T3.
