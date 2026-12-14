@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** fer un forat que resta material i agrupar-lo, el truc que ho és tot a Tinkercad.
 
-⏱️ 45 min
+⏱️ 30 min
 
 📦 Chromebook, el disseny `ElTeuNom_SA4_medallo`
 
@@ -38,20 +38,14 @@ Fes-ne una altra còpia **Buit** que s'enfonsi 1 mm dins la caixa i agrupa: és 
 
 ✅ **Comprova:** tens les dues versions: la lletra que surt i la lletra que s'enfonsa.
 
-### Pas 4 · Fes un repte de combinació
+### Pas 4 · Apunta i guarda
 
-Tria **un** repte de `Reptes/Reptes_3D.md` (got, dau, inicial en relleu…) i fes-lo.
+📔 Al diari: una captura de l'anella i de les lletres, amb una frase: «el forat serveix per…».
 
-✅ **Comprova:** el repte té almenys **2 cossos i 1 forat**, agrupats.
+Després, passa a la [Pràctica 4](Practica_4_El_connector_del_rusc.md).
 
-### Pas 5 · Apunta i guarda
-
-📔 Al diari: una captura de l'anella i del repte, amb una frase: «el forat serveix per…».
-
-Després, passa a la [Pràctica 4](Practica_4_El_meu_medallo.md).
-
-⭐ **Si acabes abans:** fes un **got**: un cilindre i un forat una mica més petit que no arribi a
-baix de tot.
+⭐ **Si acabes abans:** tria **un** repte de `Reptes/Reptes_3D.md` (got, dau, inicial en relleu…), o fes
+un **got**: un cilindre i un forat una mica més petit que no arribi a baix de tot.
 
 <details markdown="1">
 <summary>🧗 Si t'encalles</summary>

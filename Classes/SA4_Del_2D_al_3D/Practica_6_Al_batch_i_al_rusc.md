@@ -1,4 +1,4 @@
-# Pràctica 5 · Al batch i al rusc
+# Pràctica 6 · Al batch i al rusc
 
 <div class="cap-practica" markdown="1">
 
@@ -34,14 +34,18 @@ previsualització: **quant temps** i **quants grams** fa el teu?
 
 ✅ **Comprova:** el teu medalló surt a la placa sense suports (sense «arbres» verds a sota).
 
-✍️ **Apunta-ho:** el temps i els grams que diu Bambu Studio del teu medalló.
+✍️ **Apunta-ho:** el temps i els grams que diu Bambu Studio del teu medalló (i dels connectors).
 
 ### Pas 4 · Col·loca'l al rusc
 
 Quan tinguis la peça: treu-ne les rebaves, prova-la a la rajola i fixa-la (cola, cinta de doble
 cara o el **pern**: primer al forat del medalló i després al de la rajola). Si no tenies rajola, ara la teva rajola llisa ja té símbol.
 
+Després, **prova els dos connectors** (Pràctica 4) a l'osca: el que entra amb el polze i no balla
+és el bo. Fes-lo servir per **ajuntar la teva rajola amb la d'un company**.
+
 ✅ **Comprova:** el medalló queda **centrat** i ben enganxat. Amb pern, entra amb el polze i no cau.
+La teva rajola està **unida** a la d'un company amb el connector bo.
 
 ### Pas 5 · Apunta i guarda
 
@@ -51,7 +55,7 @@ més m'ha sorprès és…».
 Ara toca l'[🏁 Entrega final](Ruta_alumnat.md) de la SA4.
 
 ⭐ **Si acabes abans:** ajuda un company a exportar o fes la [peça funcional del
-rusc](Practica_6_Peca_funcional_del_rusc.md).
+rusc](Practica_7_Peca_funcional_del_rusc.md).
 
 <details markdown="1">
 <summary>🧗 Si t'encalles</summary>

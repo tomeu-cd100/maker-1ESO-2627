@@ -1,4 +1,4 @@
-# Pràctica 6 · ⭐ La peça funcional del rusc
+# Pràctica 7 · ⭐ La peça funcional del rusc
 
 <div class="cap-practica" markdown="1">
 
@@ -17,7 +17,7 @@
 ### Pas 1 · Tria la peça
 
 Tria una feina per al rusc: un **ganxo** per penjar-lo a la paret, un **peu** perquè s'aguanti
-dret a la Fira, o un **connector especial** amb un dibuix.
+dret a la Fira, o un **connector especial** (amb un dibuix, en angle, o per a tres rajoles).
 
 ✅ **Comprova:** saps a quina osca anirà i què ha de fer la peça.
 

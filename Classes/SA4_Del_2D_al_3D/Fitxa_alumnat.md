@@ -2,7 +2,7 @@
 
 **Nom:** ______________________  **Compte Tinkercad:** ________
 
-> 🧭 **Com treballes:** segueix la **ruta de la SA4** (la portada de la SA a la web): cinc
+> 🧭 **Com treballes:** segueix la **ruta de la SA4** (la portada de la SA a la web): sis
 > pràctiques curtes amb passos. Aquesta fitxa és el resum i el checklist.
 
 ## El repte
@@ -15,6 +15,7 @@ el medalló serà el teu símbol.)* Requisits:
 - [ ] Cap en el **cercle de 56 mm** de la rajola, gruix mínim **3 mm**
 - [ ] S'imprimeix **pla i sense suports** (així entra al *batch* de placa amb els dels companys)
 - [ ] Exportat en **.STL**
+- [ ] **Connector** en dues mides, provat a l'osca, i la meva rajola unida a la d'un company
 - [ ] ⭐ *Ampliació:* 🙂 en capes · 💪 amb pern · 🌟 peça funcional del rusc
 
 ## Les mides de la meva rajola (Pràctica 1)
@@ -24,6 +25,12 @@ el medalló serà el teu símbol.)* Requisits:
 | Gruix del DM | |
 | Cercle del símbol | |
 | 💪 Diàmetre del pern que entra just (mostra de perns) | |
+
+## El connector (Pràctica 4)
+| Connector | Mides | Abans d'imprimir: quin entrarà? | Prova a l'osca: massa just / ✔ / balla |
+|---|---|:---:|:---:|
+| • (1 punt) | 15 × 15 × 3 mm | | |
+| •• (2 punts) | 14,6 × 14,6 × 3 mm | | |
 
 ## Tinkercad: el que necessito
 - **Moure:** arrossega · **Pujar (eix Z):** fletxa de dalt del cos

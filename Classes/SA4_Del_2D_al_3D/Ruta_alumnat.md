@@ -1,7 +1,7 @@
 # SA4 · Del 2D al 3D: el rusc agafa volum
 
 Al T1 vas fer la teva rajola del rusc en pla. Ara li donaràs **volum**: un **medalló 3D** que
-surt de la paret. Si no vas acabar la rajola, el profe te'n talla una de llisa i el medalló serà
+surt de la paret, i un **connector** 3D per ajuntar la teva rajola amb les dels companys. Si no vas acabar la rajola, el profe te'n talla una de llisa i el medalló serà
 el teu símbol.
 
 En acabar aquesta SA podràs: 1) moure't pel 3D i combinar cossos i forats a Tinkercad;
@@ -19,25 +19,27 @@ taller** (📔). Les 🚩 et diuen on hauries de ser al final de cada sessió.
 🚩 **Final de la Sessió 1:** hauries de tenir el disc de 56 mm amb una peça centrada a sobre.
 
 3. ③ [Pràctica 3 · Cos + forat](Practica_3_Cos_mes_forat.md)
+4. ④ [Pràctica 4 · El connector del rusc](Practica_4_El_connector_del_rusc.md)
 
-🚩 **Final de la Sessió 2:** hauries de tenir l'anella (cos + forat **agrupats**). A l'estació
-Maker, el profe t'ensenya la impressora per dins.
+🚩 **Final de la Sessió 2:** hauries de tenir l'anella (cos + forat **agrupats**) i els **dos
+connectors** a Drive. A l'estació Maker, el profe t'ensenya la impressora per dins.
 
-4. ④ [Pràctica 4 · El meu medalló (producte)](Practica_4_El_meu_medallo.md)
-5. ⑤ [Pràctica 5 · Al batch i al rusc](Practica_5_Al_batch_i_al_rusc.md)
+5. ⑤ [Pràctica 5 · El meu medalló (producte)](Practica_5_El_meu_medallo.md)
+6. ⑥ [Pràctica 6 · Al batch i al rusc](Practica_6_Al_batch_i_al_rusc.md)
 
 🚩 **Final de la Sessió 3:** el teu `ElTeuNom_SA4_v1.stl` ha de ser a Drive. Sense fitxer, no
 hi ha peça.
 
-⭐ **Fora de la ruta, per a qui vol més:** [Pràctica 6 · La peça funcional del
-rusc](Practica_6_Peca_funcional_del_rusc.md) (nivell 🌟).
+⭐ **Fora de la ruta, per a qui vol més:** [Pràctica 7 · La peça funcional del
+rusc](Practica_7_Peca_funcional_del_rusc.md) (nivell 🌟).
 
 ## 🏁 Entrega final
 
-**Quan hagis acabat la ⑤:**
+**Quan hagis acabat la ⑥:**
 
 1. 🐝 **El medalló al rusc**, amb la foto d'abans i de després al diari.
-2. ✅ El **checklist** de la teva fitxa (`Fitxa_alumnat.md`) i l'autoavaluació amb la rúbrica
+2. 🔗 La teva rajola **unida a la d'un company** amb el connector que encaixa millor.
+3. ✅ El **checklist** de la teva fitxa (`Fitxa_alumnat.md`) i l'autoavaluació amb la rúbrica
    amigable (🌱🙂💪🌟).
 
 > ✅ **Versió nucli** (per aprovar n'hi ha prou amb): un medalló 🌱 amb ≥3 cossos i ≥1 forat,
@@ -48,9 +50,9 @@ rusc](Practica_6_Peca_funcional_del_rusc.md) (nivell 🌟).
 | Quan | Què | On |
 |---|---|---|
 | S1 | Les mides de la rajola i la captura del disc | Diari de taller |
-| S2 | La captura de l'anella i d'un repte | Diari de taller |
+| S2 | La captura de l'anella i `ElTeuNom_SA4_connector.stl` | Diari + carpeta de Drive de la SA4 |
 | S3 | `ElTeuNom_SA4_v1.stl` | Carpeta de Drive de la SA4 |
-| Quan tinguis la peça | Foto de la rajola abans i després | Diari de taller |
+| Quan tinguis les peces | Foto de la rajola abans i després, i unida a la d'un company | Diari de taller |
 | ⭐ | La peça funcional del rusc | Carpeta de Drive (`ElTeuNom_SA4_rusc.stl`) |
 
 ## 📚 Per repassar a casa

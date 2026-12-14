@@ -138,8 +138,9 @@ El profe te'n talla una de llisa i el medalló serà el teu símbol.
 ### Setmana 15 — Cos + forat 🕳️ 🔁
 **Què farem:** el gran truc de Tinkercad: el **forat que resta material** (una anella, una lletra
 en relleu i una de gravada) i, a l'aula Maker, coneixeràs la **impressora 3D per dins**: com neix
-una peça capa a capa i per què la primera capa és sagrada.
-**No te n'oblidis:** captura de la teva anella al diari.
+una peça capa a capa i per què la primera capa és sagrada. També dissenyaràs el **connector**
+que ajuntarà la teva rajola amb la d'un company.
+**No te n'oblidis:** captura de la teva anella al diari i el connector a Drive.
 
 ### Setmana 16 — El teu medalló 3D 🐝 🔁
 **Què farem:** el teu **medalló**, al teu nivell: 🌱 bàsic, 🙂 en capes, 💪 amb un pern que el fixa

@@ -34,7 +34,7 @@
 ---
 
 ## 📔 Exemple d'entrada al diari (ben feta)
-> **Pràctica 4:** he posat el disc de 54 mm i, a sobre, el cos de l'abella **elevat 3 mm** amb
+> **Pràctica 5:** he posat el disc de 54 mm i, a sobre, el cos de l'abella **elevat 3 mm** amb
 > l'eix Z perquè quedés en relleu. Les ratlles les he pujat 1 mm més. L'ull el vaig fer amb un
 > cilindre **buit** i després **Agrupa**. Al principi les ales estaven tortes; amb l'eina
 > **Alinea** les vaig deixar simètriques. El que més m'ha sorprès és que **la vista de dalt

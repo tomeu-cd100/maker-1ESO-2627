@@ -2,7 +2,7 @@
 """Il·lustracions de les pràctiques de la SA4 (medalló 3D del rusc) — Aula Maker.
 
 ÚS (des de l'arrel del repo):  python Recursos/Plantilles_disseny/generador_imatges_SA4.py Recursos/imatges
-Crea sa4_rajola_cotes.svg, sa4_medallo_capes.svg, sa4_medallo_pern.svg, sa4_cos_forat_agrupa.svg
+Crea sa4_rajola_cotes.svg, sa4_medallo_capes.svg, sa4_medallo_pern.svg, sa4_connector.svg, sa4_cos_forat_agrupa.svg
 i exemple_SA4_medallo.svg amb les mides reals de la rajola (100 mm, Ø56, osques 10/15/8)."""
 import math, sys
 from pathlib import Path
@@ -96,6 +96,32 @@ c += cota(mid-4.9*k, Y+10.6*k, mid+4.9*k, Y+10.6*k, "pern: 9,8 mm? → prova-ho 
 c += f'<text x="20" y="{Y+14.4*k}" font-size="15" fill="{GRIS}" {FONT}>El medalló i el pern s’imprimeixen per separat, tots dos plans i sense suports.</text>'
 c += f'<text x="20" y="{Y+15.8*k}" font-size="15" fill="{GRIS}" {FONT}>El pern és una mica més prim que els forats: la diferència és la tolerància.</text>'
 (OUT/"sa4_medallo_pern.svg").write_text(svg(760,Y+16.8*k,c,"Secció: el medalló té un forat de 10 mm i 2 mm de fons al dors; un pern de 9,8 × 5 mm imprès a part entra al medalló i al forat de la rajola"),encoding="utf-8")
+
+# 3b · el connector entre dues rajoles (vista de dalt, s = 14 px/mm)
+k=14; cx=380; cy=230
+c = f'<text x="20" y="34" font-size="18" font-weight="700" fill="{TINTA}" {FONT}>El connector ajunta dues rajoles: cada meitat entra a una osca</text>'
+# rajola esquerra i dreta, amb l'osca (10 a la vora, 15 al fons, 8 de fons)
+def osca(sig):
+    x0 = cx
+    return (f'M{x0},{cy-12*k} L{x0},{cy-5*k} L{x0-sig*8*k},{cy-7.5*k} L{x0-sig*8*k},{cy+7.5*k} L{x0},{cy+5*k} '
+            f'L{x0},{cy+12*k} L{x0-sig*20*k},{cy+12*k} L{x0-sig*20*k},{cy-12*k} Z')
+c += f'<path d="{osca(1)}" fill="{DM}" stroke="{TINTA}" stroke-width="2.5"/>'
+c += f'<path d="{osca(-1)}" fill="{DM}" stroke="{TINTA}" stroke-width="2.5" transform="translate(6,0)"/>'
+c += f'<text x="{cx-19*k}" y="{cy-9*k}" font-size="15" fill="{TINTA}" {FONT}>la teva rajola</text>'
+c += f'<text x="{cx+6+19*k}" y="{cy-9*k}" text-anchor="end" font-size="15" fill="{TINTA}" {FONT}>la del company</text>'
+# connector 15 × 15, cintura 10 (centrat a la junta)
+j = cx+3
+c += (f'<path d="M{j-7.5*k},{cy-7.5*k} L{j},{cy-5*k} L{j+7.5*k},{cy-7.5*k} L{j+7.5*k},{cy+7.5*k} L{j},{cy+5*k} L{j-7.5*k},{cy+7.5*k} Z" '
+      f'fill="{PLA}" stroke="{TINTA}" stroke-width="2.5" opacity=".95"/>')
+c += f'<text x="{j}" y="{cy-1.5*k}" text-anchor="middle" font-size="16" font-weight="700" fill="{TINTA}" {FONT}>connector</text>'
+c += cota(j-7.5*k, cy+9.5*k, j+7.5*k, cy+9.5*k, "llarg: 15 mm", j, cy+9.5*k+22)
+c += cota(j+9*k, cy-7.5*k, j+9*k, cy+7.5*k, "", j, cy)
+c += f'<text x="{j+9.5*k}" y="{cy-1.5*k}" font-size="16" font-weight="700" fill="{COTA}" {FONT}>extrem:</text>'
+c += f'<text x="{j+9.5*k}" y="{cy}" font-size="16" font-weight="700" fill="{COTA}" {FONT}>15 mm</text>'
+c += f'<line x1="{j}" y1="{cy-5*k}" x2="{j}" y2="{cy+5*k}" stroke="{COTA}" stroke-width="2" stroke-dasharray="4 3"/>'
+c += f'<text x="{j}" y="{cy+2*k}" text-anchor="middle" font-size="15" font-weight="700" fill="{COTA}" {FONT}>cintura: 10 mm</text>'
+c += f'<text x="20" y="{cy+15*k}" font-size="15" fill="{GRIS}" {FONT}>Gruix: 3 mm, com el DM. Es veu de dalt: és una peça plana.</text>'
+(OUT/"sa4_connector.svg").write_text(svg(760,cy+16*k,c,"Vista de dalt: el connector de 15 mm de llarg, 15 mm als extrems i 10 mm a la cintura entra a les osques de dues rajoles"),encoding="utf-8")
 
 # 4 · cos + forat = anella (Tinkercad)
 c = f'<text x="20" y="34" font-size="18" font-weight="700" fill="{TINTA}" {FONT}>El truc de Tinkercad: cos + forat → Agrupa</text>'

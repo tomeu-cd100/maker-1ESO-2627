@@ -1,4 +1,4 @@
-# Pràctica 4 · El meu medalló (producte)
+# Pràctica 5 · El meu medalló (producte)
 
 <div class="cap-practica" markdown="1">
 
@@ -21,7 +21,7 @@
 | 🌱 | **Bàsic:** el disc de 56 mm + el teu símbol a sobre (≥3 cossos i ≥1 forat). |
 | 🙂 | **En capes:** fons, motiu i detall a **tres alçades** diferents, com un relleu. |
 | 💪 | **Amb pern:** un forat de 10 mm al dors del medalló i un **pern** imprès a part que l'uneix al forat de la rajola llisa, sense cola. |
-| 🌟 | Medalló 💪 i, després, la [peça funcional del rusc](Practica_6_Peca_funcional_del_rusc.md). |
+| 🌟 | Medalló 💪 i, després, la [peça funcional del rusc](Practica_7_Peca_funcional_del_rusc.md). |
 
 ✅ **Comprova:** has dit al profe quin nivell tries. Si no tens rajola, demana-li la **rajola llisa**.
 
@@ -70,7 +70,7 @@ gruix ≥ 3 mm i res que quedi a l'aire.
 
 📔 Al diari: una captura del medalló des de DALT i des de DAVANT, i el teu nivell.
 
-Després, passa a la [Pràctica 5](Practica_5_Al_batch_i_al_rusc.md).
+Després, passa a la [Pràctica 6](Practica_6_Al_batch_i_al_rusc.md).
 
 ⭐ **Si acabes abans:** posa el teu nom en **relleu de 1 mm** a la vora del medalló.
 

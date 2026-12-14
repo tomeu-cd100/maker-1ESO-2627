@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Connector «corbatí» del rusc per importar a Tinkercad (SA4 · Pràctica 4). Mida exacta:
+     15 mm de llarg, 15 mm als extrems, 10 mm a la cintura. A Tinkercad: Importa → alçada 3 mm. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="15mm" height="15mm" viewBox="0 0 15 15">
+  <path d="M0,0 L7.5,2.5 L15,0 L15,15 L7.5,12.5 L0,15 Z" fill="#000"/>
+</svg>
