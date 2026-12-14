@@ -23,7 +23,7 @@ Convenció de capes: TALL = traç vermell (#FF0000), 0.1 mm · GRAVAT = negre (#
     python generador_rajola_hexagonal.py --tipus rajola --format dxf --forat 10 --salida rajola_llisa_forat10_SA4.dxf
 
 SA4 (medalló 3D): la rajola llisa és la del DXF (només contorn). Amb --forat D s'hi afegeix un
-forat central de D mm, al centre del cercle del símbol, per al tetó del medalló (nivell 💪).
+forat central de D mm, al centre del cercle del símbol, per al pern del medalló (nivell 💪).
 
 xTool Studio: importa el DXF (surt a mida real). No copiïs i enganxis des d'Inkscape: canvia l'escala.
 
@@ -231,7 +231,7 @@ def cercle(cx, cy, diametre, n=96):
 
 def dxf_rajola(f, forat=0.0):
     # Només el contorn de tall: el nom i el símbol s'afegeixen a xTool.
-    # forat > 0: forat central per al tetó del medalló SA4, al centre del cercle del símbol
+    # forat > 0: forat central per al pern del medalló SA4, al centre del cercle del símbol
     # (4 % de la mida per sobre del centre, com la capa GUIA de l'SVG).
     pol = [("TALL", mou(rajola(f), 0, 0))]
     if forat > 0:
@@ -269,7 +269,7 @@ def main():
     ap.add_argument("--mida", type=float, default=100, help="mida de la rajola entre costats (mm)")
     ap.add_argument("--kerf", type=float, default=0.15, help="kerf a compensar als connectors (mm)")
     ap.add_argument("--n", type=int, default=24, help="nombre de connectors o de rajoles del rusc")
-    ap.add_argument("--forat", type=float, default=0, help="SA4: diàmetre del forat central per al tetó (mm)")
+    ap.add_argument("--forat", type=float, default=0, help="SA4: diàmetre del forat central per al pern (mm)")
     ap.add_argument("--salida", default=None)
     a = ap.parse_args()
 

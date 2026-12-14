@@ -33,7 +33,7 @@ medalló és el seu símbol. Tothom fa la mateixa tasca; ningú no fa «la recup
 |:------:|---------|-------------|
 | 🌱 | **Bàsic** (criteris d'èxit) | ≥3 cossos + 1 forat, ≤ 56 mm, gruix ≥ 3 mm, pla i sense suports. Es fixa amb cola o cinta de doble cara |
 | 🙂 | **En capes** | 2-3 alçades (fons 3 mm, motiu +2, detall +1): pensar en Z |
-| 💪 | **Amb tetó** | Encaixa al forat de 10 mm de la rajola llisa amb forat (`rajola_llisa_forat10_SA4.dxf`). **Tolerància** trobada amb la **mostra de tetons** (`mostra_tetons_SA4.stl`, 9,4-10,0 mm): el kerf del 3D |
+| 💪 | **Amb pern** | Forat cec de 10 mm al dors del medalló + **pern** imprès a part (5 mm d'alt) que entra al forat de la rajola llisa amb forat (`rajola_llisa_forat10_SA4.dxf`). Fixa el medalló centrat i sense cola. **Tolerància** trobada amb la **mostra de perns** (`mostra_tetons_SA4.stl`, 9,4-10,0 mm): el kerf del 3D. El pern va a part perquè un medalló amb relleu i un pern a sota no s'imprimiria sense suports |
 | 🌟 | **Peça funcional del rusc** | Connector especial, ganxo o peu que entra a la cua d'oronella (10/15/8 mm): mesura real + tolerància (Pràctica 6, fora de la ruta) |
 
 > 🖨️ **Impressió:** un medalló fa uns 8-10 g i uns 20 min; en caben 12-16 per placa de la P2S
@@ -63,7 +63,7 @@ medalló és el seu símbol. Tothom fa la mateixa tasca; ningú no fa «la recup
 
 - [ ] L'he exportat en **STL**.
 - [ ] El medalló és **al seu lloc al rusc** (foto d'abans i després al diari).
-- [ ] ⭐ *Ampliació:* medalló en capes (🙂), amb tetó (💪) o peça funcional del rusc (🌟).
+- [ ] ⭐ *Ampliació:* medalló en capes (🙂), amb pern (💪) o peça funcional del rusc (🌟).
 
 ## 🔑 Vocabulari clau (word wall)
 `volum` · `eix X/Y/Z` · `cos` · `buit (forat)` · `agrupar` · `escala` · `STL` · `tolerància` · `batch de placa (molts models, una impressió)`
@@ -118,14 +118,14 @@ medalló és el seu símbol. Tothom fa la mateixa tasca; ningú no fa «la recup
 2. **Pràctica ③ (estudi de disseny)** + **demo de la P2S (estació Maker)**: anatomia, primera
    capa, vocabulari.
 3. **Docent:** talla les **rajoles llises** que calguin (DXF de la SA3) i, per al nivell 💪, les
-   **rajoles llises amb forat** i imprimeix **2-3 mostres de tetons** per a l'estació.
+   **rajoles llises amb forat** i imprimeix **2-3 mostres de perns** per a l'estació.
 4. **Diari (10')**.
 
 > ⏸️ **Mínim d'avui**: una **anella** (cos + forat **agrupats**). Amb això, el medalló ja és teu.
 
 ### Sessió 3 — El meu medalló + batch de placa (2 h)
 1. **Arrencada (10')**: els **límits són el repte** (Gran Idea 2): 56 mm, pla, sense suports.
-2. **Pràctica ④ (70')**: medalló al nivell triat; qui fa 💪 prova la **mostra de tetons** al
+2. **Pràctica ④ (70')**: medalló al nivell triat; qui fa 💪 prova la **mostra de perns** al
    forat de la rajola llisa (estació Maker) i tria el diàmetre.
 3. **Pràctica ⑤ (30')**: exportar `ElTeuNom_SA4_v1.stl`, Drive, i el **batch de placa** a Bambu
    Studio amb el torn (temps i grams).
@@ -157,8 +157,8 @@ medalló és el seu símbol. Tothom fa la mateixa tasca; ningú no fa «la recup
 - Ordinadors/tauletes amb navegador; comptes de Tinkercad (classe).
 - Impressora Bambu Lab P2S + Bambu Studio (batch de placa dels medallons).
 - Rajoles del rusc (desmuntat), peus de rei, rajoles llises (`Recursos/Plantilles_disseny/rajola_hexagonal_SA3.dxf`)
-  i amb forat de 10 mm (`rajola_llisa_forat10_SA4.dxf`), mostra de tetons
-  (`mostra_tetons_SA4.stl`; generadors i ús a `Recursos/Plantilles_disseny/README.md`).
+  i amb forat de 10 mm (`rajola_llisa_forat10_SA4.dxf`), mostra de perns
+  (`mostra_tetons_SA4.stl`; medalló d'exemple ja imprès, amb pern i sense, a `medallo_exemple_SA4.scad`; generadors i ús a `Recursos/Plantilles_disseny/README.md`).
 - `Simulacions/Simuladors_disseny_2D_3D.md` i `Simulacions/Laboratoris_virtuals.md` (GeoGebra 3D
   per practicar vistes i volum abans de Tinkercad). `Fitxa_alumnat.md` · `Rubrica_SA4.md`.
 

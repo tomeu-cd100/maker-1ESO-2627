@@ -142,7 +142,7 @@ una peça capa a capa i per què la primera capa és sagrada.
 **No te n'oblidis:** captura de la teva anella al diari.
 
 ### Setmana 16 — El teu medalló 3D 🐝 🔁
-**Què farem:** el teu **medalló**, al teu nivell: 🌱 bàsic, 🙂 en capes, 💪 amb tetó que encaixa
+**Què farem:** el teu **medalló**, al teu nivell: 🌱 bàsic, 🙂 en capes, 💪 amb un pern que el fixa
 a la rajola o 🌟 una peça per al rusc. Com a màxim **56 mm** i sense parts penjant — així entra a
 la **placa compartida** amb els de tothom. Exportaràs el teu primer **STL**.
 **⏸️ Mínim d'avui:** 3 cossos + 1 forat, agrupats i exportats amb nom (`Nom_SA4_v1.stl`).

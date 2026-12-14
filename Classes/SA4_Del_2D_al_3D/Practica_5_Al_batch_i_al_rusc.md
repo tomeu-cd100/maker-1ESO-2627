@@ -39,9 +39,9 @@ previsualització: **quant temps** i **quants grams** fa el teu?
 ### Pas 4 · Col·loca'l al rusc
 
 Quan tinguis la peça: treu-ne les rebaves, prova-la a la rajola i fixa-la (cola, cinta de doble
-cara o el **tetó** al forat). Si no tenies rajola, ara la teva rajola llisa ja té símbol.
+cara o el **pern**: primer al forat del medalló i després al de la rajola). Si no tenies rajola, ara la teva rajola llisa ja té símbol.
 
-✅ **Comprova:** el medalló queda **centrat** i ben enganxat. El tetó entra amb el polze i no cau.
+✅ **Comprova:** el medalló queda **centrat** i ben enganxat. Amb pern, entra amb el polze i no cau.
 
 ### Pas 5 · Apunta i guarda
 
@@ -60,8 +60,8 @@ rusc](Practica_6_Peca_funcional_del_rusc.md).
 |-----------|---------|----------------|
 | L'STL surt buit o a trossos | Has exportat sense agrupar | Torna a Tinkercad, **Ctrl + G** i exporta de nou |
 | El medalló surt de 12 cm | Has escalat sense mirar els números | Comprova a Tinkercad: com a màxim **56 mm** |
-| El tetó no entra | La tolerància és massa petita | Llima una mica el tetó o fes la v2 amb 0,2 mm menys |
-| El tetó balla i cau | Massa tolerància | Una gota de cola, i apunta-ho: a la v2, 0,2 mm més |
+| El pern no entra | La tolerància és massa petita | Llima una mica el pern o imprimeix-ne un de 0,2 mm menys (és una peça de 2 min) |
+| El pern balla i cau | Massa tolerància | Una gota de cola, i apunta-ho: al pern següent, 0,2 mm més |
 
 </details>
 

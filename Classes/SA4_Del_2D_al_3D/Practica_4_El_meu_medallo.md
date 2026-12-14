@@ -20,7 +20,7 @@
 |:------:|----------------|
 | 🌱 | **Bàsic:** el disc de 56 mm + el teu símbol a sobre (≥3 cossos i ≥1 forat). |
 | 🙂 | **En capes:** fons, motiu i detall a **tres alçades** diferents, com un relleu. |
-| 💪 | **Amb tetó:** a sota, un cilindre que encaixa al forat de 10 mm de la rajola llisa. |
+| 💪 | **Amb pern:** un forat de 10 mm al dors del medalló i un **pern** imprès a part que l'uneix al forat de la rajola llisa, sense cola. |
 | 🌟 | Medalló 💪 i, després, la [peça funcional del rusc](Practica_6_Peca_funcional_del_rusc.md). |
 
 ✅ **Comprova:** has dit al profe quin nivell tries. Si no tens rajola, demana-li la **rajola llisa**.
@@ -40,17 +40,24 @@ Un forat pot ser un ull, una lletra gravada, una finestra… El que vulguis, per
 
 ✅ **Comprova:** el medalló té **≥3 cossos i ≥1 forat** i, en agrupar, és una sola peça.
 
-### Pas 4 · 💪 Afegeix el tetó (només nivell 💪 i 🌟)
+### Pas 4 · 💪 Fes el forat i el pern (només nivell 💪 i 🌟)
 
-Posa un cilindre de **3 mm** d'alt a **sota** del medalló, al centre. El diàmetre te'l dona la
-**mostra de tetons** de l'estació Maker: el tetó que entra just al forat (sol ser 9,6 o 9,8 mm).
+El pern serveix per **fixar el medalló sense cola**: queda **centrat** sol, aguanta i es pot
+**treure** per canviar-lo. El medalló i el pern s'imprimeixen **per separat**, tots dos plans.
 
-![Secció del medalló amb tetó: el tetó entra al forat de 10 mm; ha de ser una mica més petit](../../Recursos/imatges/sa4_medallo_teto.svg)
+1. **Forat al dors:** un cilindre **buit** de **10 mm** i **2 mm** d'alt, al centre de la base del
+   medalló (eina **Alinea**). El relleu és a dalt i no el toca.
+2. **El pern:** un cilindre sòlid de **5 mm** d'alt, **al costat** del medalló (no a sobre). El
+   diàmetre te'l dona la **mostra de perns** de l'estació Maker: el que entra just al forat de la
+   rajola (sol ser 9,6 o 9,8 mm).
+3. Exporta el medalló i el pern **junts** al mateix STL: a la placa seran dues peces.
 
-✅ **Comprova:** el tetó és al centre (eina **Alinea**) i el medalló, girat de cap per avall,
-s'imprimeix pla.
+![Secció: el medalló té un forat de 10 mm i 2 mm de fons al dors; un pern de 9,8 × 5 mm entra al medalló i a la rajola](../../Recursos/imatges/sa4_medallo_pern.svg)
 
-✍️ **Apunta-ho:** quin diàmetre de tetó has triat i per què no pot fer 10 mm exactes?
+✅ **Comprova:** el forat és al centre i el pern està **dret i separat** del medalló, a terra
+(tecla **D**). Res no queda a l'aire.
+
+✍️ **Apunta-ho:** quin diàmetre de pern has triat i per què no pot fer 10 mm exactes?
 
 ### Pas 5 · Passa el semàfor
 
@@ -80,11 +87,16 @@ Després, passa a la [Pràctica 5](Practica_5_Al_batch_i_al_rusc.md).
 </details>
 
 <details markdown="1">
-<summary>🧠 Per què el tetó ha de ser més petit que el forat?</summary>
+<summary>🧠 Per què un pern a part, i més prim que el forat?</summary>
 
 Ni el làser ni la impressora són perfectes: el làser **crema** una mica de fusta (el kerf, com a
-la SA3) i la impressora fa les peces **una mica més grosses**. Si el tetó fes 10 mm exactes, no
+la SA3) i la impressora fa les peces **una mica més grosses**. Si el pern fes 10 mm exactes, no
 entraria. La diferència que deixes es diu **tolerància**, i només es troba **provant**: per això
-hi ha la mostra de tetons.
+hi ha la mostra de perns.
+
+I per què **a part**? Una impressora no pot posar plàstic a l'aire. Un medalló amb relleu a dalt
+i un pern enganxat a sota no té cap cara plana per recolzar a la placa: necessitaria suports.
+Separant-lo, les dues peces s'imprimeixen planes. Els enginyers ho fan sovint: **dividir una
+peça difícil en dues de fàcils**.
 
 </details>

@@ -2,7 +2,7 @@
 """Il·lustracions de les pràctiques de la SA4 (medalló 3D del rusc) — Aula Maker.
 
 ÚS (des de l'arrel del repo):  python Recursos/Plantilles_disseny/generador_imatges_SA4.py Recursos/imatges
-Crea sa4_rajola_cotes.svg, sa4_medallo_capes.svg, sa4_medallo_teto.svg, sa4_cos_forat_agrupa.svg
+Crea sa4_rajola_cotes.svg, sa4_medallo_capes.svg, sa4_medallo_pern.svg, sa4_cos_forat_agrupa.svg
 i exemple_SA4_medallo.svg amb les mides reals de la rajola (100 mm, Ø56, osques 10/15/8)."""
 import math, sys
 from pathlib import Path
@@ -74,24 +74,28 @@ c += f'<text x="{X0}" y="{Y+26}" font-size="14" fill="{GRIS}" {FONT}>pla de treb
 c += f'<text x="{X0}" y="{Y+52}" font-size="14" fill="{GRIS}" {FONT}>alçades exagerades per veure-les</text>'
 (OUT/"sa4_medallo_capes.svg").write_text(svg(800,330,c,"Medalló en capes: fons de 56 mm i 3 mm, motiu de +2 mm i detall de +1 mm; s'imprimeix pla i sense suports"),encoding="utf-8")
 
-# 3 · tetó: secció
+# 3 · pern: secció (medalló amb forat cec + pern imprès a part + rajola amb forat)
 k=14; X=120; Y=120
-c = f'<text x="20" y="34" font-size="18" font-weight="700" fill="{TINTA}" {FONT}>Secció: el medalló amb tetó encaixat a la rajola</text>'
-# medalló (fons 3 mm) a sobre
-c += f'<rect x="{X}" y="{Y}" width="{30*k}" height="{3*k}" fill="{PLA}" stroke="{TINTA}" stroke-width="2.5"/>'
-# rajola DM 3 mm sota, amb forat 10 al centre
+c = f'<text x="20" y="34" font-size="18" font-weight="700" fill="{TINTA}" {FONT}>Secció: el pern uneix el medalló i la rajola</text>'
 mid = X+15*k
+# medalló (fons 3 mm) amb forat cec de 10 mm i 2 mm de fons al dors
+c += (f'<path d="M{X},{Y} h{30*k} v{3*k} h{-(15*k-5*k)} v{-2*k} h{-10*k} v{2*k} h{-(15*k-5*k)} Z" '
+      f'fill="{PLA}" stroke="{TINTA}" stroke-width="2.5"/>')
+# rajola DM 3 mm sota, amb forat 10 al centre
 c += f'<rect x="{X-60}" y="{Y+3*k}" width="{mid-5*k-(X-60)}" height="{3*k}" fill="{DM}" stroke="{TINTA}" stroke-width="2.5"/>'
 c += f'<rect x="{mid+5*k}" y="{Y+3*k}" width="{X+30*k+60-(mid+5*k)}" height="{3*k}" fill="{DM}" stroke="{TINTA}" stroke-width="2.5"/>'
-# tetó 9.6
-c += f'<rect x="{mid-4.8*k}" y="{Y+3*k}" width="{9.6*k}" height="{3*k}" fill="{PLA}" stroke="{TINTA}" stroke-width="2.5"/>'
-c += f'<text x="{mid}" y="{Y+3*k-12}" text-anchor="middle" font-size="15" fill="{TINTA}" {FONT}>medalló (PLA)</text>'
+# pern 9,8 × 5 mm: 2 mm dins el medalló + 3 mm dins la rajola
+c += f'<rect x="{mid-4.9*k}" y="{Y+1*k}" width="{9.8*k}" height="{5*k}" fill="{PLA2}" stroke="{TINTA}" stroke-width="2.5"/>'
+c += f'<text x="{X}" y="{Y-10}" font-size="15" fill="{TINTA}" {FONT}>medalló (PLA), amb el relleu a dalt</text>'
 c += f'<text x="{X-50}" y="{Y+4.9*k}" font-size="15" fill="{TINTA}" {FONT}>rajola (DM 3 mm)</text>'
-c += f'<text x="{mid}" y="{Y+4.9*k}" text-anchor="middle" font-size="15" font-weight="700" fill="{TINTA}" {FONT}>tetó</text>'
-c += cota(mid-5*k, Y+7*k, mid+5*k, Y+7*k, "forat: 10 mm (làser)", mid, Y+7*k+24)
-c += cota(mid-4.8*k, Y+10.6*k, mid+4.8*k, Y+10.6*k, "tetó: 9,6 mm? → prova-ho amb la mostra", mid, Y+10.6*k+24)
-c += f'<text x="20" y="{Y+13.6*k}" font-size="15" fill="{GRIS}" {FONT}>El tetó ha de ser una mica més petit que el forat: la diferència és la tolerància (el «kerf» del 3D).</text>'
-(OUT/"sa4_medallo_teto.svg").write_text(svg(740,Y+14.4*k,c,"Secció del medalló amb tetó: el tetó entra al forat de 10 mm de la rajola; ha de ser una mica més petit"),encoding="utf-8")
+c += f'<text x="{mid}" y="{Y+4*k}" text-anchor="middle" font-size="15" font-weight="700" fill="{TINTA}" {FONT}>pern</text>'
+c += cota(mid-5.8*k, Y+1*k, mid-5.8*k, Y+3*k, "", mid, Y)
+c += f'<text x="{mid-6.7*k}" y="{Y+2.4*k}" text-anchor="end" font-size="14" font-weight="700" fill="{COTA}" {FONT}>forat de 2 mm</text>'
+c += cota(mid-5*k, Y+7*k, mid+5*k, Y+7*k, "forats: 10 mm (al medalló i a la rajola)", mid, Y+7*k+24)
+c += cota(mid-4.9*k, Y+10.6*k, mid+4.9*k, Y+10.6*k, "pern: 9,8 mm? → prova-ho amb la mostra · 5 mm d’alt", mid, Y+10.6*k+24)
+c += f'<text x="20" y="{Y+14.4*k}" font-size="15" fill="{GRIS}" {FONT}>El medalló i el pern s’imprimeixen per separat, tots dos plans i sense suports.</text>'
+c += f'<text x="20" y="{Y+15.8*k}" font-size="15" fill="{GRIS}" {FONT}>El pern és una mica més prim que els forats: la diferència és la tolerància.</text>'
+(OUT/"sa4_medallo_pern.svg").write_text(svg(760,Y+16.8*k,c,"Secció: el medalló té un forat de 10 mm i 2 mm de fons al dors; un pern de 9,8 × 5 mm imprès a part entra al medalló i al forat de la rajola"),encoding="utf-8")
 
 # 4 · cos + forat = anella (Tinkercad)
 c = f'<text x="20" y="34" font-size="18" font-weight="700" fill="{TINTA}" {FONT}>El truc de Tinkercad: cos + forat → Agrupa</text>'

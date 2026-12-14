@@ -15,7 +15,7 @@ el medalló serà el teu símbol.)* Requisits:
 - [ ] Cap en el **cercle de 56 mm** de la rajola, gruix mínim **3 mm**
 - [ ] S'imprimeix **pla i sense suports** (així entra al *batch* de placa amb els dels companys)
 - [ ] Exportat en **.STL**
-- [ ] ⭐ *Ampliació:* 🙂 en capes · 💪 amb tetó · 🌟 peça funcional del rusc
+- [ ] ⭐ *Ampliació:* 🙂 en capes · 💪 amb pern · 🌟 peça funcional del rusc
 
 ## Les mides de la meva rajola (Pràctica 1)
 | Què mesuro | Mida (mm) |
@@ -23,7 +23,7 @@ el medalló serà el teu símbol.)* Requisits:
 | Amplada entre costats plans | |
 | Gruix del DM | |
 | Cercle del símbol | |
-| 💪 Diàmetre del tetó que entra just (mostra de tetons) | |
+| 💪 Diàmetre del pern que entra just (mostra de perns) | |
 
 ## Tinkercad: el que necessito
 - **Moure:** arrossega · **Pujar (eix Z):** fletxa de dalt del cos

@@ -403,15 +403,15 @@ escrit a mà. Qui llegeix 10,0 al peu de rei està llegint cm.
 
 **🎒 Abans:** impressió de mostra llançada abans de classe; **rajoles llises tallades** per a qui
 no en té; per al nivell 💪, **rajoles llises amb forat** (`rajola_llisa_forat10_SA4.dxf`) i **2-3
-mostres de tetons** impreses (`mostra_tetons_SA4.stl`, ~15 min).
+mostres de perns** impreses (`mostra_tetons_SA4.stl`, ~15 min). Porta el **medalló d'exemple** imprès (`medallo_exemple_SA4.stl`, i la versió amb forat + `pern_SA4.stl`).
 **▶️ Obertura (10'):** demo ràpida projectada: cilindre + cilindre buit → Agrupa = anella.
 
 - 💻 **Estudi de disseny (co-docent):** **Pràctica ③ Cos + forat** (anella, relleu i gravat, un
   repte de `Reptes/Reptes_3D.md`), per parelles d'ajuda. La pràctica és autònoma: el co-docent
   només mira la 🚩.
 - 🔧 **Estació Maker:** **demo de la P2S**: anatomia, com neix una peça capa a capa, primera capa i
-  per què és sagrada; vocabulari. Ensenya la **mostra de tetons** i el forat de la rajola llisa:
-  «la setmana vinent, qui faci 💪 triarà el seu tetó aquí».
+  per què és sagrada; vocabulari. Ensenya la **mostra de perns** i el forat de la rajola llisa:
+  «la setmana vinent, qui faci 💪 triarà el seu pern aquí».
 **⏹️ Tancament (5'):** diari amb captura de l'anella.
 
 **📋 En acabar:** seguiment.
@@ -426,13 +426,13 @@ d'alineació, evita el «a ull».
 **batch de placa** del curs.
 
 **🎒 Abans:** PLA carregat, placa neta; carpeta `SA4/` de Drive a punt per als STL; mostres de
-tetons i rajoles amb forat a l'estació Maker.
+perns, medalló d'exemple i rajoles amb forat a l'estació Maker.
 **▶️ Obertura (10'):** els límits del disseny **són el repte** (Gran Idea 2): només el que cap en
 el cercle de 56 mm i s'imprimeix pla entra a la placa. Recorda els nivells 🌱🙂💪🌟.
 
 - 💻 **Estudi de disseny:** **Pràctica ④ El meu medalló** (al nivell de cadascú) + **Pràctica ⑤**:
   exportar `Nom_SA4_v1.stl` a Drive.
-- 🔧 **Estació Maker:** qui fa 💪 prova la **mostra de tetons** al forat i tria el diàmetre; amb els
+- 🔧 **Estació Maker:** qui fa 💪 prova la **mostra de perns** al forat i tria el diàmetre; amb els
   STL que van arribant, **muntar el batch de placa** a Bambu Studio (temps i grams!) i **llançar la
   primera placa** (12-16 medallons per placa).
 **⏸️ Mínim:** medalló 🌱 (3 cossos + 1 forat) agrupat i exportat — amb això ja s'entra a placa.
@@ -453,7 +453,7 @@ seva**. Mida clau amb el peu de rei, **tira de toleràncies** a Drive, versió 1
 parelles, versió 2 — la iteració **en digital**, abans de gastar filament.
 
 **🎒 Abans:** peus de rei; avís la setmana anterior: **«porteu el mòbil amb funda, l'estoig, el llibre…»** (la cosa que ha d'encaixar); catàleg projectat; recupera de les fitxes SA0 el «què t'agradaria fabricar» (connecta!).
-**🐝 Primer de tot (10'):** cada alumne **col·loca el seu medalló** a la rajola (cola, cinta o tetó) i fa la foto d'abans i després (Pràctica ⑤ de la SA4). Si hi ha temps a final de trimestre, es torna a muntar el rusc per a la Fira del T2.
+**🐝 Primer de tot (10'):** cada alumne **col·loca el seu medalló** a la rajola (cola, cinta o pern) i fa la foto d'abans i després (Pràctica ⑤ de la SA4). Si hi ha temps a final de trimestre, es torna a muntar el rusc per a la Fira del T2.
 **▶️ Obertura (10'):** 🎯 *feed-forward* + límits del repte des del minut zero: **< 1 h i < 40 g** (ho dirà Bambu Studio).
 **Desenvolupament:**
 

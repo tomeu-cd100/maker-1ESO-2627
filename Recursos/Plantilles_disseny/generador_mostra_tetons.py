@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Mostra de tetons per al medalló 3D de la SA4 (Aula Maker) — fitxer STL per a Bambu Studio.
+Mostra de perns per al medalló 3D de la SA4 (Aula Maker) — fitxer STL per a Bambu Studio.
 
 La rajola llisa amb forat (rajola_llisa_forat10_SA4.dxf) té un forat de 10 mm tallat a làser.
-Quin tetó hi entra «just»? Depèn del kerf del làser i de la impressora: per això es prova.
+Quin pern hi entra «just»? Depèn del kerf del làser i de la impressora: per això es prova.
 
-La mostra és una placa de 64 × 16 × 2 mm amb 4 tetons de 9,4 / 9,6 / 9,8 / 10,0 mm de diàmetre
-(3 mm d'alt, com el gruix del DM). Al costat de cada tetó hi ha 1, 2, 3 o 4 punts en relleu per
+La mostra és una placa de 64 × 16 × 2 mm amb 4 cilindres de 9,4 / 9,6 / 9,8 / 10,0 mm de diàmetre
+(3 mm d'alt, com el gruix del DM). Al costat de cada cilindre hi ha 1, 2, 3 o 4 punts en relleu per
 saber quin és: 1 punt = 9,4 mm … 4 punts = 10,0 mm.
 
 És l'equivalent en 3D de la mostra de connectors de la SA3 (gran idea 1: el material mana).
@@ -74,7 +74,7 @@ def mostra(diametres):
     for i, d in enumerate(diametres):
         cx = pas * (i + 0.5)
         tri += cilindre(cx, ample / 2 + 1.5, gruix, gruix + ALT_TETO, d)
-        # i + 1 punts en relleu a la vora de baix: l'etiqueta del tetó
+        # i + 1 punts en relleu a la vora de baix: l'etiqueta del cilindre
         for j in range(i + 1):
             px = cx - (i * 2.4) / 2 + j * 2.4
             tri += caixa(px - 0.7, 0.8, gruix, px + 0.7, 2.2, gruix + 0.6)

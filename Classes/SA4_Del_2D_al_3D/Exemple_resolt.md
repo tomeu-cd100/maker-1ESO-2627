@@ -50,4 +50,5 @@ vocabulari clau, parteix de mides reals i fa una reflexió honesta sobre el pas 
 - Model massa prim (1-2 mm) → es trencarà en imprimir o en usar-lo.
 - Lletres "posades a sobre" però **no agrupades** amb la base → cauen / no s'imprimeixen bé.
 - Mides irreals (un medalló de 12 cm que tapa tota la rajola).
-- Un medalló de 56 mm **exactes** amb tetó de 10 mm exactes: no entra (sense tolerància).
+- Un medalló de 56 mm **exactes** amb un pern de 10 mm exactes: no entra (sense tolerància).
+- El pern enganxat a sota del medalló, en una sola peça: no s'imprimeix sense suports. Va **a part**.

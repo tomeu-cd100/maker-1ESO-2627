@@ -4,8 +4,16 @@
 // Dors pla: s'enganxa a la rajola del rusc amb cola o cinta de doble cara.
 // S'imprimeix tal com surt (fons a la placa): pla i sense suports.
 //
-// Exportar (des de l'arrel del repo):
-//   openscad -o Recursos/Plantilles_disseny/medallo_exemple_SA4.stl Recursos/Plantilles_disseny/medallo_exemple_SA4.scad
+// Tres peces (variable PECA):
+//   "medallo"       → dors pla, per enganxar amb cola o cinta           → medallo_exemple_SA4.stl
+//   "medallo_forat" → nivell 💪: forat de 10 mm i 2 mm de fons al dors  → medallo_exemple_SA4_forat.stl
+//   "pern"          → pern de Ø9,8 × 5 mm, imprès a part (dret)         → pern_SA4.stl
+// El pern entra 2 mm al medalló i 3 mm a la rajola llisa amb forat de 10 mm.
+//
+// Exportar (des de Recursos/Plantilles_disseny):
+//   openscad -o medallo_exemple_SA4.stl medallo_exemple_SA4.scad
+//   openscad -D 'PECA="medallo_forat"' -o medallo_exemple_SA4_forat.stl medallo_exemple_SA4.scad
+//   openscad -D 'PECA="pern"' -o pern_SA4.stl medallo_exemple_SA4.scad
 //
 // Truc per a l'aula: a Bambu Studio, un canvi de color a 5 mm (pausa i canvi de filament)
 // fa les ratlles i la vora d'un altre color i ensenya les capes.
@@ -14,6 +22,11 @@ D      = 54;    // diàmetre del fons (el cercle de la rajola fa 56: 1 mm de mar
 FONS   = 3;     // capa 1
 MOTIU  = 2;     // capa 2: cos i cap
 DETALL = 1;     // capa 3: ratlles i fibló (les ales i la vora també fan 1 mm)
+PECA   = "medallo";
+FORAT  = 10;    // forat cec del dors (el mateix que el de la rajola)
+FONS_FORAT = 2; // fondària del forat cec: deixa 1 mm de fons per sota del relleu
+PERN   = 9.8;   // diàmetre del pern: el que entra just a la mostra de tetons
+ALT_PERN = 5;   // 2 mm dins el medalló + 3 mm de DM
 $fn = 96;
 
 module elipse(a, b) { scale([a / 2, b / 2]) circle(d = 2); }
@@ -34,7 +47,7 @@ module ratlles() {
 }
 
 // --- el medalló ---
-difference() {
+module medallo() difference() {
     union() {
         color("gold") cylinder(d = D, h = FONS);                                   // capa 1: fons
         color("orange") translate([0, 0, FONS]) linear_extrude(MOTIU) {              // capa 2: motiu
@@ -50,3 +63,12 @@ difference() {
     // el forat: l'ull, un cilindre «buit» que només travessa el motiu
     translate([-17, -1, FONS]) cylinder(d = 3, h = MOTIU + 1);
 }
+
+module pern() cylinder(d = PERN, h = ALT_PERN);
+
+if (PECA == "pern") pern();
+else if (PECA == "medallo_forat") difference() {
+    medallo();
+    translate([0, 0, -1]) cylinder(d = FORAT, h = FONS_FORAT + 1);
+}
+else medallo();
