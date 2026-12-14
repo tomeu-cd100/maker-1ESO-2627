@@ -18,6 +18,8 @@ from pathlib import Path
 
 import markdown
 
+import atles_t2
+
 ROOT = Path(__file__).parent
 OUT = ROOT / "web"
 
@@ -58,7 +60,7 @@ SA_CARDS = [
     ("SA1", "Benvinguts a l'Aula Maker", "1r trim.", "🔑 Clauer gravat a làser", "SA1_Benvinguts_Aula_Maker"),
     ("SA2", "Dissenyem en 2D", "1r trim.", "📐 Marcapàgines o etiqueta", "SA2_Dissenyem_en_2D"),
     ("SA3", "Projecte làser: la meva identitat", "1r trim. ⭐", "🐝 La meva rajola al rusc de la classe", "SA3_Projecte_laser_identitat"),
-    ("SA4", "Del 2D al 3D", "2n trim.", "🧊 Figura o clauer 3D", "SA4_Del_2D_al_3D"),
+    ("SA4", "Del 2D al 3D", "2n trim.", "🐝 Medalló 3D per al rusc", "SA4_Del_2D_al_3D"),
     ("SA5", "Modelatge 3D funcional", "2n trim.", "🔧 Peça útil impresa", "SA5_Modelatge_3D_funcional"),
     ("SA6", "Repte de disseny 3D", "2n trim. ⭐", "🤝 Solució per a un usuari real", "SA6_Repte_disseny_3D"),
     ("SA7", "Captura el món en 360", "3r trim.", "🌐 Tour virtual del centre", "SA7_Captura_360"),
@@ -125,13 +127,18 @@ ALUMNAT_SPACE: set[str] = set()
 ALUMNAT_TARGETS: set[str] = set()
 
 
+def is_practica(rel: str) -> bool:
+    """Pràctica en format «passos autònoms»: Classes/SAx_…/Practica_N_….md"""
+    return rel.startswith("Classes/") and rel.rsplit("/", 1)[-1].startswith("Practica_")
+
+
 def build_alumnat_space() -> None:
     """Omple ALUMNAT_SPACE: totes les Fitxa_alumnat.md + tots els ALUMNAT_LINKS."""
     ALUMNAT_SPACE.clear()
     for rel in PATH_MAP:
         if "%20" in rel:
             continue
-        if rel.rsplit("/", 1)[-1] == "Fitxa_alumnat.md":
+        if rel.rsplit("/", 1)[-1] == "Fitxa_alumnat.md" or is_practica(rel):
             ALUMNAT_SPACE.add(rel)
     for _icon, _title, rel, _desc in ALUMNAT_LINKS:
         ALUMNAT_SPACE.add(rel)
@@ -151,7 +158,7 @@ DOCENT_DESTACATS = [
     ("📊", "Criteris i qualificació", "Avaluació/Criteris_i_qualificacio.md", "El mapa operatiu de l'avaluació"),
 ]
 
-MD = markdown.Markdown(extensions=["tables", "sane_lists", "fenced_code"])
+MD = markdown.Markdown(extensions=["tables", "sane_lists", "fenced_code", "md_in_html"])
 
 
 def slugify(name: str) -> str:
@@ -198,6 +205,16 @@ for rel in list(PATH_MAP):
     if "%20" in rel:
         continue
     NAME_MAP.setdefault(rel.rsplit("/", 1)[-1], []).append(rel)
+
+# La ruta d'una SA en «passos autònoms» (Ruta_alumnat.md) no és una pàgina a part: és la
+# portada (hub) de la SA. Els enllaços a la ruta van, doncs, al hub.
+RUTES = {}  # carpeta de SA → rel del .md de la ruta
+for _rel in list(PATH_MAP):
+    if _rel.endswith("/Ruta_alumnat.md") and _rel.startswith("Classes/"):
+        _folder = _rel.split("/")[1]
+        RUTES[_folder] = _rel
+        PATH_MAP[_rel] = f"classes/{slugify(_folder)}/index.html"
+        PATH_MAP[_rel.replace(" ", "%20")] = PATH_MAP[_rel]
 
 FOLDER_MAP = {f"{s}/": slugify(s) + "/index.html" for s in SECTIONS}
 FOLDER_MAP.update({f"{s.replace(' ', '%20')}/": v for s, v in
@@ -317,8 +334,15 @@ def checkboxify(html_text: str, page_key: str) -> str:
 
 
 def render_page(title: str, body: str, out_rel: str, crumb: list[tuple[str, str | None]],
-                 space: str = "full") -> str:
+                 space: str = "full", atles: str = "") -> str:
     prefix = rel_prefix(out_rel)
+    # T2 (SA4-SA6): panell de plànol a l'esquerra (atles_t2.py, assets/atles.css i atles.js)
+    atles_css = f'\n<link rel="stylesheet" href="{prefix}assets/atles.css">' if atles else ""
+    atles_js = f'\n<script src="{prefix}assets/atles.js"></script>' if atles else ""
+    body_class = ' class="atles amb-escenari"' if atles else ""
+    main_class = "content amb-atles" if atles else "content"
+    if atles:
+        body = f'{atles}<div class="atles-cos">{body}</div>'
     crumb_html = " <span class=\"sep\">›</span> ".join(
         f'<a href="{prefix}{href}">{html.escape(text)}</a>' if href else f"<span>{html.escape(text)}</span>"
         for text, href in crumb
@@ -356,10 +380,10 @@ if(saLbl){{
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} · Aula Maker 1r ESO</title>
-<link rel="stylesheet" href="{prefix}assets/style.css">
+<link rel="stylesheet" href="{prefix}assets/style.css">{atles_css}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
 </head>
-<body>
+<body{body_class}>
 <a class="skip" href="#contingut">Salta al contingut ↓</a>
 <header class="site-header">
   <a class="brand" href="{brand_href}">🛠️ <strong>Aula Maker</strong> <span>1r ESO</span></a>
@@ -390,7 +414,7 @@ if(saLbl){{
   </div>
 </div>
 <div class="crumb">{crumb_html}</div>
-<main class="content" id="contingut" tabindex="-1">
+<main class="{main_class}" id="contingut" tabindex="-1">
 {body}
 </main>
 <footer class="site-footer">
@@ -459,7 +483,7 @@ creset.onclick=()=>{{clearInterval(clockTimer);clockTimer=null;LS.removeItem('cl
 cstart.textContent='▶️ Inicia';ctime.textContent='50:00';cp.classList.remove('warn');}};
 if(LS.getItem('clock_end')){{cstart.textContent='⏸ Pausa';clockTimer=setInterval(clockRender,1000);clockRender();}}
 {space_script}
-</script>
+</script>{atles_js}
 </body>
 </html>
 """
@@ -478,15 +502,19 @@ def sa_idx(folder: str):
 
 def sa_siblings(folder: str):
     """Pàgines d'una SA, ordenades: (etiqueta amb emoji, basename html, kind)."""
-    order = {"fitxa": 0, "doc": 1, "rubrica": 2, "exemple": 3, "extra": 5}
+    order = {"practica": -1, "fitxa": 0, "doc": 1, "rubrica": 2, "exemple": 3, "extra": 5}
     out = []
     for p in MD_FILES:
         rel = str(p.relative_to(ROOT)).replace("\\", "/")
         if not rel.startswith(f"Classes/{folder}/"):
             continue
         fn = rel.rsplit("/", 1)[-1]
+        if fn == "Ruta_alumnat.md":
+            continue
         base = PATH_MAP[rel].rsplit("/", 1)[-1]
-        if fn.startswith("Fitxa"):
+        if fn.startswith("Practica_"):
+            lbl, kind = "🧩 " + page_title(p.read_text(encoding="utf-8"), fn[:-3]), "practica"
+        elif fn.startswith("Fitxa"):
             lbl, kind = "✏️ Fitxa de l'alumnat", "fitxa"
         elif re.match(r"SA\d", fn):
             lbl, kind = "📖 La SA (docent)", "doc"
@@ -510,12 +538,12 @@ def sa_siblings(folder: str):
 # Seqüència lineal única del recorregut de l'alumne: dins de cada SA es passa pels seus passos
 # (hub → fitxa → exemple → activitats) i només al final se salta a la SA següent. Les pàgines
 # de referència del docent (la SA completa i la rúbrica) NO són passos de l'alumne.
-_WALK_PRIO = {"hub": -1, "fitxa": 0, "exemple": 1, "extra": 2}
+_WALK_PRIO = {"hub": -1, "practica": -0.5, "fitxa": 0, "exemple": 1, "extra": 2}
 SA_SEQUENCE = []            # [{folder, base, label, kind}] en ordre de recorregut (vista completa)
 SEQ_INDEX = {}              # (folder, base) → posició a SA_SEQUENCE
 
 # Recorregut mínim de l'alumnat: només hub i fitxa, sense exemple/rúbrica/doc.
-_WALK_PRIO_ALUMNAT = {"hub": -1, "fitxa": 0}
+_WALK_PRIO_ALUMNAT = {"hub": -1, "practica": -0.5, "fitxa": 0}
 ALUMNAT_SEQUENCE = []
 ALUMNAT_SEQ_INDEX = {}
 
@@ -633,6 +661,117 @@ def sa_cards(prefix: str, base: str = "classes/", alumnat: bool = False) -> str:
     return "\n".join(out)
 
 
+# ── pràctiques en «passos autònoms» i atles del T2 (format portat de Robòtica) ──
+_PAS_RE = re.compile(r'<h3>(Pas\s+(\d+)\s*·.*?)</h3>')
+# una targeta de pas acaba al proper h2/h3 o al primer <details> (els plegats del final)
+_FI_PAS_RE = re.compile(r'<h[23][\s>]|<details[\s>]')
+_PARA_MARCA = (("✅", "comprova"), ("✍️", "apunta"), ("📔", "envia"))
+
+
+def marca_passos(body: str) -> str:
+    """Cada `### Pas N · …` passa a ser una targeta `<section class="pas">` (amb id `pas-N`)
+    fins al proper h2/h3 o <details>; els paràgrafs ✅/✍️/📔 reben classe pròpia.
+    Les pàgines sense cap `### Pas` no es toquen."""
+    if not _PAS_RE.search(body):
+        return body
+    for emoji, classe in _PARA_MARCA:
+        body = body.replace(f"<p>{emoji}", f'<p class="{classe}">{emoji}')
+    out, pos = [], 0
+    for m in _PAS_RE.finditer(body):
+        if m.start() < pos:
+            continue
+        nxt = _FI_PAS_RE.search(body, m.end())
+        end = nxt.start() if nxt else len(body)
+        out.append(body[pos:m.start()])
+        out.append(f'<section class="pas" id="pas-{m.group(2)}"><h3>{m.group(1)}</h3>'
+                   + body[m.end():end] + "</section>")
+        pos = end
+    out.append(body[pos:])
+    return "".join(out)
+
+
+ATLES_FOLDERS = {atles_t2.CARPETA[n]: n for n in atles_t2.SAS}
+_ATLES_TEXT = {}  # src → (nom, pregunta)
+
+
+def _atles_text(src: str) -> tuple[str, str | None]:
+    if src not in _ATLES_TEXT:
+        f = ROOT / src
+        t = f.read_text(encoding="utf-8") if f.exists() else ""
+        _ATLES_TEXT[src] = (atles_t2.nom(t), atles_t2.pregunta(t))
+    return _ATLES_TEXT[src]
+
+
+def atles_panell(folder: str, rel: str | None, out_rel: str, title: str, space: str) -> str:
+    """Panell de plànol de les pàgines de SA4-SA6. `rel`: el .md de la pàgina (None = hub)."""
+    sa = ATLES_FOLDERS.get(folder)
+    if sa is None:
+        return ""
+    prefix = rel_prefix(out_rel)
+    alu = space == "alumnat"
+
+    def to(target: str) -> str:
+        if alu and target in ALUMNAT_TARGETS and not target.startswith("alumnat/"):
+            target = "alumnat/" + target
+        return prefix + target
+
+    def href_src(src: str) -> str | None:
+        return to(PATH_MAP[src]) if src in PATH_MAP else None
+
+    cur = out_rel[len("alumnat/"):] if out_rel.startswith("alumnat/") else out_rel
+    cap = atles_t2.capitol_de(rel) if rel else None
+    pestanyes = [(to(f"classes/{slugify(atles_t2.CARPETA[n])}/index.html"), f"SA{n}", n == sa)
+                 for n in atles_t2.SAS]
+    hub = f"classes/{slugify(folder)}/index.html"
+    ruta = [(to(hub), "Presentació i ruta", cur == hub)]
+    for c in atles_t2.CAPITOLS:
+        if c["sa"] != sa or c["src"] not in PATH_MAP:
+            continue
+        nom_c = _atles_text(c["src"])[0]
+        etiq = f"⭐ {nom_c.lstrip('⭐ ')}" if c["ses"] == "⭐" else f"Pràctica {atles_t2.num_local(c)} · {nom_c}"
+        ruta.append((href_src(c["src"]), etiq, PATH_MAP[c["src"]] == cur))
+    material = []
+    for fn, etiq in (("Fitxa_alumnat.md", "Fitxa (resum i checklist)"), ("Exemple_resolt.md", "Exemple resolt")):
+        r = f"Classes/{folder}/{fn}"
+        if r in PATH_MAP and (not alu or r in ALUMNAT_SPACE):
+            material.append((href_src(r), etiq, PATH_MAP[r] == cur))
+    if "Reptes/Reptes_3D.md" in PATH_MAP:
+        material.append((href_src("Reptes/Reptes_3D.md"), "Reptes 3D", False))
+    docent = []
+    if not alu:
+        for lbl, base, kind in sa_siblings(folder):
+            if kind in ("doc", "rubrica"):
+                o = f"classes/{slugify(folder)}/{base}"
+                docent.append((to(o), lbl.split(" ", 1)[1], o == cur))
+    blocs = [("🧭 Ruta", ruta, not cap), ("📚 Material", material, not cap)]
+    if docent:
+        blocs.append(("👩‍🏫 Docent", docent, False))
+    if cap:
+        nom_c, preg = _atles_text(cap["src"])
+        etiq = "⭐ fora de la ruta" if cap["ses"] == "⭐" else f"Pràctica {atles_t2.num_local(cap)} · {cap['ses']}"
+        cap_pas, cap_q = f"SA{sa} · {etiq}", preg or nom_c
+    else:
+        cap_pas, cap_q = f"SA{sa} · 2n trimestre", atles_t2.NOM_SA[sa]
+    mapa = atles_t2.mapa_svg(href_src, actiu=cap["n"] if cap else None, sa=sa)
+    return atles_t2.panell_html(cap_pas=cap_pas, cap_q=cap_q, mapa=mapa, pestanyes=pestanyes,
+                                blocs=blocs, caixeti=(title.split("·")[0].strip()[:40], f"SA{sa}"),
+                                practica=bool(cap))
+
+
+def ruta_html(folder: str, out_rel: str, space: str) -> str:
+    """El cos de la ruta (Ruta_alumnat.md) per posar-lo a la portada de la SA."""
+    rel = RUTES.get(folder)
+    if not rel:
+        return ""
+    MD.reset()
+    body = MD.convert((ROOT / rel).read_text(encoding="utf-8"))
+    body = rewrite_links(body, out_rel, rel.rsplit("/", 1)[0], space=space)
+    body = re.sub(r"<h1>.*?</h1>", "", body, count=1, flags=re.S)
+    body = body.replace("<h2>🧭 La teva ruta</h2>", '<h2 id="ruta">🧭 La teva ruta</h2>')
+    body = body.replace("<h2>🏁 Entrega final</h2>", '<h2 id="entrega-final">🏁 Entrega final</h2>')
+    return f'<div class="ruta-sa">{body}</div>'
+
+
 def build_sa_hub_full(code, name, trim, product, folder):
     slug = slugify(folder)
     out_rel = f"classes/{slug}/index.html"
@@ -648,10 +787,13 @@ def build_sa_hub_full(code, name, trim, product, folder):
         f'<a class="card" href="{b}"><div class="card-icon">{lbl.split(" ", 1)[0]}</div>'
         f'<div><h3>{html.escape(lbl.split(" ", 1)[1])}</h3></div></a>'
         for lbl, b, k in others)
+    ruta = ruta_html(folder, out_rel, "full")
+    if ruta:
+        primary = ""
     body = f"""
 <h1>{code} · {html.escape(name)} <span class="badge badge-t{trim_num(trim)}">{trim}</span></h1>
 <p class="product">{html.escape(product)}</p>
-{primary}
+{primary}{ruta}
 {sa_printables_html(folder)}
 <h2>Tot el material d'aquesta SA</h2>
 <div class="grid">{cards}</div>
@@ -661,7 +803,9 @@ def build_sa_hub_full(code, name, trim, product, folder):
              (f"{code} · {name}" if len(f"{code} · {name}") < 60 else f"{code}", None)]
     (OUT / out_rel).parent.mkdir(parents=True, exist_ok=True)
     (OUT / out_rel).write_text(
-        render_page(f"{code} · {name}", body, out_rel, crumb), encoding="utf-8")
+        render_page(f"{code} · {name}", body, out_rel, crumb,
+                    atles=atles_panell(folder, None, out_rel, f"{code} · {name}", "full")),
+        encoding="utf-8")
 
 
 def build_sa_hub_alumnat(code, name, trim, product, folder):
@@ -674,10 +818,13 @@ def build_sa_hub_alumnat(code, name, trim, product, folder):
         primary = (f'<a class="sa-primary" href="{fitxa}"><span class="sa-primary-ic">✏️</span>'
                    f'<span><strong>Fitxa de l\'alumnat</strong>'
                    f'<small>el full amb què treballes aquesta SA</small></span></a>')
+    ruta = ruta_html(folder, out_rel, "alumnat")
+    if ruta:
+        primary = ""
     body = f"""
 <h1>{code} · {html.escape(name)} <span class="badge badge-t{trim_num(trim)}">{trim}</span></h1>
 <p class="product">{html.escape(product)}</p>
-{primary}
+{primary}{ruta}
 {sa_printables_html(folder, depth=3)}
 <footer class="sa-foot">{step_nav(folder, "index.html", sequence=ALUMNAT_SEQUENCE, seq_index=ALUMNAT_SEQ_INDEX)}</footer>
 <script>try{{localStorage.setItem('sa_actual','{slug}');localStorage.setItem('sa_actual_codi','{code}')}}catch(e){{}}</script>
@@ -685,7 +832,9 @@ def build_sa_hub_alumnat(code, name, trim, product, folder):
     crumb = [("Alumnat", "alumnat/index.html"), (f"{code} · {name}" if len(f"{code} · {name}") < 60 else code, None)]
     (OUT / out_rel).parent.mkdir(parents=True, exist_ok=True)
     (OUT / out_rel).write_text(
-        render_page(f"{code} · {name}", body, out_rel, crumb, space="alumnat"), encoding="utf-8")
+        render_page(f"{code} · {name}", body, out_rel, crumb, space="alumnat",
+                    atles=atles_panell(folder, None, out_rel, f"{code} · {name}", "alumnat")),
+        encoding="utf-8")
 
 
 def build_sa_hubs():
@@ -703,6 +852,8 @@ def build_doc_pages():
     pages = {}  # rel md → (title, out_rel)
     for p in MD_FILES:
         rel = str(p.relative_to(ROOT)).replace("\\", "/")
+        if rel.endswith("/Ruta_alumnat.md"):
+            continue  # és la portada de la SA (build_sa_hubs)
         out_rel = PATH_MAP[rel]
         text = p.read_text(encoding="utf-8")
         title = page_title(text, p.stem.replace("_", " "))
@@ -714,6 +865,8 @@ def build_doc_pages():
         # ── còpia completa (vista docent/general) ──
         body = rewrite_links(body_md, out_rel, current_dir, space="full")
         body = checkboxify(body, page_key)
+        if is_practica(rel):
+            body = marca_passos(body)
         plain_src = body
         parts = rel.split("/")
         if len(parts) >= 3 and parts[0] == "Classes" and sa_idx(parts[1]) is not None:
@@ -736,7 +889,10 @@ def build_doc_pages():
         crumb.append((title if len(title) < 60 else title[:57] + "…", None))
         out = OUT / out_rel
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(render_page(title, body_full, out_rel, crumb), encoding="utf-8")
+        sa_folder = parts[1] if len(parts) >= 3 and parts[0] == "Classes" else ""
+        out.write_text(render_page(title, body_full, out_rel, crumb,
+                                   atles=atles_panell(sa_folder, rel, out_rel, title, "full")),
+                       encoding="utf-8")
         pages[rel] = (title, out_rel)
         plain = re.sub(r"<[^>]+>", " ", plain_src)
         plain = re.sub(r"\s+", " ", html.unescape(plain)).strip()
@@ -752,6 +908,8 @@ def build_doc_pages():
         alu_out_rel = f"alumnat/{out_rel}"
         body_alu = rewrite_links(body_alu, alu_out_rel, current_dir, space="alumnat")
         body_alu = checkboxify(body_alu, "alu_" + page_key)
+        if is_practica(rel):
+            body_alu = marca_passos(body_alu)
         plain_alu_src = body_alu
         if len(parts) >= 3 and parts[0] == "Classes" and sa_idx(parts[1]) is not None:
             foot = sa_context_bar(parts[1], out_rel.rsplit("/", 1)[-1], space="alumnat")
@@ -766,7 +924,8 @@ def build_doc_pages():
         alu_crumb.append((title if len(title) < 60 else title[:57] + "…", None))
         alu_out = OUT / alu_out_rel
         alu_out.parent.mkdir(parents=True, exist_ok=True)
-        alu_out.write_text(render_page(title, body_alu, alu_out_rel, alu_crumb, space="alumnat"),
+        alu_out.write_text(render_page(title, body_alu, alu_out_rel, alu_crumb, space="alumnat",
+                                       atles=atles_panell(sa_folder, rel, alu_out_rel, title, "alumnat")),
                             encoding="utf-8")
         plain_alu = re.sub(r"<[^>]+>", " ", plain_alu_src)
         plain_alu = re.sub(r"\s+", " ", html.unescape(plain_alu)).strip()
@@ -1017,7 +1176,7 @@ def copy_assets():
         dest = OUT / slugify("Recursos/Plantilles_disseny")
         dest.mkdir(parents=True, exist_ok=True)
         for f in plant.iterdir():
-            if f.suffix in (".svg", ".py", ".dxf"):
+            if f.suffix in (".svg", ".py", ".dxf", ".stl"):
                 shutil.copyfile(f, dest / slugify(f.name))
     imatges = ROOT / "Recursos" / "imatges"
     if imatges.is_dir():
@@ -1045,7 +1204,8 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "assets").mkdir(parents=True)
-    shutil.copyfile(ROOT / "web_assets" / "style.css", OUT / "assets" / "style.css")
+    for f in ("style.css", "atles.css", "atles.js"):
+        shutil.copyfile(ROOT / "web_assets" / f, OUT / "assets" / f)
     build_sequence()
     build_alumnat_space()
     build_alumnat_sequence()

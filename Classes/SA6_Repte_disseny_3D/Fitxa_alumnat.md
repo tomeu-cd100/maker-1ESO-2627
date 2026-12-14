@@ -2,6 +2,9 @@
 
 **Equip:** ______________  **Membres i rols:** ____________________________
 
+> 🧭 **Com treballes:** segueix la **ruta de la SA6** (la portada de la SA a la web): pràctiques
+> curtes amb passos. Aquesta fitxa és el resum i el full on apuntes les dades.
+
 ## El nostre repte
 - [ ] Ajuda tècnica   - [ ] Joc   - [ ] Millora del centre   - [ ] Altre: __________
 - Descripció concreta: ____________________________

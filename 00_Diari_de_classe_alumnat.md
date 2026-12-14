@@ -128,22 +128,23 @@ objectiu per al T2.
 > necessites un, **demana'l** (hi és, i demanar ajuda no resta). Al 3r trimestre sereu vosaltres
 > qui triareu les eines. És el senyal que ja camineu sols.
 
-### Setmana 14 — Benvingut/da a la tercera dimensió 🧊 👥
-**Què farem:** estrena de **Tinkercad**: moure't pel 3D, col·locar cossos, escalar, alinear,
-**agrupar** i el gran truc: el **forat que resta material**.
-**En sortir sabràs:** construir en volum, no en pla.
-**🎒 No te n'oblidis:** peça + forat + **agrupar**, i la **tecla D** perquè no quedi flotant.
+### Setmana 14 — El rusc agafa volum 🐝 👥
+**Què farem:** la teva rajola del rusc tornarà a la taula: la **mesuraràs** amb el peu de rei i
+estrenaràs **Tinkercad** fent la base del teu **medalló 3D**: un disc de 56 mm. No tens rajola?
+El profe te'n talla una de llisa i el medalló serà el teu símbol.
+**En sortir sabràs:** construir en volum, i a la mida exacta d'una cosa real.
+**🎒 No te n'oblidis:** segueix la **ruta de la SA4** a la web, pràctica a pràctica.
 
-### Setmana 15 — Cossos i forats a fons 🕳️ 🔁
-**Què farem:** reptes curts de combinació (un got, una anella, la teva inicial en relleu) i, a
-l'aula Maker, coneixeràs la **impressora 3D per dins**: com neix una peça capa a capa i per
-què la primera capa és sagrada.
-**No te n'oblidis:** captura del teu progrés al diari.
+### Setmana 15 — Cos + forat 🕳️ 🔁
+**Què farem:** el gran truc de Tinkercad: el **forat que resta material** (una anella, una lletra
+en relleu i una de gravada) i, a l'aula Maker, coneixeràs la **impressora 3D per dins**: com neix
+una peça capa a capa i per què la primera capa és sagrada.
+**No te n'oblidis:** captura de la teva anella al diari.
 
-### Setmana 16 — El teu primer objecte 3D 🔑 🔁
-**Què farem:** disseny lliure! El teu clauer o figura amb **≥3 cossos + ≥1 forat**, com a
-màxim ~50 mm i sense parts penjant — així entra a la **placa compartida** amb les peces de
-tothom. Exportaràs el teu primer **STL**.
+### Setmana 16 — El teu medalló 3D 🐝 🔁
+**Què farem:** el teu **medalló**, al teu nivell: 🌱 bàsic, 🙂 en capes, 💪 amb tetó que encaixa
+a la rajola o 🌟 una peça per al rusc. Com a màxim **56 mm** i sense parts penjant — així entra a
+la **placa compartida** amb els de tothom. Exportaràs el teu primer **STL**.
 **⏸️ Mínim d'avui:** 3 cossos + 1 forat, agrupats i exportats amb nom (`Nom_SA4_v1.stl`).
 
 ### Setmana 17 — Una peça que resol una molèstia 📐 👥

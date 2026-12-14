@@ -70,6 +70,22 @@ necessitat concreta i la fabrica amb la impressora 3D, aprenent tot el flux: dis
 
 ## 4. Seqüència de sessions
 
+> 🧭 **Format «passos autònoms»** (com a la SA4 i al curs de Robòtica): l'alumnat treballa amb la
+> **ruta** (`Ruta_alumnat.md`, és la portada de la SA a la web) i pràctiques curtes de passos
+> numerats, al seu ritme; les 🚩 marquen on ha de ser al final de cada sessió. Les sessions de
+> sota són la versió docent de la mateixa seqüència. Arrencada de 5-10' per sessió sobre la
+> pràctica de la 🚩.
+
+| Pràctica | Fitxer | Sessió |
+|----------|--------|:------:|
+| 1 · La molèstia i les mides | `Practica_1_La_molestia_i_les_mides.md` | S1 |
+| 2 · La versió 1 | `Practica_2_La_versio_1.md` | S1 |
+| 3 · Revisió per parelles i versió 2 | `Practica_3_Revisio_i_versio_2.md` | S1 |
+| 4 · Lamina dins els límits | `Practica_4_Lamina_dins_els_limits.md` | S2 |
+| 5 · A la cua d'impressió | `Practica_5_A_la_cua.md` | S2 |
+| 6 · Fitxa tècnica i Museu dels Errors | `Practica_6_Fitxa_tecnica_i_errors.md` | S3 |
+| 7 · Postprocés i prova (producte) | `Practica_7_Postproces_i_prova.md` | S4 |
+
 > 🔁 **En desdoblament:** la seqüència està escrita en lineal (2 h); el repartiment real per
 > estacions (qui fa què a cada torn de 50', dia a dia) és al `00_Diari_de_classe_docent.md`,
 > setmanes 17–20.

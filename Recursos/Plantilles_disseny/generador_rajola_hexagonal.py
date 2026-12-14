@@ -20,6 +20,10 @@ Convenció de capes: TALL = traç vermell (#FF0000), 0.1 mm · GRAVAT = negre (#
     python generador_rajola_hexagonal.py --tipus mostra --salida mostra_connectors_SA3.svg
     python generador_rajola_hexagonal.py --tipus rusc --n 24 --salida rusc_esquema_SA3.svg
     python generador_rajola_hexagonal.py --tipus rajola --format dxf --salida rajola_hexagonal_SA3.dxf
+    python generador_rajola_hexagonal.py --tipus rajola --format dxf --forat 10 --salida rajola_llisa_forat10_SA4.dxf
+
+SA4 (medalló 3D): la rajola llisa és la del DXF (només contorn). Amb --forat D s'hi afegeix un
+forat central de D mm, al centre del cercle del símbol, per al tetó del medalló (nivell 💪).
 
 xTool Studio: importa el DXF (surt a mida real). No copiïs i enganxis des d'Inkscape: canvia l'escala.
 
@@ -101,12 +105,14 @@ def svg(ample, alt, cos, comentari):
             + cos + "</svg>\n")
 
 
-def fitxer_rajola(f):
+def fitxer_rajola(f, forat=0.0):
     r = f / math.sqrt(3)
     ample, alt = 2 * r + 4, f + 4
     cx, cy = ample / 2, alt / 2
     cos = (f'  <g id="TALL" inkscape:groupmode="layer" inkscape:label="TALL" transform="translate({cx:.3f},{cy:.3f})" {TALL}>\n'
-           f'    <path d="{punts_a_cami(rajola(f))}"/>\n  </g>\n'
+           f'    <path d="{punts_a_cami(rajola(f))}"/>\n'
+           + (f'    <circle cx="0" cy="{-f * 0.04:.3f}" r="{forat / 2:.3f}"/>\n' if forat > 0 else "")
+           + f'  </g>\n'
            f'  <g id="GRAVAT" inkscape:groupmode="layer" inkscape:label="GRAVAT" fill="#000000" font-family="sans-serif" text-anchor="middle">\n'
            f'    <!-- Substitueix aquest text pel teu nom (màx. 10 lletres) -->\n'
            f'    <text x="{cx:.2f}" y="{cy + f * 0.36:.2f}" font-size="7" font-weight="bold">NOM</text>\n  </g>\n'
@@ -218,9 +224,19 @@ def mou(pts, dx, dy):
     return [(x + dx, -(y + dy)) for x, y in pts]
 
 
-def dxf_rajola(f):
+def cercle(cx, cy, diametre, n=96):
+    return [(cx + diametre / 2 * math.cos(2 * math.pi * k / n),
+             cy + diametre / 2 * math.sin(2 * math.pi * k / n)) for k in range(n)]
+
+
+def dxf_rajola(f, forat=0.0):
     # Només el contorn de tall: el nom i el símbol s'afegeixen a xTool.
-    return dxf([("TALL", mou(rajola(f), 0, 0))])
+    # forat > 0: forat central per al tetó del medalló SA4, al centre del cercle del símbol
+    # (4 % de la mida per sobre del centre, com la capa GUIA de l'SVG).
+    pol = [("TALL", mou(rajola(f), 0, 0))]
+    if forat > 0:
+        pol.append(("TALL", mou(cercle(0, -f * 0.04, forat), 0, 0)))
+    return dxf(pol)
 
 
 def dxf_connectors(n, kerf):
@@ -253,13 +269,14 @@ def main():
     ap.add_argument("--mida", type=float, default=100, help="mida de la rajola entre costats (mm)")
     ap.add_argument("--kerf", type=float, default=0.15, help="kerf a compensar als connectors (mm)")
     ap.add_argument("--n", type=int, default=24, help="nombre de connectors o de rajoles del rusc")
+    ap.add_argument("--forat", type=float, default=0, help="SA4: diàmetre del forat central per al tetó (mm)")
     ap.add_argument("--salida", default=None)
     a = ap.parse_args()
 
     if a.format == "dxf":
         if a.tipus == "rusc":
             ap.error("el rusc és un esquema per mirar: només en SVG")
-        contingut = {"rajola": lambda: dxf_rajola(a.mida),
+        contingut = {"rajola": lambda: dxf_rajola(a.mida, a.forat),
                      "connectors": lambda: dxf_connectors(a.n, a.kerf),
                      "mostra": dxf_mostra}[a.tipus]()
         sortida = a.salida or f"{a.tipus}.dxf"
@@ -268,7 +285,7 @@ def main():
         print(f"Creat: {sortida}  (tipus {a.tipus}, DXF en mm)")
         return
     if a.tipus == "rajola":
-        contingut, nom = fitxer_rajola(a.mida), "rajola_hexagonal.svg"
+        contingut, nom = fitxer_rajola(a.mida, a.forat), "rajola_hexagonal.svg"
     elif a.tipus == "connectors":
         contingut, nom = fitxer_connectors(a.n, a.kerf), "connectors.svg"
     elif a.tipus == "mostra":

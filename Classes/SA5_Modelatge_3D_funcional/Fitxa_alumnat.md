@@ -2,6 +2,9 @@
 
 **Nom:** ______________________  **Equip:** ________
 
+> 🧭 **Com treballes:** segueix la **ruta de la SA5** (la portada de la SA a la web): pràctiques
+> curtes amb passos. Aquesta fitxa és el resum i el full on apuntes les dades.
+
 ## El repte
 Dissenya i imprimeix una **peça útil** que resolgui una molèstia del teu dia a dia.
 

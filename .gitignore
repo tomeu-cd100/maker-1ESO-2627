@@ -24,3 +24,4 @@ dades/
 
 # PDF per a l'alumnat (es regeneren amb genera_pdf_impressos.py)
 PDF_alumnat/
+__pycache__/

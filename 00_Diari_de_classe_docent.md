@@ -371,36 +371,48 @@ desapareix. I amb famílies dins, l'aforament de l'aula Maker és tan normatiu c
 
 # 2n TRIMESTRE — 3D i impressió
 
-## Setmana 14 · SA4 · S1/3 — «Benvinguts al 3D» 👥 grup sencer
+## Setmana 14 · SA4 · S1/3 — «Mesura el rusc + benvinguts al 3D» 👥 grup sencer
 
-**Fil del dia:** pensar en volum. Primer contacte amb Tinkercad. 🧭 Gran Idea 2: *petit i
-acabat guanya gran i a mitges*.
+**Fil del dia:** el rusc agafa volum. Al T1 vam començar sempre en paper; ara **es comença
+mesurant una cosa que ja existeix**. 🧭 Gran Idea 2: *petit i acabat guanya gran i a mitges*.
 
-**🎒 Abans:** comptes Tinkercad de classe provats (entra-hi tu amb un compte d'alumne!); equips T2 anunciats; retorn del tiquet T1 preparat.
-**▶️ Obertura (10'):** retorn del tiquet del T1 («ens heu dit X, farem Y») + pregunta guia + Gran Idea 2.
-**Desenvolupament (grup sencer, navegador):**
+**🎒 Abans:** comptes Tinkercad de classe provats (entra-hi tu amb un compte d'alumne!); **les
+rajoles del rusc a les taules** (el rusc és desmuntat) i peus de rei; llista de **qui no té
+rajola** (rajola llisa: `Recursos/Plantilles_disseny/rajola_hexagonal_SA3.dxf`, 2' de làser cada
+una); equips T2 anunciats; retorn del tiquet T1 preparat.
+**▶️ Obertura (10'):** retorn del tiquet del T1 («ens heu dit que els projectes eren massa
+iguals: ara canviem la manera de començar») + repte: «fes que la teva cel·la surti de la paret».
+Qui no té rajola: «el teu medalló serà el teu símbol».
+**Desenvolupament (grup sencer, navegador):** l'alumnat segueix la **ruta de la SA4** (portada de
+la SA a la web) al seu ritme.
 
-1. **Del 2D al 3D (20')** — objectes quotidians, vistes, eixos X/Y/Z.
-2. **Comptes i interfície (20')** — accés, navegació 3D, pla de treball.
-3. **Reptes guiats (70')** — col·locar cossos, moure/escalar/girar, alinear, **agrupar** i **foradar**.
-**⏹️ Tancament (10'):** diari (rutina *Veig–Penso–Em pregunto* amb un objecte real: com el modelaria?).
+1. **Del 2D al 3D (15')** — vistes amb GeoGebra 3D.
+2. **Pràctica ① Mesura el rusc (25')** — peu de rei sobre la rajola real + entrar a Tinkercad.
+3. **Pràctica ② El disc de 56 mm (35')** — moure, escalar, alinear, tecla D.
+**⏹️ Tancament (10'):** diari (les 3 mides de la rajola + captura del disc).
 
 **📋 En acabar:** seguiment; anota qui es perd amb la navegació 3D (candidats a parella d'ajuda).
-**⚠️ Vigila:** el login del primer dia (contrasenyes, comptes bloquejats) pot menjar-se 20
-minuts — tingues el pla B de comptes escrit a mà.
+**⚠️ Vigila:** el login del primer dia pot menjar-se 20 minuts — tingues el pla B de comptes
+escrit a mà. Qui llegeix 10,0 al peu de rei està llegint cm.
 
 ---
 
-## Setmana 15 · SA4 · S2/3 — «Combinar cossos i forats» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 15 · SA4 · S2/3 — «Cos + forat» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** el truc central de Tinkercad: el forat que resta. I conèixer la impressora de prop.
 
-**🎒 Abans:** impressió de mostra llançada abans de classe (perquè hi hagi màquina en marxa per observar); reptes de `Reptes/Reptes_3D.md` triats.
-**▶️ Obertura (10'):** demo ràpida projectada: got, anella, lletres en relleu (forats + agrupar).
+**🎒 Abans:** impressió de mostra llançada abans de classe; **rajoles llises tallades** per a qui
+no en té; per al nivell 💪, **rajoles llises amb forat** (`rajola_llisa_forat10_SA4.dxf`) i **2-3
+mostres de tetons** impreses (`mostra_tetons_SA4.stl`, ~15 min).
+**▶️ Obertura (10'):** demo ràpida projectada: cilindre + cilindre buit → Agrupa = anella.
 
-- 💻 **Estudi de disseny:** pràctica guiada amb reptes curts de combinació (got, anella, inicial en relleu…), per parelles d'ajuda.
-- 🔧 **Estació Maker:** **demo de la P2S**: anatomia de la impressora, com neix una peça capa a capa, observació de la impressió en marxa, primera capa i per què és sagrada; vocabulari (filament, placa, adherència).
-**⏹️ Tancament (5'):** diari amb captura del progrés.
+- 💻 **Estudi de disseny (co-docent):** **Pràctica ③ Cos + forat** (anella, relleu i gravat, un
+  repte de `Reptes/Reptes_3D.md`), per parelles d'ajuda. La pràctica és autònoma: el co-docent
+  només mira la 🚩.
+- 🔧 **Estació Maker:** **demo de la P2S**: anatomia, com neix una peça capa a capa, primera capa i
+  per què és sagrada; vocabulari. Ensenya la **mostra de tetons** i el forat de la rajola llisa:
+  «la setmana vinent, qui faci 💪 triarà el seu tetó aquí».
+**⏹️ Tancament (5'):** diari amb captura de l'anella.
 
 **📋 En acabar:** seguiment.
 **⚠️ Vigila:** a Tinkercad tot sembla fàcil fins que cal *alinear*: insisteix en l'eina
@@ -408,24 +420,29 @@ d'alineació, evita el «a ull».
 
 ---
 
-## Setmana 16 · SA4 · S3/3 — «El meu objecte 3D + batch de placa» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 16 · SA4 · S3/3 — «El meu medalló + batch de placa» 🔁 rotació (obre Maker: **grup A**)
 
-**Fil del dia:** disseny lliure dins de límits (≤ ~50 mm, pla, sense suports) i el primer
+**Fil del dia:** disseny lliure dins de límits (≤ 56 mm, pla, sense suports) i el primer
 **batch de placa** del curs.
 
-**🎒 Abans:** PLA carregat, placa neta; carpeta `SA4/` de Drive a punt per als STL.
-**▶️ Obertura (10'):** els límits del disseny **són el repte** (Gran Idea 2), no una molèstia: només el que compleix límits entra a la placa.
+**🎒 Abans:** PLA carregat, placa neta; carpeta `SA4/` de Drive a punt per als STL; mostres de
+tetons i rajoles amb forat a l'estació Maker.
+**▶️ Obertura (10'):** els límits del disseny **són el repte** (Gran Idea 2): només el que cap en
+el cercle de 56 mm i s'imprimeix pla entra a la placa. Recorda els nivells 🌱🙂💪🌟.
 
-- 💻 **Estudi de disseny:** **disseny lliure** del clauer/figura (≥3 cossos + ≥1 forat) + **exportar STL** amb nom (`Nom_SA4_v1.stl`) a Drive.
-- 🔧 **Estació Maker:** amb els STL que van arribant, **muntar el batch de placa** a Bambu Studio amb els alumnes del torn (previsualització: temps i grams!) i **llançar la primera placa**.
-**⏸️ Mínim:** 3 cossos + 1 forat agrupats i exportats — amb això ja s'entra a placa.
+- 💻 **Estudi de disseny:** **Pràctica ④ El meu medalló** (al nivell de cadascú) + **Pràctica ⑤**:
+  exportar `Nom_SA4_v1.stl` a Drive.
+- 🔧 **Estació Maker:** qui fa 💪 prova la **mostra de tetons** al forat i tria el diàmetre; amb els
+  STL que van arribant, **muntar el batch de placa** a Bambu Studio (temps i grams!) i **llançar la
+  primera placa** (12-16 medallons per placa).
+**⏸️ Mínim:** medalló 🌱 (3 cossos + 1 forat) agrupat i exportat — amb això ja s'entra a placa.
 **⏹️ Tancament (10'):** diari + autoavaluació amb la rúbrica amigable.
 
 **📋 En acabar:** STL amb noms a Drive → checklist → full de progrés. **Programa les plaques
-restants fora d'horari**: tothom ha de tenir la seva peça abans de la setmana 17.
+restants fora d'horari**: tothom ha de tenir el seu medalló abans de la setmana 17.
 📲 **Publica el qüestionari de repàs SA4** al Classroom (DRAFT al tema SA4).
-**⚠️ Vigila:** el que exporta sense agrupar (STL buit o a trossos) i el que fa un drac de 12 cm.
-El límit és el filtre, no tu.
+**⚠️ Vigila:** el que exporta sense agrupar (STL buit o a trossos) i el medalló de 12 cm. El límit
+és el filtre, no tu. **Mai rajoles senceres en 3D** (4 h per placa de 4).
 
 ---
 
@@ -435,6 +452,7 @@ El límit és el filtre, no tu.
 parelles, versió 2 — la iteració **en digital**, abans de gastar filament.
 
 **🎒 Abans:** regles i peus de rei; banc de problemes-tipus per a qui no trobi idea; recupera de les fitxes SA0 el «què t'agradaria fabricar» (connecta!).
+**🐝 Primer de tot (10'):** cada alumne **col·loca el seu medalló** a la rajola (cola, cinta o tetó) i fa la foto d'abans i després (Pràctica ⑤ de la SA4). Si hi ha temps a final de trimestre, es torna a muntar el rusc per a la Fira del T2.
 **▶️ Obertura (10'):** 🎯 *feed-forward* + límits del repte des del minut zero: **< 1 h i < 40 g** (ho dirà Bambu Studio).
 **Desenvolupament:**
 

@@ -1,4 +1,4 @@
-# SA4 — «Del 2D al 3D»
+# SA4 — «Del 2D al 3D» · 🐝 El rusc agafa volum
 
 | | |
 |---|---|
@@ -7,7 +7,7 @@
 | **Trimestre** | 2n |
 | **Temporització** | 3 sessions de 2 h (setmanes 14–16) |
 | **Eix** | Modelatge 3D (iniciació a Tinkercad) |
-| **Producte final** | Un **clauer o figura 3D** modelat i exportat en STL (i imprès de mostra) |
+| **Producte final** | Un **medalló 3D** (≤ 56 mm) per a una rajola del rusc, modelat, exportat en STL i imprès en un *batch* de placa |
 
 ---
 
@@ -16,8 +16,29 @@
 Saltem a la tercera dimensió. Aprendrem a pensar en volum i a modelar objectes amb **Tinkercad**,
 una eina senzilla i potent. Descobrirem com combinar cossos i com els "forats" resten material.
 
-> **Repte:** «Modela el teu **clauer o figura 3D** combinant com a mínim 3 cossos i 1 forat, i
-> exporta'l a punt per imprimir.» Connecta amb la SA1 (ara el clauer és en volum!).
+> **Repte:** «Fes que la teva cel·la del rusc surti de la paret.» Cada alumne modela un
+> **medalló 3D** (cap en el cercle de 56 mm del símbol) que es col·loca al centre d'una rajola
+> del rusc de la SA3: ≥3 cossos + 1 forat, exportat a punt per imprimir.
+
+**Per què el rusc i no un clauer 3D.** Al T1 els quatre projectes van seguir el mateix cicle
+(paper → Inkscape → tall) i a l'alumnat se li va fer monòton; un clauer 3D hauria repetit
+l'objecte de la SA1. Ara el punt de partida canvia: **no es comença dibuixant, es comença
+mesurant una cosa que ja existeix** (la rajola). I la SA4 lliga el T1 amb el T2.
+
+**Qui no va acabar la rajola de la SA3** no queda fora: el docent li talla una **rajola llisa**
+(`Recursos/Plantilles_disseny/rajola_hexagonal_SA3.dxf`, només contorn, 2 minuts de làser) i el
+medalló és el seu símbol. Tothom fa la mateixa tasca; ningú no fa «la recuperació».
+
+| Nivell | Medalló | Què afegeix |
+|:------:|---------|-------------|
+| 🌱 | **Bàsic** (criteris d'èxit) | ≥3 cossos + 1 forat, ≤ 56 mm, gruix ≥ 3 mm, pla i sense suports. Es fixa amb cola o cinta de doble cara |
+| 🙂 | **En capes** | 2-3 alçades (fons 3 mm, motiu +2, detall +1): pensar en Z |
+| 💪 | **Amb tetó** | Encaixa al forat de 10 mm de la rajola llisa amb forat (`rajola_llisa_forat10_SA4.dxf`). **Tolerància** trobada amb la **mostra de tetons** (`mostra_tetons_SA4.stl`, 9,4-10,0 mm): el kerf del 3D |
+| 🌟 | **Peça funcional del rusc** | Connector especial, ganxo o peu que entra a la cua d'oronella (10/15/8 mm): mesura real + tolerància (Pràctica 6, fora de la ruta) |
+
+> 🖨️ **Impressió:** un medalló fa uns 8-10 g i uns 20 min; en caben 12-16 per placa de la P2S
+> (unes 2 plaques per grup). **Mai rajoles senceres en 3D**: 100 × 115 mm seria una placa de
+> 4 h per cada 4 alumnes.
 
 ## 🎯 Pregunta guia
 > «Com passo d'una idea plana a un objecte amb volum que es pugui imprimir?»
@@ -37,14 +58,15 @@ una eina senzilla i potent. Descobrirem com combinar cossos i com els "forats" r
 
 - [ ] El meu model combina ≥3 cossos i ≥1 forat.
 - [ ] Té **gruix ≥3 mm** perquè no es trenqui.
-- [ ] He comprovat les mides: fa **com a màxim ~50 mm** i s'imprimiria **pla i sense suports**
+- [ ] He comprovat les mides: cap en el **cercle de 56 mm** de la rajola i s'imprimiria **pla i sense suports**
   (mirant-lo de costat, res no sobresurt en l'aire per sota) — així cap al *batch* de placa.
 
 - [ ] L'he exportat en **STL**.
-- [ ] ⭐ *Ampliació:* el meu nom o inicial **en relleu**.
+- [ ] El medalló és **al seu lloc al rusc** (foto d'abans i després al diari).
+- [ ] ⭐ *Ampliació:* medalló en capes (🙂), amb tetó (💪) o peça funcional del rusc (🌟).
 
 ## 🔑 Vocabulari clau (word wall)
-`volum` · `eix X/Y/Z` · `cos` · `buit (forat)` · `agrupar` · `escala` · `STL` · `batch de placa (molts models, una impressió)`
+`volum` · `eix X/Y/Z` · `cos` · `buit (forat)` · `agrupar` · `escala` · `STL` · `tolerància` · `batch de placa (molts models, una impressió)`
 
 ## 2. Competències específiques i criteris avaluats
 
@@ -62,69 +84,81 @@ una eina senzilla i potent. Descobrirem com combinar cossos i com els "forats" r
 
 ## 4. Seqüència de sessions
 
-> 🔁 **En desdoblament:** la seqüència està escrita en lineal (2 h); el repartiment real per
-> estacions (qui fa què a cada torn de 50', dia a dia) és al `00_Diari_de_classe_docent.md`,
-> setmanes 14–16.
+> 🧭 **Format «passos autònoms»** (com al curs de Robòtica): l'alumnat treballa amb la **ruta**
+> (`Ruta_alumnat.md`, és la portada de la SA a la web) i cinc pràctiques curtes de passos
+> numerats. Cadascú avança al seu ritme; les 🚩 marquen on ha de ser al final de cada sessió.
+> El docent fa una **arrencada de 5-10'** per sessió sobre la pràctica de la 🚩.
+>
+> 🔁 **En desdoblament:** les pràctiques es fan a l'**estudi de disseny** amb el co-docent
+> (són autònomes); l'**estació Maker** fa el que necessita màquina. Repartiment dia a dia:
+> `00_Diari_de_classe_docent.md`, setmanes 14–16.
 
-### Sessió 1 — Benvinguda al 3D + Tinkercad bàsic (2 h)
-1. **Del 2D al 3D (20')**: del pla al volum; exemples d'objectes 3D quotidians; **vistes amb
-   GeoGebra 3D** (girar una figura i endevinar les vistes davant/costat/dalt —
-   `Simulacions/Simuladors_disseny_2D_3D.md`): 10' de gimnàstica d'ull abans de tocar Tinkercad.
+| Pràctica | Fitxer | Sessió | ⏱️ |
+|----------|--------|:------:|:--:|
+| ① Mesura el rusc | `Practica_1_Mesura_el_rusc.md` | S1 | 25' |
+| ② El disc de 56 mm | `Practica_2_El_disc_de_56_mm.md` | S1 | 35' |
+| ③ Cos + forat | `Practica_3_Cos_mes_forat.md` | S2 | 45' |
+| ④ El meu medalló (producte) | `Practica_4_El_meu_medallo.md` | S3 | 50-70' |
+| ⑤ Al batch i al rusc | `Practica_5_Al_batch_i_al_rusc.md` | S3 + peça | 20' + 10' |
+| ⭐ La peça funcional del rusc | `Practica_6_Peca_funcional_del_rusc.md` | fora de ruta | 50' |
 
-2. **Comptes i interfície (20')**: accés a Tinkercad (compte de classe), navegació 3D, pla de treball.
-3. **Reptes guiats (70')**: col·locar cossos, **moure/escalar/girar** i **alinear** — fins a
-   dominar-los. **Agrupar** i **foradar** només com a tastet final de 10': són el plat fort de
-   la sessió 2, no cal patir-hi avui.
-
+### Sessió 1 — Mesura el rusc + Tinkercad bàsic (2 h)
+1. **Arrencada (10')**: les rajoles del rusc **a les taules** (està desmuntat). Pregunta: «si
+   el vostre símbol sortís de la paret, quant podria sobresortir?». Recordeu qui no té rajola:
+   tindrà la rajola llisa.
+2. **Del 2D al 3D (15')**: vistes amb **GeoGebra 3D** (`Simulacions/Simuladors_disseny_2D_3D.md`).
+3. **Pràctiques ① i ② (70')**: peu de rei sobre la rajola real, comptes de Tinkercad, moure,
+   escalar, alinear, tecla D. El mínim és el disc de 56 × 56 × 3 mm.
 4. **Diari (10')**.
 
-> ⏸️ **Mínim d'avui**: em moc pel pla de treball sense perdre'm i he col·locat, escalat i
-> alineat **2-3 cossos**. (Agrupar i foradar es dominen la sessió vinent.)
+> ⏸️ **Mínim d'avui**: les mides de la rajola al diari i el **disc de 56 mm** a Tinkercad.
 
-### Sessió 2 — Combinar cossos (2 h)
-1. **Demo: forats i agrupacions (25')**: fer un got, una anella, lletres en relleu.
-2. **Pràctica guiada (75')**: reptes curts de combinació (vegeu `Reptes/Reptes_3D.md`).
-3. **Diari (20')**: captura del progrés.
+### Sessió 2 — Cos + forat (2 h)
+1. **Arrencada (10')**: demo projectada de cos + forat + agrupar (l'anella).
+2. **Pràctica ③ (estudi de disseny)** + **demo de la P2S (estació Maker)**: anatomia, primera
+   capa, vocabulari.
+3. **Docent:** talla les **rajoles llises** que calguin (DXF de la SA3) i, per al nivell 💪, les
+   **rajoles llises amb forat** i imprimeix **2-3 mostres de tetons** per a l'estació.
+4. **Diari (10')**.
 
-> ⏸️ **Mínim d'avui**: un **got o una anella** acabats — un cos + un forat, **agrupats** (el
-> truc que ho és tot a Tinkercad). Amb això, el disseny lliure de la sessió 3 ja és teu.
+> ⏸️ **Mínim d'avui**: una **anella** (cos + forat **agrupats**). Amb això, el medalló ja és teu.
 
-### Sessió 3 — El meu objecte 3D + exportar (2 h)
-1. **Disseny lliure del clauer/figura (70')**: ≥3 cossos + 1 forat, mides raonables (cap a 50 mm)
-   i **sense suports** (condició per entrar al *batch* de placa).
+### Sessió 3 — El meu medalló + batch de placa (2 h)
+1. **Arrencada (10')**: els **límits són el repte** (Gran Idea 2): 56 mm, pla, sense suports.
+2. **Pràctica ④ (70')**: medalló al nivell triat; qui fa 💪 prova la **mostra de tetons** al
+   forat de la rajola llisa (estació Maker) i tria el diàmetre.
+3. **Pràctica ⑤ (30')**: exportar `ElTeuNom_SA4_v1.stl`, Drive, i el **batch de placa** a Bambu
+   Studio amb el torn (temps i grams).
+4. **Autoavaluació (10')**.
 
-2. **Exportar STL (20')**: Exporta → .STL; comprovar mides.
-3. **Batch de placa (20')**: el docent agrupa **diversos models del grup en una sola placa** a
-   Bambu Studio (*batch* de placa, vegeu `Programació didàctica/Gestio_temps_maquina_fabricacio.md`
-   §2B) i llança la impressió; observació del procés i de la previsualització (temps i grams).
-   La resta de plaques s'imprimeixen fora d'horari perquè **tothom** tingui la seva peça.
-4. **Avaluació i diari (10')**.
+> ⏸️ **Mínim d'avui**: medalló 🌱 agrupat i exportat amb nom. Les plaques restants, fora
+> d'horari. **Col·locació al rusc:** a l'inici de la SA5 (10'), amb la foto d'abans i després.
 
-> ⏸️ **Mínim d'avui**: 3 cossos + 1 forat, agrupats i exportats — el nom en relleu i els
-> detalls extres són ampliació. Amb el mínim exportat, la peça entra al batch de placa.
->
-> 🔗 **Pont a SA5** (per a qui acaba abans, o com a deure voluntari): repte express «llegeix el
-> laminador» — obre un STL a Bambu Studio, lamina'l amb **2 perfils diferents** i apunta al
-> diari **temps i grams** de cadascun. El salt de SA4 a SA5 és el més gran del curs (de modelar
-> a tot el flux disseny→laminat→impressió): qui ha fet el pont arriba a SA5 amb el laminador
-> ja vist.
+> 🔗 **Pont a SA5** (per a qui acaba abans): repte express «llegeix el laminador» — obre un STL a
+> Bambu Studio, lamina'l amb **2 perfils diferents** i apunta al diari **temps i grams**.
 
 ## 5. Producte final
-Model 3D propi exportat en STL i imprès dins el **batch de placa** del grup (a classe o fora
-d'horari) + diari amb captures.
+**Medalló 3D** propi (≤ 56 mm) exportat en STL, imprès dins el **batch de placa** del grup i
+**col·locat a la seva rajola del rusc** + diari amb captures i la foto d'abans i després.
 
 ## 6. Atenció a la diversitat (DUA)
 > 📌 Adaptacions completes (per barrera i per màquina) i la fila d'aquesta SA:
 > `Programació didàctica/DUA_adaptacions_SA.md`.
 
 - Reptes guiats amb captures pas a pas; vídeos curts.
-- Repte base (clauer pla amb relleu) i ampliació ⭐ (figura amb diverses peces, detalls).
+- Quatre nivells del mateix medalló (🌱🙂💪🌟): tothom fa la mateixa tasca, a la seva mida.
+- **Alumnat sense rajola de la SA3:** rajola llisa tallada pel docent; el medalló és el seu
+  símbol. És una segona oportunitat d'entrar al rusc, no una tasca de recuperació.
+- Pràctiques en passos curts amb imatge dins del pas (llegibles al mòbil i al Chromebook).
 - Treball per parelles d'ajuda mútua.
 
 ## 7. Recursos i materials
 - 🎬 Càpsula «Inspira't»: **El volum que ajuda (adaptadors 3D per a mobilitat reduïda)** — guió de 5 minuts a `Recursos/Capsules_inspirat.md` §SA4.
 - Ordinadors/tauletes amb navegador; comptes de Tinkercad (classe).
-- Impressora Bambu Lab P2S + Bambu Studio (per a la mostra).
+- Impressora Bambu Lab P2S + Bambu Studio (batch de placa dels medallons).
+- Rajoles del rusc (desmuntat), peus de rei, rajoles llises (`Recursos/Plantilles_disseny/rajola_hexagonal_SA3.dxf`)
+  i amb forat de 10 mm (`rajola_llisa_forat10_SA4.dxf`), mostra de tetons
+  (`mostra_tetons_SA4.stl`; generadors i ús a `Recursos/Plantilles_disseny/README.md`).
 - `Simulacions/Simuladors_disseny_2D_3D.md` i `Simulacions/Laboratoris_virtuals.md` (GeoGebra 3D
   per practicar vistes i volum abans de Tinkercad). `Fitxa_alumnat.md` · `Rubrica_SA4.md`.
 
@@ -147,7 +181,7 @@ modelaria amb cossos i forats.
 
 | Evidència (sessió d'on surt) | Instrument | Qui avalua | Criteris |
 |------------------------------|-----------|------------|----------|
-| **Model 3D exportat en STL** (≥3 cossos + 1 forat, dins els límits) (S3) | Checklist de criteris d'èxit + fila CA2.2 de `Rubrica_SA4.md` | Docent + autoaval. | CA2.2, CA2.3 |
+| **Medalló 3D exportat en STL** (≥3 cossos + 1 forat, ≤ 56 mm) i col·locat al rusc (S3) | Checklist de criteris d'èxit + fila CA2.2 de `Rubrica_SA4.md` | Docent + autoaval. | CA2.2, CA2.3 |
 | **Diari amb captures** del progrés (S1-S3) + tancament amb 🎯 | Pauta del diari | Docent | CA5.2, CA1.4 |
 | **Treball i actitud** (contínua) | `Avaluació/Full_seguiment_grup.md` (+/-/!) | Els dos docents | CA6.1, CA5.1 |
 | **Autoavaluació** (S3) | Rúbrica amigable 🌱🙂💪🌟 | Alumne | contrast |

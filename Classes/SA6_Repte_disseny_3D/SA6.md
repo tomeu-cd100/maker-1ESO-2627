@@ -78,6 +78,22 @@ un joc. És un projecte complet que combina empatia, disseny, fabricació i comu
 
 ## 4. Seqüència de sessions
 
+> 🧭 **Format «passos autònoms»** (com a la SA4 i al curs de Robòtica): l'alumnat treballa amb la
+> **ruta** (`Ruta_alumnat.md`, és la portada de la SA a la web) i pràctiques curtes de passos
+> numerats, al seu ritme; les 🚩 marquen on ha de ser al final de cada sessió. Les sessions de
+> sota són la versió docent de la mateixa seqüència. Arrencada de 5-10' per sessió sobre la
+> pràctica de la 🚩.
+
+| Pràctica | Fitxer | Sessió |
+|----------|--------|:------:|
+| 1 · Tria el repte i l'usuari | `Practica_1_Tria_repte_i_usuari.md` | S1 |
+| 2 · Entrevista i requisits | `Practica_2_Entrevista_i_requisits.md` | S1 |
+| 3 · Idees, peces i mida comuna | `Practica_3_Idea_peces_i_mida_comuna.md` | S1 |
+| 4 · La meva peça: v1 i v2 | `Practica_4_La_meva_peca_v1_v2.md` | S2 |
+| 5 · Imprimim en equip | `Practica_5_Imprimim_en_equip.md` | S3 |
+| 6 · Munta i prova amb l'usuari | `Practica_6_Munta_i_prova_amb_usuari.md` | S4 |
+| 7 · Millora i Fira del T2 (producte) | `Practica_7_Millora_i_Fira.md` | S5 |
+
 > 🔁 **En desdoblament:** la seqüència està escrita en lineal (2 h); el repartiment real per
 > estacions (qui fa què a cada torn de 50', dia a dia) és al `00_Diari_de_classe_docent.md`,
 > setmanes 21–25.
