@@ -147,16 +147,16 @@ a la rajola o 🌟 una peça per al rusc. Com a màxim **56 mm** i sense parts p
 la **placa compartida** amb els de tothom. Exportaràs el teu primer **STL**.
 **⏸️ Mínim d'avui:** 3 cossos + 1 forat, agrupats i exportats amb nom (`Nom_SA4_v1.stl`).
 
-### Setmana 17 — Una peça que resol una molèstia 📐 👥
-**Què farem:** arrenca la **peça útil**: mesurar de veritat (regle i peu de rei), modelar la
-**versió 1** i millorar-la amb la revisió d'un company → **versió 2**. Iterar en digital no
-gasta filament!
-**🎒 Vine amb:** una molèstia petita del teu dia a dia que una peça impresa podria resoldre.
-**⏸️ Mínim d'avui:** mides reals preses + v1 modelada.
+### Setmana 17 — Una peça per a tu 📐 👥
+**Què farem:** tries un **objecte per a tu** (suport de mòbil, portabolis, aguanta-pàgines, ganxo
+de taula…) i el teu **nivell** 🌱🙂💪🌟. Mesures la cosa que hi ha d'encaixar, dissenyes una
+**tira de toleràncies** per provar-ne la mida i fas la **versió 1** i la **versió 2**.
+**🎒 Vine amb:** **la cosa que ha d'encaixar**: el mòbil amb funda, els teus bolis, el teu llibre…
+**⏸️ Mínim d'avui:** mida clau mesurada + tira a Drive + v1 modelada.
 
 ### Setmana 18 — Laminar + carnet 🟠 + kanban 🖨️ 🔁
-**Què farem:** convertir el model en instruccions per a la impressora (**laminar** amb Bambu
-Studio), amb dos límits que són llei: **menys d'1 hora i menys de 40 grams**. Checkpoint del
+**Què farem:** provar la teva **tira de toleràncies** i posar la mida bona a la v2. Després,
+convertir el model en instruccions per a la impressora (**laminar** amb Bambu Studio), amb dos límits que són llei: **menys d'1 hora i menys de 40 grams**. Checkpoint del
 **carnet 🟠 d'impressora** i estrena del **kanban**: la cua justa on tothom imprimeix.
 **En sortir sabràs:** si la teva peça compleix els límits — i si no, què retallar.
 
@@ -167,10 +167,11 @@ per al **Museu dels Errors** i a analitzar què ha passat.
 **🎒 No te n'oblidis:** omplir la **fitxa tècnica** de la teva peça i una targeta del Museu.
 
 ### Setmana 20 — Funciona de veritat? ✅ 🔁
-**Què farem:** retirar suports, llimar i fer **la prova de veritat**: la peça al seu lloc real
-fent la seva feina. Galeria de peces útils i coavaluació.
-**En sortir tindràs:** una peça impresa que resol la teva molèstia — o una iteració pendent
-ben documentada (també val!).
+**Què farem:** retirar suports, llimar, muntar el kit i fer **la prova de veritat**: l'objecte
+amb la teva cosa. Galeria, coavaluació i **rànquing d'optimització**: qui fa la mateixa feina amb
+menys grams?
+**En sortir tindràs:** un objecte teu que funciona — o una iteració pendent ben documentada
+(també val!).
 
 ### Setmana 21 — ⭐ Dissenyeu per a algú de veritat 🤝 👥
 **Què farem:** arrenca el projecte estrella del T2: resoldre un **problema real d'una persona

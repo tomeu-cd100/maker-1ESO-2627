@@ -18,7 +18,7 @@ import re
 
 SAS = (4, 5, 6)
 CARPETA = {4: "SA4_Del_2D_al_3D", 5: "SA5_Modelatge_3D_funcional", 6: "SA6_Repte_disseny_3D"}
-NOM_SA = {4: "El rusc agafa volum", 5: "Una peça que resol", 6: "Dissenyem per a algú"}
+NOM_SA = {4: "El rusc agafa volum", 5: "Una peça per a tu", 6: "Dissenyem per a algú"}
 
 # n (número al plànol) · sa · sessió · fitxer · etiqueta curta (dins la cel·la) · ⭐ fora de ruta
 _DADES = [
@@ -28,13 +28,14 @@ _DADES = [
     (4, "S3", "Practica_4_El_meu_medallo.md", "Medalló"),
     (4, "S3", "Practica_5_Al_batch_i_al_rusc.md", "Al rusc"),
     (4, "⭐", "Practica_6_Peca_funcional_del_rusc.md", "⭐ Peça"),
-    (5, "S1", "Practica_1_La_molestia_i_les_mides.md", "Mides"),
+    (5, "S1", "Practica_1_Tria_objecte_i_mesura.md", "Objecte"),
     (5, "S1", "Practica_2_La_versio_1.md", "v1"),
     (5, "S1", "Practica_3_Revisio_i_versio_2.md", "v2"),
-    (5, "S2", "Practica_4_Lamina_dins_els_limits.md", "Laminat"),
-    (5, "S2", "Practica_5_A_la_cua.md", "Cua"),
-    (5, "S3", "Practica_6_Fitxa_tecnica_i_errors.md", "Errors"),
-    (5, "S4", "Practica_7_Postproces_i_prova.md", "Prova"),
+    (5, "S2", "Practica_4_La_tira_de_tolerancies.md", "Tira"),
+    (5, "S2", "Practica_5_Lamina_dins_els_limits.md", "Laminat"),
+    (5, "S2", "Practica_6_A_la_cua.md", "Cua"),
+    (5, "S3", "Practica_7_Fitxa_tecnica_i_errors.md", "Errors"),
+    (5, "S4", "Practica_8_Postproces_i_prova.md", "Prova"),
     (6, "S1", "Practica_1_Tria_repte_i_usuari.md", "Repte"),
     (6, "S1", "Practica_2_Entrevista_i_requisits.md", "Usuari"),
     (6, "S1", "Practica_3_Idea_peces_i_mida_comuna.md", "Peces"),

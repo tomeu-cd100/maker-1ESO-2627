@@ -446,23 +446,24 @@ restants fora d'horari**: tothom ha de tenir el seu medalló abans de la setmana
 
 ---
 
-## Setmana 17 · SA5 · S1/4 — «Mesurar la realitat, v1 → v2» 👥 grup sencer
+## Setmana 17 · SA5 · S1/4 — «Una peça per a tu: mida clau, tira i v1 → v2» 👥 grup sencer
 
-**Fil del dia:** el 3D ara resol una molèstia real. Mides reals, versió 1, revisió per
+**Fil del dia:** un objecte per a ells (catàleg amb nivells 🌱🙂💪🌟) que **encaixa amb una cosa
+seva**. Mida clau amb el peu de rei, **tira de toleràncies** a Drive, versió 1, revisió per
 parelles, versió 2 — la iteració **en digital**, abans de gastar filament.
 
-**🎒 Abans:** regles i peus de rei; banc de problemes-tipus per a qui no trobi idea; recupera de les fitxes SA0 el «què t'agradaria fabricar» (connecta!).
+**🎒 Abans:** peus de rei; avís la setmana anterior: **«porteu el mòbil amb funda, l'estoig, el llibre…»** (la cosa que ha d'encaixar); catàleg projectat; recupera de les fitxes SA0 el «què t'agradaria fabricar» (connecta!).
 **🐝 Primer de tot (10'):** cada alumne **col·loca el seu medalló** a la rajola (cola, cinta o tetó) i fa la foto d'abans i després (Pràctica ⑤ de la SA4). Si hi ha temps a final de trimestre, es torna a muntar el rusc per a la Fira del T2.
 **▶️ Obertura (10'):** 🎯 *feed-forward* + límits del repte des del minut zero: **< 1 h i < 40 g** (ho dirà Bambu Studio).
 **Desenvolupament:**
 
-1. **Repte + mesurar (30')** — identificar la necessitat i prendre **mides reals** de l'objecte/espai.
-2. **Modelar v1 (65')** — mides correctes, gruix de paret **≥3 mm** (el llindar de sempre), evitar suports.
+1. **Catàleg, mida clau i tira (45', Pràctica ①)** — objecte i nivell, mida clau amb el peu de rei, tres mides de prova (+0,2/+0,4/+0,6) i **tira de toleràncies a Drive**.
+2. **Modelar v1 (50', Pràctica ②)** — al nivell triat; gruix de paret **≥3 mm**, evitar suports.
 3. **Revisió per parelles (15')** — checklist d'imprimibilitat de la fitxa → cadascú fa la **v2** (evidència de CA1.4!).
-**⏸️ Mínim:** mides preses + v1 modelada; si la revisió no hi cap, obre-hi la setmana 18.
+**⏸️ Mínim:** mida clau + **tira a Drive** + v1 modelada; si la revisió no hi cap, obre-hi la setmana 18.
 **⏹️ Tancament (10'):** diari amb captura v1 i v2 + «què he canviat i per què».
 
-**📋 En acabar:** seguiment; llista de qui té v2 llesta (entren primers a laminar).
+**📋 En acabar:** 🖨️ **imprimeix totes les tires en una placa** (unes 2 g i uns 10 min cadascuna) i deixa-les per ordre a la safata; seguiment; llista de qui té v2 llesta (entren primers a laminar).
 **⚠️ Vigila:** mides inventades («més o menys així») = peça que no funciona a la S4. El peu de
 rei a la mà és mig aprovat.
 
@@ -474,9 +475,9 @@ rei a la mà és mig aprovat.
 d'impressió amb kanban que governarà tres setmanes.
 
 **🎒 Abans:** **kanban a la paret** (Per imprimir · Imprimint · Fet — una targeta per placa, mateix nom que el fitxer); Bambu Studio operatiu; carnets 🟠.
-**▶️ Obertura (10'):** com funciona la cua justa: el kanban decideix, no qui crida més.
+**▶️ Obertura (10'):** **cadascú prova la seva tira** (Pràctica ④): tria el forat que «entra i no balla» i el posa a la v2. Després, com funciona la cua justa: el kanban decideix, no qui crida més.
 
-- 🔧 **Estació Maker:** **laminat per torns** (orientar, capa, farciment 15-20 %, brim) → comprovar **< 1 h / < 40 g** (si se supera: una iteració més!) → **checkpoint carnet 🟠** (3 preguntes + enviar amb supervisió) → **batches de placa** (4-8 peces compatibles) a la cua kanban. Si la peça té encaix: **mostra de tolerància** compartida primer.
+- 🔧 **Estació Maker:** **laminat per torns** (orientar, capa, farciment 15-20 %, brim) → comprovar **< 1 h / < 40 g** (si se supera: una iteració més!) → **checkpoint carnet 🟠** (3 preguntes + enviar amb supervisió) → **batches de placa** (4-8 peces compatibles; les d'un kit, juntes) a la cua kanban.
 - 💻 **Estudi de disseny:** polir v2, **fitxa tècnica** (mides, paràmetres), reptes 3D; parelles d'ajuda per a qui encara no té v2.
 **⏹️ Tancament (5'):** diari.
 
@@ -511,9 +512,9 @@ d'anàlisi d'errors feta. Tingues-ne el reflex.
 **🎒 Abans:** alicates de tall, llimes; totes les plaques impreses (les últimes, fora d'horari aquesta setmana).
 **▶️ Obertura (10'):** recordar criteris d'èxit; com es fa una prova de funcionalitat honesta.
 
-- 🔧 **Estació Maker:** retirar suports/brim, llimar, **prova de funcionalitat real** (al lloc real si es pot: el ganxo al seu marc, el suport amb el seu mòbil).
+- 🔧 **Estació Maker:** retirar suports/brim, llimar, **muntar els kits sense cola**, **prova de funcionalitat real** amb la cosa de l'alumne (el suport amb el seu mòbil, el ganxo a la seva taula). **Rànquing d'optimització** a la pissarra: per objecte i nivell, mateixa funció amb menys grams (només hi entra el que funciona; no compta per a la nota).
 - 💻 **Estudi de disseny:** acabar la **fitxa tècnica**, entrada llarga de diari (tancament de SA), autoavaluació.
-**⏹️ Tancament (15', conjunt):** **galeria** de peces útils + coavaluació + tiquet de sortida.
+**⏹️ Tancament (15', conjunt):** **galeria** d'objectes + guanyadors del rànquing + coavaluació + tiquet de sortida.
 
 **📋 En acabar:** checklist + fitxa tècnica → full de progrés.
 📲 **Publica el qüestionari de repàs SA5** al Classroom (DRAFT al tema SA5).

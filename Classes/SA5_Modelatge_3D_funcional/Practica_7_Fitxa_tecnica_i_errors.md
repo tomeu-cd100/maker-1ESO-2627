@@ -1,4 +1,4 @@
-# Pràctica 6 · Fitxa tècnica i Museu dels Errors
+# Pràctica 7 · Fitxa tècnica i Museu dels Errors
 
 <div class="cap-practica" markdown="1">
 
@@ -39,7 +39,7 @@ rutina: **Què ha passat? / Per què? / Com ho evito?**
 
 📔 Al diari: la rutina de l'error, amb una foto de la peça del Museu.
 
-Després, quan tinguis la peça impresa, passa a la [Pràctica 7](Practica_7_Postproces_i_prova.md).
+Després, quan tinguis la peça impresa, passa a la [Pràctica 8](Practica_8_Postproces_i_prova.md).
 
 ⭐ **Si acabes abans:** ajuda un altre equip o fes un repte «llampec» de `Reptes/Reptes_3D.md`.
 

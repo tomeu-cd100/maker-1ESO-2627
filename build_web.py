@@ -61,7 +61,7 @@ SA_CARDS = [
     ("SA2", "Dissenyem en 2D", "1r trim.", "📐 Marcapàgines o etiqueta", "SA2_Dissenyem_en_2D"),
     ("SA3", "Projecte làser: la meva identitat", "1r trim. ⭐", "🐝 La meva rajola al rusc de la classe", "SA3_Projecte_laser_identitat"),
     ("SA4", "Del 2D al 3D", "2n trim.", "🐝 Medalló 3D per al rusc", "SA4_Del_2D_al_3D"),
-    ("SA5", "Modelatge 3D funcional", "2n trim.", "🔧 Peça útil impresa", "SA5_Modelatge_3D_funcional"),
+    ("SA5", "Modelatge 3D funcional", "2n trim.", "🔧 Un objecte per a tu, amb encaix", "SA5_Modelatge_3D_funcional"),
     ("SA6", "Repte de disseny 3D", "2n trim. ⭐", "🤝 Solució per a un usuari real", "SA6_Repte_disseny_3D"),
     ("SA7", "Captura el món en 360", "3r trim.", "🌐 Tour virtual del centre", "SA7_Captura_360"),
     ("SA8", "Explorem la Realitat Virtual", "3r trim.", "🥽 Escena VR interactiva", "SA8_Explorem_la_VR"),

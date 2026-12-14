@@ -1,8 +1,8 @@
-# Pràctica 7 · Postprocés i prova (producte)
+# Pràctica 8 · Postprocés i prova (producte)
 
 <div class="cap-practica" markdown="1">
 
-❓ **La pregunta:** La meva peça resol de veritat la molèstia?
+❓ **La pregunta:** El meu objecte funciona de veritat amb les meves coses?
 
 🎯 **Avui aconseguiràs:** deixar la peça neta, provar-la al seu lloc i saber què milloraries.
 
@@ -21,25 +21,34 @@ Llima les rebaves.
 
 ✅ **Comprova:** la peça no punxa ni té fils.
 
-### Pas 2 · Prova-la de veritat
+### Pas 2 · Munta-la i prova-la de veritat
 
-Posa la peça al seu lloc: el mòbil al suport, el cable al ganxo…
+Si és un kit o un mòdul, **munta'l** (sense cola: ha d'aguantar per l'encaix). Posa-hi el teu
+objecte: el mòbil al suport, els bolis als forats, la motxilla al ganxo…
 
 ✍️ **Apunta-ho:** funciona? **Sí / No / A mitges**, i per què.
 
 ### Pas 3 · Decideix la v3
 
-Pensa què canviaries si la tornessis a fer: mida, tolerància, gruix, orientació.
+Pensa què canviaries si la tornessis a fer: mida, tolerància, gruix, orientació, menys grams.
 
 ✅ **Comprova:** tens **una** millora concreta, amb números si pot ser.
 
-### Pas 4 · Galeria i coavaluació
+### Pas 4 · Entra al rànquing d'optimització
+
+Apunta a la **pissarra del rànquing** el teu objecte, el nivell i els **grams** de Bambu Studio. Per
+cada tipus d'objecte i nivell guanya qui fa **la mateixa funció amb menys grams**. No compta per a
+la nota.
+
+✅ **Comprova:** la teva peça hi és, i només hi entra si **funciona** (pas 2).
+
+### Pas 5 · Galeria i coavaluació
 
 Exposa la peça a la galeria de la classe i valora la d'un company amb la rúbrica amigable.
 
 ✅ **Comprova:** has deixat un comentari útil a un company.
 
-### Pas 5 · Apunta i guarda
+### Pas 6 · Apunta i guarda
 
 📔 Al diari: foto de la peça funcionant, el «Sí / No / A mitges» i la millora per a la v3.
 
@@ -54,6 +63,7 @@ Ara toca l'[🏁 Entrega final](Ruta_alumnat.md) de la SA5.
 |-----------|---------|----------------|
 | El suport no surt | Massa enganxat | Gira'l amb les alicates, no estiris |
 | No encaixa | Tolerància massa petita | Llima una mica, i a la v3, més marge |
+| El kit es desmunta sol | Ranures massa amples | A la v3, 0,1-0,2 mm menys; ara, un tros de paper a la ranura |
 
 </details>
 

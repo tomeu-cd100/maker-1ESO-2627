@@ -17,7 +17,8 @@
 ### Pas 1 · Intercanvia el disseny
 
 Ensenya la teva v1 a la parella i mira la seva. Fes servir el **checklist d'imprimibilitat** de la
-fitxa (`Fitxa_alumnat.md`): mides reals, parets ≥ 3 mm, res a l'aire, mida raonable, funció.
+fitxa (`Fitxa_alumnat.md`): mides reals, parets ≥ 3 mm, res a l'aire, mida raonable, funció i
+**nivell** (fa tot el que demana el seu nivell?).
 
 ✅ **Comprova:** has revisat **les cinc caselles** del disseny del company.
 
@@ -33,17 +34,18 @@ Aplica almenys **un canvi** a partir del que t'ha dit.
 
 ✅ **Comprova:** la v2 és diferent de la v1 i saps dir **què** hi has canviat i **per què**.
 
-### Pas 4 · Exporta la v2
+### Pas 4 · Puja de nivell (si vols)
 
-Exporta en STL amb el nom `ElTeuNom_SA5_v2.stl` i puja-la a la carpeta de Drive de la SA5.
+Si la revisió t'ha donat una idea, ara pots **pujar de nivell** (per exemple, de 🙂 a 💪). Baixar,
+no.
 
-✅ **Comprova:** el fitxer és a Drive, amb el nom bo.
+✅ **Comprova:** si has canviat de nivell, ho has dit al profe.
 
 ### Pas 5 · Apunta i guarda
 
 📔 Al diari: captura de la **v1 i la v2** una al costat de l'altra i una frase: «he canviat … perquè …».
 
-Després, passa a la [Pràctica 4](Practica_4_Lamina_dins_els_limits.md).
+Després, passa a la [Pràctica 4](Practica_4_La_tira_de_tolerancies.md): la v2 encara pot canviar la mida clau.
 
 ⭐ **Si acabes abans:** revisa el disseny d'una altra parella.
 

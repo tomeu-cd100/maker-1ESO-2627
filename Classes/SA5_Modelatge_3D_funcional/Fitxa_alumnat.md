@@ -1,4 +1,4 @@
-# Fitxa de l'alumnat — SA5: Una peça que resol un problema
+# Fitxa de l'alumnat — SA5: Una peça per a tu
 
 **Nom:** ______________________  **Equip:** ________
 
@@ -6,7 +6,11 @@
 > curtes amb passos. Aquesta fitxa és el resum i el full on apuntes les dades.
 
 ## El repte
-Dissenya i imprimeix una **peça útil** que resolgui una molèstia del teu dia a dia.
+Dissenya i imprimeix un **objecte per a tu** que encaixi o subjecti **una cosa teva**.
+
+- El meu objecte: 📱 suport de mòbil · ✏️ portabolis · 📖 llibre · 🎒 ganxo de taula ·
+  🎧 auriculars/cables · altre: ______________
+- El meu nivell: 🌱 · 🙂 · 💪 · 🌟 &nbsp; (a la v2 puc pujar, no baixar) → a la v2: ____
 
 > ⏱️ **Límits del repte:** la teva peça s'ha d'imprimir en **menys d'1 hora** i gastar **menys
 > de 40 g** de filament (ho veuràs a la previsualització de Bambu Studio). Petit i acabat
@@ -16,8 +20,8 @@ Dissenya i imprimeix una **peça útil** que resolgui una molèstia del teu dia 
 > 📖 **Mira què vas escriure a la SA0** («què t'agradaria fabricar aquest curs?»):
 > encara t'hi acostes? La peça d'avui pot ser el primer pas cap a allò.
 
-- Quin problema vull resoldre? ____________________
-- On anirà col·locada la peça? ____________________
+- Quina cosa meva ha d'encaixar? (la **mida clau**) ____________________
+- On anirà col·locat l'objecte? ____________________
 - **Mides reals** que he pres (amb regle/peu de rei — 📏 com es llegeix: `Recursos/Peu_de_rei.md`):
   | Què mesuro | Mida (mm) |
   |------------|:--------:|
@@ -25,9 +29,14 @@ Dissenya i imprimeix una **peça útil** que resolgui una molèstia del teu dia 
   | | |
   | | |
 
-- Si la peça ha d'**encaixar** amb alguna cosa (el mòbil, un llapis, un ganxo…): quin **marge
-  (tolerància)** hi deixo i per què? ____ mm — recorda el **kerf** de SA3: en 3D el forat es fa
-  una mica **més gran** que l'objecte real, o no hi entrarà.
+### 🧪 La tira de toleràncies
+| | Forat 1 (•) | Forat 2 (••) | Forat 3 (•••) |
+|---|:---:|:---:|:---:|
+| Mida de prova (mida clau + …) | + 0,2 = ____ | + 0,4 = ____ | + 0,6 = ____ |
+| Amb la meva cosa: massa just / ✔ / balla | | | |
+
+- La meva **mida bona**: ____ mm → la meva **tolerància**: ____ mm (mida bona − mida clau)
+- 📎 Enganxa aquí la tira (o la foto).
 
 ## Fase 2 — Dissenyar (Tinkercad)
 
@@ -50,6 +59,7 @@ Intercanvia el disseny amb la teva parella i reviseu-vos mútuament:
 - [ ] Sense parts a l'aire impossibles (o amb suports mínims)
 - [ ] Mida raonable per complir el límit (< 1 h, < 40 g)
 - [ ] La peça farà la seva funció (pregunta-li: "com la faràs servir?")
+- [ ] Fa **tot el que demana el seu nivell** (kit: ranura = gruix + tolerància; mòbil: 0,4 mm d'aire)
 
 **La meva versió 2** — què he canviat després de la revisió i per què:
 ____________________________________________________________
@@ -79,7 +89,8 @@ ____________________________________________________________
 - Ha sortit algun problema? ____________________ → Com el resoldria? ____________________
 
 ## Fase 5 — Provar
-- La peça **funciona** per al que la vaig dissenyar? Sí / No / A mitges
+- L'objecte **funciona** amb la meva cosa? Sí / No / A mitges
+- ⭐ **Rànquing d'optimització** (voluntari): ____ g amb la mateixa funció. Què he fet per estalviar? ____________
 
 ## Reflexió
 - Què canviaria en una **segona versió**? ____________________
@@ -89,7 +100,8 @@ ____________________________________________________________
 
 | Què es mira | Com | Qui |
 |-------------|-----|-----|
-| La meva **peça impresa funciona** per al que la vaig pensar | Provant-la de veritat (Fase 5) | El/la profe, amb mi |
+| El meu **objecte funciona** amb la meva cosa, al meu nivell | Provant-lo de veritat (Fase 5) | El/la profe, amb mi |
+| La **mida clau** mesurada i la **tira** provada | La taula de la tira d'aquesta fitxa | El/la profe |
 | La meva **iteració v1→v2**: què he canviat després de la revisió i per què | Les captures de les dues versions al diari | Profe + la meva parella |
 | El **laminat dins els límits** (< 1 h, < 40 g) + carnet 🟠 | La previsualització de Bambu Studio + checkpoint | El/la profe |
 | Aquesta **fitxa tècnica** completada (mides reals, paràmetres) | Les fases 1-4 omplertes | El/la profe |

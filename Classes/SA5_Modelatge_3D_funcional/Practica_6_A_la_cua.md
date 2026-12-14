@@ -1,4 +1,4 @@
-# Pràctica 5 · A la cua d'impressió
+# Pràctica 6 · A la cua d'impressió
 
 <div class="cap-practica" markdown="1">
 
@@ -30,8 +30,8 @@ Escriu una targeta amb el teu **nom**, el **temps** i els **grams**, i enganxa-l
 
 ### Pas 3 · Ajuda a muntar la placa
 
-Amb el profe, agrupeu peces compatibles en una **placa** (4-8 peces). Si la teva peça té un
-encaix, primer s'imprimeix una **mostra de tolerància** de l'equip.
+Amb el profe, agrupeu peces compatibles en una **placa** (4-8 peces). Les peces d'un **kit** van
+sempre juntes a la mateixa placa.
 
 ✍️ **Apunta-ho:** amb quines peces comparteix placa la teva, i quant triga la placa sencera.
 
@@ -45,7 +45,7 @@ Quan arrenqui la placa, mira la **primera capa**: s'ha d'enganxar plana, sense a
 
 📔 Al diari: com ha anat la primera capa (bé / malament) i què has vist.
 
-Després, passa a la [Pràctica 6](Practica_6_Fitxa_tecnica_i_errors.md).
+Després, passa a la [Pràctica 7](Practica_7_Fitxa_tecnica_i_errors.md).
 
 ⭐ **Si acabes abans:** fes un repte 3D mentre s'imprimeix (`Reptes/Reptes_3D.md`).
 

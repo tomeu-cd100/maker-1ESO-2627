@@ -1,4 +1,4 @@
-# Pràctica 4 · Lamina dins els límits
+# Pràctica 5 · Lamina dins els límits
 
 <div class="cap-practica" markdown="1">
 
@@ -18,14 +18,18 @@
 
 Obre Bambu Studio i importa el teu STL. Posa la peça amb la **cara més gran a la placa**.
 
-✅ **Comprova:** la peça és a la placa, sencera i sense flotar.
+Si fas un **kit**, posa totes les peces **planes** una al costat de l'altra: el límit és per a l'objecte
+sencer, no per a cada peça.
+
+✅ **Comprova:** la peça (o el kit) és a la placa, sencera i sense flotar.
 
 ### Pas 2 · Tria els paràmetres
 
 Alçada de capa **0,2 mm**, farciment **15-20 %**. Suports només si alguna part queda a l'aire;
 **brim** si la peça té poca superfície a la placa.
 
-✍️ **Apunta-ho:** els teus quatre paràmetres a la taula de laminat de la fitxa.
+✍️ **Apunta-ho:** els teus quatre paràmetres a la taula de laminat de la fitxa, i per què has triat
+aquesta orientació.
 
 ### Pas 3 · Lamina i mira la previsualització
 
@@ -45,10 +49,10 @@ i envia una impressió amb el profe al costat.
 
 📔 Al diari: captura de la previsualització amb el temps i els grams.
 
-Després, passa a la [Pràctica 5](Practica_5_A_la_cua.md).
+Després, passa a la [Pràctica 6](Practica_6_A_la_cua.md).
 
-⭐ **Si acabes abans:** lamina la mateixa peça **girada** de dues maneres i compara els grams de
-suport.
+⭐ **Si acabes abans:** prepara't per al **rànquing d'optimització**: lamina la peça girada de dues
+maneres i amb un 10 % i un 20 % de farciment. Quina combinació fa la funció amb menys grams?
 
 <details markdown="1">
 <summary>🧗 Si t'encalles</summary>
