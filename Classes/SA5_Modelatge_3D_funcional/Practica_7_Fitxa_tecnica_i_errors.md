@@ -2,9 +2,9 @@
 
 <div class="cap-practica" markdown="1">
 
-❓ **La pregunta:** Què aprenc d'una peça que ha sortit malament?
+❓ **La pregunta:** Què puc aprendre d'una peça que ha sortit malament?
 
-🎯 **Avui aconseguiràs:** tenir la fitxa tècnica de la teva peça i haver analitzat un error d'impressió.
+🎯 **Avui aconseguiràs:** acabar la fitxa tècnica de la teva peça i entendre un error d'impressió.
 
 ⏱️ 50 min (mentre s'imprimeix)
 
@@ -14,48 +14,62 @@
 
 ## 🚀 Pas a pas
 
-### Pas 1 · Escolta d'on surt el PLA
+### Pas 1 · Escolta d'on surt el plàstic
 
-El profe explica d'on surt el **PLA** i què són els **residus** d'impressió (suports, brim, peces
-fallides). Les peces fallides van al **pot de PLA fallit**.
+El profe explica d'on surt el **PLA**, el plàstic que fem servir. També explica què són els
+**residus**: suports, brim i peces fallides. Les peces fallides van al **pot de PLA fallit**.
 
-✍️ **Apunta-ho:** per què orientar bé la peça és una manera de gastar menys material?
+✍️ **Apunta-ho:** per què posar bé la peça a la placa ajuda a gastar menys plàstic?
 
-### Pas 2 · Completa la fitxa tècnica
+### Pas 2 · Omple la fitxa tècnica
 
-Omple les fases 1-3 de la fitxa (`Fitxa_alumnat.md`): mides reals, paràmetres de laminat, temps i
-grams.
+La **fitxa tècnica** és el «DNI» de la teva peça. Omple les fases 1, 2 i 3 de la fitxa
+(`Fitxa_alumnat.md`):
 
-✅ **Comprova:** no hi ha cap casella buida a les fases 1-3.
+- la mida clau i la tolerància;
+- els paràmetres de Bambu Studio;
+- el temps i els grams.
+
+✅ **Comprova:** no hi ha cap casella buida a les fases 1, 2 i 3.
 
 ### Pas 3 · Analitza un error
 
-Agafa una peça del Museu dels Errors (`Programació didàctica/Museu_dels_errors.md`) i fes la
-rutina: **Què ha passat? / Per què? / Com ho evito?**
+Agafa una peça del **Museu dels Errors** (`Programació didàctica/Museu_dels_errors.md`). És una
+col·lecció de peces que han sortit malament. Respon 3 preguntes:
 
-✅ **Comprova:** has respost les tres preguntes amb una frase cadascuna.
+1. **Què ha passat?**
+2. **Per què?**
+3. **Com ho evito?**
+
+Per exemple:
+
+1. «Una cantonada s'ha aixecat.»
+2. «La peça tocava poc la placa.»
+3. «Posaré brim i netejaré la placa.»
+
+✅ **Comprova:** has respost les 3 preguntes amb una frase cadascuna.
 
 ### Pas 4 · Apunta i guarda
 
-📔 Al diari: la rutina de l'error, amb una foto de la peça del Museu.
+📔 Al diari: les 3 respostes de l'error i una foto de la peça del Museu.
 
-Després, quan tinguis la peça impresa, passa a la [Pràctica 8](Practica_8_Postproces_i_prova.md).
+Quan tinguis la teva peça impresa, passa a la [Pràctica 8](Practica_8_Postproces_i_prova.md).
 
-⭐ **Si acabes abans:** ajuda un altre equip o fes un repte «llampec» de `Reptes/Reptes_3D.md`.
+⭐ **Si acabes abans:** ajuda un altre company, o fes un repte ràpid de `Reptes/Reptes_3D.md`.
 
 <details markdown="1">
 <summary>🧗 Si t'encalles</summary>
 
 | Què passa | Per què | Com ho arreglo |
 |-----------|---------|----------------|
-| No sé per què ha fallat la peça | Hi ha errors que s'assemblen | Mira-la de prop: fils (*stringing*), punta aixecada (*warping*), capes moves |
+| No sé quin error és | Molts errors s'assemblen | Mira si hi ha **fils** (*stringing*), una **punta aixecada** (*warping*) o **capes mogudes** |
 
 </details>
 
 <details markdown="1">
 <summary>🧠 Per què hi ha un Museu dels Errors?</summary>
 
-Un error que entens val més que un encert de sort. Al Museu, cada peça fallida porta una targeta
-que explica què va passar: així ningú no repeteix el mateix error.
+Un error que entens val més que un encert de sort. Cada peça del Museu porta una targeta que
+explica què va passar. Així ningú no repeteix el mateix error.
 
 </details>

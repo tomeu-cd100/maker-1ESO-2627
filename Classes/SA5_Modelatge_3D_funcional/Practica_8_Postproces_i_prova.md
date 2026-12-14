@@ -4,73 +4,83 @@
 
 ❓ **La pregunta:** El meu objecte funciona de veritat amb les meves coses?
 
-🎯 **Avui aconseguiràs:** deixar la peça neta, provar-la al seu lloc i saber què milloraries.
+🎯 **Avui aconseguiràs:** acabar la peça, provar-la i decidir què milloraries.
 
 ⏱️ 50 min
 
-📦 La teva peça impresa, alicates de tall, llima, l'objecte o l'espai real
+📦 La teva peça impresa, alicates de tall, llima, la teva cosa
 
 </div>
 
 ## 🚀 Pas a pas
 
-### Pas 1 · Treu suports i brim
+### Pas 1 · Treu els suports i el brim
 
-Treu el brim i els suports amb les **alicates de tall**, sempre tallant **lluny de la mà**.
-Llima les rebaves.
+El **postprocés** és la feina que es fa després d'imprimir. Treu el brim i els suports amb les
+**alicates de tall**. Talla sempre **lluny de la mà**. Després, llima les vores que punxen.
 
-✅ **Comprova:** la peça no punxa ni té fils.
+✅ **Comprova:** la peça no punxa i no té fils.
 
-### Pas 2 · Munta-la i prova-la de veritat
+### Pas 2 · Munta-la i prova-la
 
-Si és un kit o un mòdul, **munta'l** (sense cola: ha d'aguantar per l'encaix). Posa-hi el teu
-objecte: el mòbil al suport, els bolis als forats, la motxilla al ganxo…
+Si és un kit, **munta'l**. No facis servir cola: ha d'aguantar només amb l'encaix. Després,
+posa-hi la teva cosa.
 
-✍️ **Apunta-ho:** funciona? **Sí / No / A mitges**, i per què.
+Per exemple: el mòbil al suport, els bolis al portabolis, la motxilla al ganxo.
 
-### Pas 3 · Decideix la v3
+✍️ **Apunta-ho:** funciona? **Sí**, **No** o **A mitges**. I per què.
 
-Pensa què canviaries si la tornessis a fer: mida, tolerància, gruix, orientació, menys grams.
+### Pas 3 · Pensa la v3
 
-✅ **Comprova:** tens **una** millora concreta, amb números si pot ser.
+Si la tornessis a fer, què canviaries? Digues **una** millora, amb un número.
 
-### Pas 4 · Entra al rànquing d'optimització
+Per exemple: «Faria la ranura 0,2 mm més estreta, perquè el mòbil balla una mica».
 
-Apunta a la **pissarra del rànquing** el teu objecte, el nivell i els **grams** de Bambu Studio. Per
-cada tipus d'objecte i nivell guanya qui fa **la mateixa funció amb menys grams**. No compta per a
-la nota.
+✅ **Comprova:** tens una millora concreta, amb un número.
 
-✅ **Comprova:** la teva peça hi és, i només hi entra si **funciona** (pas 2).
+### Pas 4 · Entra al rànquing
 
-### Pas 5 · Galeria i coavaluació
+A la pissarra hi ha el **rànquing**. Guanya qui fa la mateixa feina amb **menys grams** de
+plàstic. Escriu-hi el teu objecte, el nivell i els grams de Bambu Studio. Només hi entren les
+peces que funcionen. No compta per a la nota.
 
-Exposa la peça a la galeria de la classe i valora la d'un company amb la rúbrica amigable.
+Per exemple: «Suport de mòbil · 🙂 · 26 g».
+
+✅ **Comprova:** la teva peça és al rànquing (si funciona).
+
+### Pas 5 · Galeria
+
+Deixa la teva peça a la galeria de la classe. Mira la d'un company i deixa-li un comentari amb la
+rúbrica amigable (🌱🙂💪🌟).
+
+Per exemple: «💪 La ranura encaixa molt bé. Per millorar: la base es mou una mica».
 
 ✅ **Comprova:** has deixat un comentari útil a un company.
 
 ### Pas 6 · Apunta i guarda
 
-📔 Al diari: foto de la peça funcionant, el «Sí / No / A mitges» i la millora per a la v3.
+📔 Al diari: una foto de la peça funcionant, el «Sí, No o A mitges» i la millora per a la v3.
 
 Ara toca l'[🏁 Entrega final](Ruta_alumnat.md) de la SA5.
 
-⭐ **Si acabes abans:** fes la v3 a Tinkercad (s'imprimirà fora d'horari si hi ha lloc).
+⭐ **Si acabes abans:** fes la v3 a Tinkercad. Si hi ha lloc, s'imprimirà fora de classe.
 
 <details markdown="1">
 <summary>🧗 Si t'encalles</summary>
 
 | Què passa | Per què | Com ho arreglo |
 |-----------|---------|----------------|
-| El suport no surt | Massa enganxat | Gira'l amb les alicates, no estiris |
-| No encaixa | Tolerància massa petita | Llima una mica, i a la v3, més marge |
-| El kit es desmunta sol | Ranures massa amples | A la v3, 0,1-0,2 mm menys; ara, un tros de paper a la ranura |
+| El suport no surt | Està molt enganxat | Gira'l amb les alicates. No estiris |
+| La cosa no hi entra | La tolerància és massa petita | Llima una mica. A la v3, fes el forat més gran |
+| El kit es desmunta sol | Les ranures són massa amples | Ara, posa-hi un tros de paper. A la v3, 0,2 mm menys |
 
 </details>
 
 <details markdown="1">
-<summary>🧠 «A mitges» també val</summary>
+<summary>🧠 «Funciona» o «és bonic»?</summary>
 
-Una peça que funciona a mitges ha après molt: saps exactament què cal canviar. Aquesta és la
-**cultura del prototip**: cada versió acosta la següent.
+Una peça molt bonica que no aguanta el mòbil no funciona. Una peça senzilla que l'aguanta sí.
+Primer, que funcioni. Després, que sigui bonica. I si no funciona, apunta per què: també és
+aprendre.
 
 </details>

@@ -2,13 +2,13 @@
 
 <div class="cap-practica" markdown="1">
 
-❓ **La pregunta:** Com imprimim les peces de tothom amb una sola impressora?
+❓ **La pregunta:** Tenim una sola impressora. Com imprimim les peces de tothom?
 
-🎯 **Avui aconseguiràs:** posar la teva peça a la cua justa (kanban) i veure néixer la primera capa.
+🎯 **Avui aconseguiràs:** posar la teva peça a la cua i veure com neix la primera capa.
 
 ⏱️ 30 min
 
-📦 Targeta del kanban, el teu STL laminat, el semàfor de fabricació
+📦 Una targeta del kanban, el teu STL, el semàfor de fabricació
 
 </div>
 
@@ -16,34 +16,43 @@
 
 ### Pas 1 · Passa el semàfor
 
-Revisa `Recursos/Semafor_maker.md`: peça a terra, forats agrupats, parets ≥ 3 mm i nom
-`ElTeuNom_SA5_v2.stl` a Drive.
+Revisa el semàfor (`Recursos/Semafor_maker.md`). Mira 3 coses:
 
-✅ **Comprova:** les tres llums en verd.
+1. La peça toca a terra.
+2. Els forats estan agrupats.
+3. El fitxer es diu `ElTeuNom_SA5_v2.stl` i és a Drive.
+
+✅ **Comprova:** les 3 llums són verdes.
 
 ### Pas 2 · Fes la teva targeta del kanban
 
-Escriu una targeta amb el teu **nom**, el **temps** i els **grams**, i enganxa-la a la columna
-**Per imprimir**.
+El **kanban** és un tauler a la paret amb 3 columnes: **Per imprimir**, **Imprimint** i **Fet**.
+Cada peça té una targeta. Així tothom sap on és la seva peça.
 
-✅ **Comprova:** la teva targeta és al kanban. Així saps on és la peça sense preguntar.
+Escriu a la targeta el teu **nom**, el **temps** i els **grams**. Enganxa-la a **Per imprimir**.
+
+Per exemple: «Ona · suport de mòbil · 55 min · 26 g».
+
+✅ **Comprova:** la teva targeta és al kanban.
 
 ### Pas 3 · Ajuda a muntar la placa
 
-Amb el profe, agrupeu peces compatibles en una **placa** (4-8 peces). Les peces d'un **kit** van
-sempre juntes a la mateixa placa.
+Una **placa** pot portar 4-8 peces alhora. Amb el profe, ajunteu peces que càpiguen juntes. Les
+peces d'un **kit** van sempre a la mateixa placa.
 
-✍️ **Apunta-ho:** amb quines peces comparteix placa la teva, i quant triga la placa sencera.
+✍️ **Apunta-ho:** amb quines peces va la teva. I quant triga la placa sencera.
 
 ### Pas 4 · Mira la primera capa
 
-Quan arrenqui la placa, mira la **primera capa**: s'ha d'enganxar plana, sense arrossegar-se.
+Quan comenci la impressió, mira la **primera capa**. Ha de quedar plana i ben enganxada.
 
-✅ **Comprova:** saps dir si la primera capa ha sortit bé o malament, i per què.
+Per exemple: si la línia de plàstic s'arrossega o fa boletes, la primera capa ha sortit malament.
+
+✅ **Comprova:** saps dir si la primera capa ha sortit bé o malament.
 
 ### Pas 5 · Apunta i guarda
 
-📔 Al diari: com ha anat la primera capa (bé / malament) i què has vist.
+📔 Al diari: com ha anat la primera capa (bé o malament) i què has vist.
 
 Després, passa a la [Pràctica 7](Practica_7_Fitxa_tecnica_i_errors.md).
 
@@ -54,15 +63,16 @@ Després, passa a la [Pràctica 7](Practica_7_Fitxa_tecnica_i_errors.md).
 
 | Què passa | Per què | Com ho arreglo |
 |-----------|---------|----------------|
-| La primera capa no s'enganxa | Placa bruta o peça massa petita a la base | Avisa el profe: neteja la placa o afegeix **brim** |
-| La meva peça no cap a cap placa | És massa gran | S'imprimeix fora d'horari, sola |
+| La primera capa no s'enganxa | La placa està bruta, o la peça toca poc | Avisa el profe: netejar la placa o posar brim |
+| La meva peça no cap a cap placa | És massa gran | S'imprimirà sola, fora de classe |
 
 </details>
 
 <details markdown="1">
-<summary>🧠 Per què la primera capa és «sagrada»?</summary>
+<summary>🧠 Per què la primera capa és tan important?</summary>
 
-Totes les capes de dalt s'aguanten sobre la primera. Si la primera es mou o no s'enganxa, tota la
-peça falla. Per això és el moment de mirar la impressora; la resta ja pot anar sola.
+Totes les capes s'aguanten sobre la primera, com una casa sobre els fonaments. Si la primera
+capa es mou, tota la peça surt malament. Per això cal mirar-la. Després, la impressora ja pot
+treballar sola.
 
 </details>

@@ -52,14 +52,15 @@ Esbós (📄 si treballes en paper, reserva **mig full**: dibuixa la peça i apu
 +------------------------------------------+
 ```
 
-### Revisió d'imprimibilitat (per parelles) — abans de laminar
-Intercanvia el disseny amb la teva parella i reviseu-vos mútuament:
+### Llista de revisió (per parelles), abans de laminar
+Canvieu-vos l'ordinador. Revisa el disseny del company, punt per punt:
 
-- [ ] Mides reals aplicades   - [ ] Gruix de paret **≥ 3 mm** (el llindar de sempre)
-- [ ] Sense parts a l'aire impossibles (o amb suports mínims)
-- [ ] Mida raonable per complir el límit (< 1 h, < 40 g)
-- [ ] La peça farà la seva funció (pregunta-li: "com la faràs servir?")
-- [ ] Fa **tot el que demana el seu nivell** (kit: ranura = gruix + tolerància; mòbil: 0,4 mm d'aire)
+- [ ] 1. Les mides són **reals** (no fetes «a ull»)?
+- [ ] 2. Les parets fan **3 mm o més**?
+- [ ] 3. **Res no queda a l'aire**?
+- [ ] 4. La mida és raonable per fer **menys d'1 hora i menys de 40 g**?
+- [ ] 5. **Farà la seva feina**? (pregunta-li: «com la faràs servir?»)
+- [ ] 6. Fa **tot el que demana el seu nivell**? (per exemple: el kit té les ranures fins a la meitat)
 
 **La meva versió 2** — què he canviat després de la revisió i per què:
 ____________________________________________________________
@@ -79,8 +80,9 @@ ____________________________________________________________
 | Material estimat | ____ g (límit: < 40 g) |
 
 ## Fase 4 — Imprimir i comprovar
-> 🚦 Abans d'apuntar-te a la cua: **semàfor de fabricació** (`Recursos/Semafor_maker.md`) —
-> peça al pla (tecla D), forats agrupats, parets ≥ 3 mm, i nom `ElMeuNom_SA5_vN.stl` al Drive.
+> 🚦 Abans d'apuntar-te a la cua, passa el **semàfor** (`Recursos/Semafor_maker.md`): la peça toca
+> a terra (tecla D), els forats estan agrupats, les parets fan 3 mm o més, i el fitxer
+> `ElMeuNom_SA5_v2.stl` és a Drive.
 
 - La meva **targeta al kanban** (Per imprimir · Imprimint · Fet) porta el meu nom: així sé
   sempre on és la meva peça a la cua sense preguntar-ho.

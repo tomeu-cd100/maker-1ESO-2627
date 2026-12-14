@@ -2,13 +2,13 @@
 
 <div class="cap-practica" markdown="1">
 
-❓ **La pregunta:** Com passo les mides reals a un model 3D, al meu nivell?
+❓ **La pregunta:** Com passo les meves mides a un model 3D?
 
-🎯 **Avui aconseguiràs:** la primera versió (v1) del teu objecte a Tinkercad, amb la mida clau.
+🎯 **Avui aconseguiràs:** la primera versió (la **v1**) del teu objecte a Tinkercad.
 
 ⏱️ 50 min
 
-📦 Chromebook, les mides de la Pràctica 1, el teu nivell
+📦 Chromebook, les teves mides (Pràctica 1), el teu nivell
 
 </div>
 
@@ -16,60 +16,80 @@
 
 ### Pas 1 · Crea el disseny
 
-A Tinkercad, crea un disseny nou: `ElTeuNom_SA5_objecte`.
+A Tinkercad, fes un disseny nou. Posa-hi el teu nom i l'objecte.
 
-✅ **Comprova:** el disseny té el teu nom.
+Per exemple: `Ona_SA5_suport`.
 
-### Pas 2 · Construeix la forma principal
+✅ **Comprova:** el disseny porta el teu nom.
 
-Comença pel cos més gran i escriu-hi **mides reals**. Fes la mida clau amb la **mida de prova del
-mig** (la de + 0,4 mm): la triaràs bé a la Pràctica 4.
+### Pas 2 · Fes la forma gran
 
-✅ **Comprova:** el forat o la ranura de la mida clau fa la mida de prova del mig.
+Comença per la peça **més gran**. Escriu les mides a les caselles blanques. No les facis «a ull».
 
-### Pas 3 · Fes el teu nivell
+Per exemple: el suport de l'Ona comença amb una caixa de 70 × 60 × 40 mm.
 
-- 🌱🙂 **Una peça:** afegeix els compartiments, forats o ganxos que demana el teu nivell, i agrupa.
-- 💪 **Kit pla:** dibuixa cada peça **plana** (3 mm de gruix) amb una **ranura fins a la meitat**:
-  una des de dalt, l'altra des de baix. Ranura = gruix de la peça + tolerància.
-- 💪 **Modular:** fes un mòdul amb una **cua d'oronella** a un costat i l'osca a l'altre.
-- 🌟 **Moviment:** separa la part mòbil i deixa-hi **0,4 mm d'aire** a tot el voltant.
+✅ **Comprova:** la forma gran té les teves mides.
+
+### Pas 3 · Fes el forat de la mida clau
+
+Fes el forat o la ranura on anirà la teva cosa. Fes servir la **mida de prova del mig** (la de
++ 0,4 mm). Quan tinguis la tira impresa, potser la canviaràs.
+
+Per exemple: el mòbil de l'Ona fa 11,4 mm. La ranura fa **11,8 mm**.
+
+✅ **Comprova:** el forat fa la mida de prova del mig.
+
+### Pas 4 · Fes el teu nivell
+
+Mira què demana el teu nivell:
+
+- 🌱🙂 **Una sola peça:** afegeix els forats o ganxos del teu nivell. Després, **agrupa-ho** tot.
+- 💪 **Peces planes que s'encaixen:** fes cada peça **plana**, de 3 mm de gruix. Fes una
+  **ranura fins a la meitat**: en una peça, des de dalt; en l'altra, des de baix. La ranura fa
+  el gruix de la peça més 0,2 o 0,4 mm.
+- 💪 **Mòduls:** fes un mòdul amb una **cua d'oronella** a un costat i l'osca a l'altre, com les
+  rajoles del rusc.
+- 🌟 **Una part que es mou:** fes-la a part. Deixa **0,4 mm d'aire** al voltant.
+
+Per exemple: dues peces de 3 mm → ranures de **3,4 mm**.
 
 ![Kit pla: dues peces amb una ranura fins a la meitat que s'encaixen en creu](../../Recursos/imatges/sa5_kit_encaix_creu.svg)
 
-✅ **Comprova:** cap paret no fa menys de **3 mm** de gruix.
+✅ **Comprova:** cap paret no fa menys de **3 mm**. Si és més prima, es trencarà.
 
-### Pas 4 · Pensa com s'imprimirà
+### Pas 5 · Pensa com s'imprimirà
 
-Mira la peça des de **DAVANT**: res a l'aire. Les peces del kit s'imprimeixen **planes**, una al
-costat de l'altra.
+La impressora fa la peça **de baix a dalt**, capa a capa. No pot posar plàstic a l'aire. Mira la
+peça des de **DAVANT**: hi ha alguna part que flota?
 
-✅ **Comprova:** la peça (o totes les peces del kit) s'imprimirien sense suports.
+Per exemple: un ganxo que surt de costat en forma de «T» flota. Un ganxo en forma de «L»
+recolzat a la placa, no.
 
-### Pas 5 · Apunta i guarda
+✅ **Comprova:** res no queda a l'aire. Les peces del kit estan **planes**, una al costat de l'altra.
 
-📔 Al diari: una **captura de la v1** des de dues vistes i el teu nivell.
+### Pas 6 · Apunta i guarda
+
+📔 Al diari: una **captura de la v1** des de dues vistes (de dalt i de davant) i el teu nivell.
 
 Després, passa a la [Pràctica 3](Practica_3_Revisio_i_versio_2.md).
 
-⭐ **Si acabes abans:** posa-hi el teu nom o la teva inicial gravada (1 mm de fondària).
+⭐ **Si acabes abans:** grava-hi el teu nom o la teva inicial (1 mm de fondària).
 
 <details markdown="1">
 <summary>🧗 Si t'encalles</summary>
 
 | Què passa | Per què | Com ho arreglo |
 |-----------|---------|----------------|
-| No sé per on començar | La peça té moltes parts | Fes primer **un sol cos** que faci la funció; els detalls, després |
-| Les ranures del kit no es troben | No arriben a la meitat | Les dues ranures sumades han de fer **tota** l'alçada de la peça |
-| La part mòbil queda enganxada | No hi ha prou aire | Deixa'n **0,4 mm** com a mínim |
+| No sé per on començar | La peça té moltes parts | Fes primer **una forma** que faci la feina. Els detalls, després |
+| Les ranures del kit no encaixen | No arriben a la meitat | Les dues ranures juntes han de fer **tota** l'alçada |
+| La part que es mou queda enganxada | No hi ha prou aire | Deixa'n **0,4 mm** com a mínim |
 
 </details>
 
 <details markdown="1">
-<summary>🧠 Per què un kit pla?</summary>
+<summary>🧠 Per què peces planes?</summary>
 
-Una impressora fa molt de pressa les peces planes i baixes, i les fa sense suports. Un objecte
-gran fet de peces planes que s'encaixen (com els mobles de caixa plana) cap dins dels límits de
-temps i de material, i a sobre es pot desmuntar.
+La impressora fa molt de pressa les peces planes i baixes. A més, no necessiten suports. Molts
+mobles es venen així: en peces planes que muntes a casa.
 
 </details>
