@@ -25,6 +25,7 @@ Fitxers llestos per usar a l'aula. **Convenció de capes** per a la làser xTool
 | `mostra_encaix_kerf_SA3.svg` | SA3 | **Mostra d'encaix + regle de kerf** (90×35 mm): 5 ranures de 2,6–3,4 mm per trobar el gruix real i mesurar el kerf abans de fabricar |
 | `rajola_llisa_forat10_SA4.dxf` · `rajola_llisa_forat10_SA4.svg` | SA4 | **Rajola llisa amb forat central de 10 mm** per al medalló 3D amb tetó (nivell 💪). La rajola llisa sense forat és `rajola_hexagonal_SA3.dxf`: per a qui no va acabar la rajola a la SA3 |
 | `generador_mostra_tetons.py` · `mostra_tetons_SA4.stl` | SA4 | **Mostra de tetons** (STL per a Bambu Studio): placa amb 4 tetons de 9,4 / 9,6 / 9,8 / 10,0 mm (1-4 punts en relleu). Es prova al forat de la rajola llisa: el que entra just és la mida del tetó del medalló |
+| `medallo_exemple_SA4.scad` · `medallo_exemple_SA4.stl` | SA4 | **Medalló d'exemple ja imprès** (l'abella de la Laia de l'`Exemple_resolt.md`, nivell 🙂): disc de 54 mm i capes de 3 + 2 + 1 mm, amb un forat (l'ull). Dors pla per enganxar-lo a la rajola. S'imprimeix pla i sense suports; amb un canvi de color a 5 mm es veuen les capes. Font OpenSCAD paramètrica |
 | `generador_caixa_encaix.py` | SA9 (opcional) | Generador de **caixes amb encaix** (finger joints) en SVG |
 | `caixa_exemple_80x80x50_g3.svg` | SA9 (opcional) | Exemple generat: caixa 80×80×50 mm per a fusta de 3 mm |
 
