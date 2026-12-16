@@ -67,6 +67,10 @@ repositori** (política de la carpeta `Recursos/`: material de tercers, només e
 - **Disseny amb Tinkercad** (blog Tecnogallecs, XTEC) — inclou projecte de clauer (ideal SA4).
 
 ## 🌐 Realitat virtual i escenes immersives — CoSpaces Edu (Delightex)
+
+> ℹ️ Des del 2025, **CoSpaces Edu es diu Delightex Edu** ([anunci oficial](https://www.delightex.com/news-events/from-cospaces-edu-to-delightex---new-identity-new-features-and-what-youll-love-next)).
+> Al material del curs encara hi diu CoSpaces: és la mateixa eina. Comproveu a
+> [delightex.com/edu](https://www.delightex.com/edu) l'accés i els plans abans de la SA7.
 - **Recursos per començar (educadors)** — cospaces.io/getting-started
 - **Getting Started Kit (PDF)** i **plans de classe** descarregables des de la web oficial.
 - **Compte gratuït de professor** (CoSpaces Edu Basic): fins a **30 seients** (profe + 29 alumnes).

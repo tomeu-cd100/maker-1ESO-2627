@@ -10,7 +10,8 @@ Dissenya i imprimeix un **objecte per a tu** que encaixi o subjecti **una cosa t
 
 - El meu objecte: 📱 suport de mòbil · ✏️ portabolis · 📖 llibre · 🎒 ganxo de taula ·
   🎧 auriculars/cables · altre: ______________
-- El meu nivell: 🌱 · 🙂 · 💪 · 🌟 &nbsp; (a la v2 puc pujar, no baixar) → a la v2: ____
+- El meu nivell: 1 · 2 · 3 · 4 &nbsp; (a la v2 puc pujar, no baixar) → a la v2: ____
+  (El nivell és la dificultat, no la nota. Un Nivell 1 ben fet aprova.)
 
 > ⏱️ **Límits del repte:** la teva peça s'ha d'imprimir en **menys d'1 hora** i gastar **menys
 > de 40 g** de filament (ho veuràs a la previsualització de Bambu Studio). Petit i acabat

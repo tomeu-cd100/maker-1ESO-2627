@@ -19,9 +19,9 @@
 > `web_assets/impressos/diari_taller_T1.html`, `diari_taller_T2.html` i `diari_taller_T3.html`
 > (a la web: pàgina Docent → Impressos; un per alumne/a, 8 fulls a doble cara, grapat).
 > Al **T1 el paper és obligat**: l'alumnat no aprèn a fer el portafoli digital (Google Sites,
-> a Tecnologia) fins a final del 1r trimestre. Del T2 en endavant, trieu per alumne/a:
-> **portafoli digital** (el camí per defecte) o **quadern en paper** com a opció DUA — i el
-> quadern és sempre el **pla B** si un dia no hi ha pantalles. Les entrades en paper es
+> a Tecnologia) fins a final del 1r trimestre. Al **T2** el quadern imprès també és per a
+> tothom (setmanes 14-25); les captures i els STL van al Drive. Al **T3**, trieu per alumne/a:
+> **portafoli digital** o **quadern en paper** (opció DUA i **pla B** si un dia no hi ha pantalles). Les entrades en paper es
 > fotografien i s'enganxen al portafoli (són evidència, no es llencen).
 
 **Nom i cognoms:** ______________________  **Equip:** ________  **SA:** ______

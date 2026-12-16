@@ -7,11 +7,12 @@ Viviu i analitzeu la **realitat virtual** (usos, beneficis i riscos) i creeu **u
 explorable** a CoSpaces sobre un tema del vostre equip, per explicar-la a altres.
 
 ## Part A — Normes d'ús de la VR (signa)
-- [ ] Faré servir les ulleres el **temps indicat** (descansos)
+- [ ] Exploro l'experiència **en pantalla**. Les ulleres són voluntàries: cal tenir l'edat i
+      l'autorització de la família
+- [ ] Si faig servir les ulleres, respecto el **temps indicat** (descansos)
 - [ ] **Netejaré** les ulleres abans i després
 - [ ] M'**assec** o avisaré si em marejo
 - [ ] Vigilaré l'**espai** al meu voltant
-- [ ] Si no faig servir les ulleres, **exploro l'escena en pantalla** (és igual de vàlid)
 Signatura: ____________
 
 ## Part B — La VR al món real (anàlisi crítica)

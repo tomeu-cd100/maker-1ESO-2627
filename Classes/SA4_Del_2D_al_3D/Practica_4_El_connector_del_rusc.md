@@ -86,7 +86,7 @@ de Drive de la SA4. S'imprimiran amb els medallons.
 
 Després, passa a la [Pràctica 5](Practica_5_El_meu_medallo.md).
 
-⭐ **Si acabes abans:** 💪 fes el connector **tu mateix**, sense importar-lo. Posa una caixa de
+⭐ **Si acabes abans:** fes el connector **tu mateix**, sense importar-lo. Posa una caixa de
 15 × 15 × 3 mm i treu-li dos triangles amb forma **Buit** per fer la cintura de 10 mm.
 
 <details markdown="1">

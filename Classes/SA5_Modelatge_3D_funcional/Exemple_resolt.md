@@ -13,10 +13,10 @@
   <figcaption style="font-size:.9rem;color:var(--ink-soft);margin-top:.4rem">Un suport de mòbil que resol un problema real: <strong>ranura de 12 mm</strong> (el mòbil amb funda en fa 11,4), <strong>base ampla</strong> i inclinació còmoda. Paret de 3 mm; imprimible en &lt; 1 h i &lt; 40 g.</figcaption>
 </figure>
 
-**Per què és un bon producte (🌟):**
+**Per què és un bon producte (nota 🌟, i és de Nivell 2):**
 
 - Resol una **necessitat real** (veure vídeos sense aguantar el mòbil).
-- És **nivell 🙂** del catàleg: falca amb ranura per al **seu** mòbil i forat per al cable.
+- És el **Nivell 2** del catàleg: falca amb ranura per al **seu** mòbil i forat per al cable.
 - Les **mides parteixen de la realitat**: va mesurar el gruix del seu mòbil **amb funda** (11,4 mm)
   i va provar una **tira de toleràncies** de 11,6 / 11,8 / 12,0 mm: el de 12,0 entrava i no ballava.
 
@@ -30,7 +30,7 @@
 | Què | Valor |
 |-----|-------|
 | Problema | Aguantar el mòbil per veure vídeos |
-| Objecte i nivell | 📱 Suport de mòbil · 🙂 |
+| Objecte i nivell | 📱 Suport de mòbil · Nivell 2 |
 | Mida clau | Gruix del mòbil amb funda: 11,4 mm |
 | Tira de toleràncies | 11,6 (massa just) · 11,8 (just, rasca) · **12,0 ✔** → tolerància 0,6 mm |
 | **Versió 2** (revisió per parelles) | En Jan em va avisar que era massa massissa → l'he buidada per dins i abaixada 15 mm |

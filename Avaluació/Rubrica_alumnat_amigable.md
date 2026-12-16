@@ -9,6 +9,7 @@
 |--|----------|-----------|--------------|-------------|
 | **Entenc el repte** | Encara no sé què he de fer | Ho entenc amb ajuda | Sé què he de fer i què necessito | Ho tinc clar i ho explico als altres |
 | **Tinc idees** | Encara no se m'acut res | Tinc una idea | Tinc diverses idees i en trio una | Comparo idees i explico per què trio una |
+| **Planifico** | Encara no sé per on començo | Segueixo un pla amb ajuda | Faig un pla amb passos i material | Faig el pla i el canvio si cal |
 | **Milloro** | Encara no reviso el que faig | Veig un error amb ajuda | Trobo errors i els arreglo | Provo, milloro i ho torno a provar |
 
 ## Dissenyo (CE2)

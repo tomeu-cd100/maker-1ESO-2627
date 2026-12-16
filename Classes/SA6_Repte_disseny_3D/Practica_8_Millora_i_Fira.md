@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** tornar a provar la millora, presentar la solució a la Fira i deixar el portafoli a punt.
 
-⏱️ 2 sessions (preparació + Fira)
+⏱️ La Sessió 5 (la Fira). El guió el podeu començar a la Sessió 4
 
 📦 La solució millorada, el full de proves, el diari, la fitxa d'equip, Drive (`Portafoli/`)
 

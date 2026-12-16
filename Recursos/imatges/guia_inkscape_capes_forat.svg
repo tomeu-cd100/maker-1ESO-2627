@@ -31,6 +31,6 @@
 
   <!-- diàmetre forat -->
   <line class="lead" x1="95" y1="110" x2="60" y2="210"/>
-  <text x="20" y="226" class="lbl">Ø mín. 5 mm</text>
+  <text x="20" y="226" class="lbl">Ø 4-5 mm</text>
   <text x="20" y="242" class="sub">perquè hi passi l'anella</text>
 </svg>

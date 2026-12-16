@@ -46,7 +46,7 @@ Per exemple: «La base era estreta i queia. L'he fet 10 mm més ampla».
 
 ### Pas 4 · Puja de nivell (si vols)
 
-Si t'ha vingut una idea nova, pots **pujar de nivell**. Per exemple, de 🙂 a 💪. Baixar de
+Si t'ha vingut una idea nova, pots **pujar de nivell**. Per exemple, del Nivell 2 al Nivell 3. Baixar de
 nivell, no.
 
 ✅ **Comprova:** si has canviat de nivell, ho has dit al profe.

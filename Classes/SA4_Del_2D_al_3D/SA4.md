@@ -31,19 +31,22 @@ medalló és el seu símbol. Tothom fa la mateixa tasca; ningú no fa «la recup
 
 **El connector del rusc (Pràctica ④, per a tothom).** A la SA3 els connectors «corbatí» es
 tallaven amb làser. Ara cadascú en **modela un en 3D** (15 × 15 × 3 mm, cintura de 10 mm: la
-mesura de les osques, 10/15/8 mm) i en fa **dues mides** (exacta i 0,2 mm més petita, marcades
+mesura de les osques, 10/15/8 mm) i en fa **dues mides** (exacta i 0,2 mm més petita per costat: 14,6 mm, marcades
 amb 1 i 2 punts). Quan arriben impresos, prova quin encaixa i ajunta la seva rajola amb la d'un
 company. És el primer **encaix** en 3D del curs i prepara la tira de toleràncies de la SA5.
 Model base per importar: `Recursos/Plantilles_disseny/connector_rusc_SA4.svg`; mostra impresa:
 `connector_rusc_SA4.stl` (font `connector_rusc_SA4.scad`). ~1 g i pocs minuts cadascun: van a
 la mateixa placa que els medallons.
 
+Els **nivells (1-4)** són la dificultat del producte, no la nota: un Nivell 1 ben fet aprova. Els
+emojis 🌱🙂💪🌟 es reserven per a la nota (NA/AS/AN/AE).
+
 | Nivell | Medalló | Què afegeix |
 |:------:|---------|-------------|
-| 🌱 | **Bàsic** (criteris d'èxit) | ≥3 cossos + 1 forat, ≤ 56 mm, gruix ≥ 3 mm, pla i sense suports. Es fixa amb cola o cinta de doble cara |
-| 🙂 | **En capes** | 2-3 alçades (fons 3 mm, motiu +2, detall +1): pensar en Z |
-| 💪 | **Amb pern** | Forat cec de 10 mm al dors del medalló + **pern** imprès a part (5 mm d'alt) que entra al forat de la rajola llisa amb forat (`rajola_llisa_forat10_SA4.dxf`). Fixa el medalló centrat i sense cola. **Tolerància** trobada amb la **mostra de perns** (`mostra_tetons_SA4.stl`, 9,4-10,0 mm): el kerf del 3D. El pern va a part perquè un medalló amb relleu i un pern a sota no s'imprimiria sense suports |
-| 🌟 | **Peça funcional del rusc** | Connector especial (amb dibuix, en angle o per a tres rajoles), ganxo o peu que entra a la cua d'oronella (10/15/8 mm): mesura real + tolerància (Pràctica 7, fora de la ruta) |
+| Nivell 1 | **Bàsic** (criteris d'èxit) | ≥3 cossos + 1 forat, ≤ 56 mm, gruix ≥ 3 mm, pla i sense suports. Es fixa amb cola o cinta de doble cara |
+| Nivell 2 | **En capes** | 2-3 alçades (fons 3 mm, motiu +2, detall +1): pensar en Z |
+| Nivell 3 | **Amb pern** | Forat cec de 10 mm al dors del medalló + **pern** imprès a part (5 mm d'alt) que entra al forat de la rajola llisa amb forat (`rajola_llisa_forat10_SA4.dxf`). Fixa el medalló centrat i sense cola. **Tolerància** trobada amb la **mostra de perns** (`mostra_tetons_SA4.stl`, 9,4-10,0 mm): el kerf del 3D. El pern va a part perquè un medalló amb relleu i un pern a sota no s'imprimiria sense suports |
+| Nivell 4 | **Peça funcional del rusc** | Connector especial (amb dibuix, en angle o per a tres rajoles), ganxo o peu que entra a la cua d'oronella (10/15/8 mm): mesura real + tolerància (Pràctica 7, fora de la ruta) |
 
 > 🖨️ **Impressió:** un medalló fa uns 8-10 g i uns 20 min; en caben 12-16 per placa de la P2S
 > (unes 2 plaques per grup). **Mai rajoles senceres en 3D**: 100 × 115 mm seria una placa de
@@ -73,7 +76,7 @@ la mateixa placa que els medallons.
 - [ ] L'he exportat en **STL**.
 - [ ] He fet el **connector** en dues mides i he unit la meva rajola amb la d'un company amb el que encaixa.
 - [ ] El medalló és **al seu lloc al rusc** (foto d'abans i després al diari).
-- [ ] ⭐ *Ampliació:* medalló en capes (🙂), amb pern (💪) o peça funcional del rusc (🌟).
+- [ ] ⭐ *Ampliació:* medalló en capes (Nivell 2), amb pern (Nivell 3) o peça funcional del rusc (Nivell 4).
 
 ## 🔑 Vocabulari clau (word wall)
 `volum` · `eix X/Y/Z` · `cos` · `buit (forat)` · `agrupar` · `escala` · `STL` · `connector` · `cua d'oronella` · `tolerància` · `batch de placa (molts models, una impressió)`
@@ -95,8 +98,8 @@ la mateixa placa que els medallons.
 ## 4. Seqüència de sessions
 
 > 🧭 **Format «passos autònoms»** (com al curs de Robòtica): l'alumnat treballa amb la **ruta**
-> (`Ruta_alumnat.md`, és la portada de la SA a la web) i cinc pràctiques curtes de passos
-> numerats. Cadascú avança al seu ritme; les 🚩 marquen on ha de ser al final de cada sessió.
+> (`Ruta_alumnat.md`, és la portada de la SA a la web) i sis pràctiques curtes de passos
+> numerats, més una d'ampliació (⭐). Cadascú avança al seu ritme; les 🚩 marquen on ha de ser al final de cada sessió.
 > El docent fa una **arrencada de 5-10'** per sessió sobre la pràctica de la 🚩.
 >
 > 🔁 **En desdoblament:** les pràctiques es fan a l'**estudi de disseny** amb el co-docent
@@ -114,6 +117,9 @@ la mateixa placa que els medallons.
 | ⭐ La peça funcional del rusc | `Practica_7_Peca_funcional_del_rusc.md` | fora de ruta | 50' |
 
 ### Sessió 1 — Mesura el rusc + Tinkercad bàsic (2 h)
+> 📅 **Curs 2026-27:** el dimarts 8 de desembre era festiu i la sessió va ser d'1 h (dijous 10). El
+> que no hi va cabre es recupera a l'inici de la S2: primer la Pràctica ② (el disc de 56 mm).
+
 1. **Arrencada (10')**: les rajoles del rusc **a les taules** (està desmuntat). Pregunta: «si
    el vostre símbol sortís de la paret, quant podria sobresortir?». Recordeu qui no té rajola:
    tindrà la rajola llisa.
@@ -128,8 +134,8 @@ la mateixa placa que els medallons.
 1. **Arrencada (10')**: demo projectada de cos + forat + agrupar (l'anella).
 2. **Pràctica ③ (estudi de disseny)** + **demo de la P2S (estació Maker, 20')** i, a la mateixa
    estació, **Pràctica ④ El connector** (30'): importar el corbatí, mides exactes i una còpia
-   0,2 mm més petita. Els connectors entren a la placa dels medallons.
-3. **Docent:** talla les **rajoles llises** que calguin (DXF de la SA3) i, per al nivell 💪, les
+   0,2 mm més petita per costat (14,6 mm). Els connectors entren a la placa dels medallons.
+3. **Docent:** talla les **rajoles llises** que calguin (DXF de la SA3) i, per al Nivell 3, les
    **rajoles llises amb forat** i imprimeix **2-3 mostres de perns** per a l'estació.
 4. **Diari (10')**.
 
@@ -137,13 +143,13 @@ la mateixa placa que els medallons.
 
 ### Sessió 3 — El meu medalló + batch de placa (2 h)
 1. **Arrencada (10')**: els **límits són el repte** (Gran Idea 2): 56 mm, pla, sense suports.
-2. **Pràctica ⑤ (70')**: medalló al nivell triat; qui fa 💪 prova la **mostra de perns** al
+2. **Pràctica ⑤ (70')**: medalló al nivell triat; qui fa el Nivell 3 prova la **mostra de perns** al
    forat de la rajola llisa (estació Maker) i tria el diàmetre.
 3. **Pràctica ⑥ (30')**: exportar `ElTeuNom_SA4_v1.stl`, Drive, i el **batch de placa** a Bambu
    Studio amb el torn (temps i grams).
 4. **Autoavaluació (10')**.
 
-> ⏸️ **Mínim d'avui**: medalló 🌱 agrupat i exportat amb nom. Les plaques restants, fora
+> ⏸️ **Mínim d'avui**: medalló de Nivell 1 agrupat i exportat amb nom. Les plaques restants, fora
 > d'horari. **Col·locació al rusc:** a l'inici de la SA5 (10'), amb la foto d'abans i després; cadascú prova
 > els seus dos connectors i uneix la rajola amb la d'un company.
 
@@ -159,7 +165,7 @@ la mateixa placa que els medallons.
 > `Programació didàctica/DUA_adaptacions_SA.md`.
 
 - Reptes guiats amb captures pas a pas; vídeos curts.
-- Quatre nivells del mateix medalló (🌱🙂💪🌟): tothom fa la mateixa tasca, a la seva mida.
+- Quatre nivells del mateix medalló (Nivell 1-4): tothom fa la mateixa tasca, a la seva mida.
 - **Alumnat sense rajola de la SA3:** rajola llisa tallada pel docent; el medalló és el seu
   símbol. És una segona oportunitat d'entrar al rusc, no una tasca de recuperació.
 - Pràctiques en passos curts amb imatge dins del pas (llegibles al mòbil i al Chromebook).

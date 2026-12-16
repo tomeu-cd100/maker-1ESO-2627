@@ -18,10 +18,13 @@
 
 | Nivell | El teu medalló |
 |:------:|----------------|
-| 🌱 | **Bàsic:** el disc de 56 mm + el teu símbol a sobre (≥3 cossos i ≥1 forat). |
-| 🙂 | **En capes:** fons, motiu i detall a **tres alçades** diferents, com un relleu. |
-| 💪 | **Amb pern:** un forat de 10 mm al dors del medalló i un **pern** imprès a part que l'uneix al forat de la rajola llisa, sense cola. |
-| 🌟 | Medalló 💪 i, després, la [peça funcional del rusc](Practica_7_Peca_funcional_del_rusc.md). |
+| Nivell 1 | **Bàsic:** el disc de 56 mm + el teu símbol a sobre (≥3 cossos i ≥1 forat). |
+| Nivell 2 | **En capes:** fons, motiu i detall a **tres alçades** diferents, com un relleu. |
+| Nivell 3 | **Amb pern:** un forat de 10 mm al dors del medalló i un **pern** imprès a part que l'uneix al forat de la rajola llisa, sense cola. |
+| Nivell 4 | Medalló de Nivell 3 i, després, la [peça funcional del rusc](Practica_7_Peca_funcional_del_rusc.md). |
+
+El nivell diu si el medalló és més fàcil o més difícil. **No és la nota.** Un Nivell 1 ben fet
+aprova.
 
 ✅ **Comprova:** has dit al profe quin nivell tries. Si no tens rajola, demana-li la **rajola llisa**.
 
@@ -40,7 +43,7 @@ Un forat pot ser un ull, una lletra gravada, una finestra… El que vulguis, per
 
 ✅ **Comprova:** el medalló té **≥3 cossos i ≥1 forat** i, en agrupar, és una sola peça.
 
-### Pas 4 · 💪 Fes el forat i el pern (només nivell 💪 i 🌟)
+### Pas 4 · Fes el forat i el pern (només Nivell 3 i Nivell 4)
 
 El pern serveix per **fixar el medalló sense cola**: queda **centrat** sol, aguanta i es pot
 **treure** per canviar-lo. El medalló i el pern s'imprimeixen **per separat**, tots dos plans.

@@ -4,7 +4,7 @@
 - **LOMLOE** — Llei orgànica 3/2020, de 29 de desembre, de modificació de la LOE.
 - **Reial decret 217/2022**, de 29 de març — ordenació i ensenyaments mínims de l'ESO.
 - **Decret 175/2022**, de 27 de setembre — ordenació dels ensenyaments de l'educació bàsica
-  (currículum d'ESO a Catalunya).
+  (currículum d'ESO a Catalunya), modificat pel **Decret 480/2024**.
 
 - **Ordre d'avaluació** de l'ESO vigent a Catalunya (avaluació competencial, contínua,
   formativa i qualitativa amb els nivells NA/AS/AN/AE).
@@ -16,7 +16,7 @@
 competencial:
 
 - La matèria **Tecnologia i Digitalització** (competències específiques, sabers i criteris
-  d'avaluació de 1r cicle d'ESO).
+  d'avaluació de 1r a 3r d'ESO).
 
 - La **competència digital** del currículum.
 - Les **competències STEM** i les competències clau del **perfil de sortida** de l'alumnat al

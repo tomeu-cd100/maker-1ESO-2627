@@ -39,6 +39,7 @@
 | **gravat** | La làser **marca** la superfície sense travessar (negre) | SA1 |
 | **kerf** | El material que la làser **"es menja"** en tallar (~0,1-0,2 mm) — compte amb els encaixos! | SA3 |
 | **unió per encaix** | Peces que s'aguanten soles amb ranures a mida del gruix del material | SA3 |
+| **connector** | La peça petita que uneix dues rajoles del rusc sense cola | SA3 |
 | **nesting** | Col·locar molts dissenys junts en una planxa per aprofitar material i temps | SA2 |
 | **batch** | Fabricar molts treballs d'una sola passada (tots els clauers junts!) | SA1 |
 
@@ -52,8 +53,12 @@
 | **buit (forat)** | Un cos que en comptes d'afegir material, en **treu** | SA4 |
 | **agrupar** | Fusionar cossos i forats en un sol objecte | SA4 |
 | **escala** | Fer una cosa més gran o més petita mantenint-ne les proporcions | SA4 |
+| **pern** | Un cilindre petit que entra en un forat i aguanta la peça (o la fa girar) | SA4 |
 | **STL** | El format de fitxer del teu model 3D, a punt per laminar | SA4 |
 | **batch de placa** | Imprimir moltes peces petites de diferents alumnes en una sola impressió | SA4 |
+| **mida clau** | La mida que no pot fallar. Exemple: el gruix del teu mòbil amb funda | SA5 |
+| **tira de toleràncies** | Una prova petita amb 3 mides. Et diu quin forat entra i no balla | SA5 |
+| **kit pla** | Peces planes que imprimeixes juntes i després muntes sense cola | SA5 |
 | **mida real** | La mida que fa una cosa de veritat (mesurada amb regle o peu de rei) | SA5 |
 | **laminat** | Tallar el model en capes fines i convertir-lo en instruccions per a la impressora | SA5 |
 | **alçada de capa** | El gruix de cada capa d'impressió (més fina = més detall, més temps) | SA5 |
@@ -61,7 +66,7 @@
 | **suports** | Material extra que aguanta les parts "a l'aire" mentre s'imprimeixen (evita'ls!) | SA5 |
 | **brim** | Vora extra a la primera capa perquè la peça s'enganxi bé a la placa | SA5 |
 | **warping** | Quan una peça es **deforma** i s'aixeca de la placa (l'error més famós) | SA5 |
-| **tolerància** | El marge extra que deixes perquè dues peces encaixin (res no és exacte!) | SA5 |
+| **tolerància** | El marge extra que deixes perquè dues peces encaixin (res no és exacte!) | SA4 |
 | **gruix de paret** | Com de gruixudes són les parets de la peça (mínim 3 mm o es trenca) | SA5 |
 | **PLA** | El plàstic (d'origen vegetal) amb què imprimim | SA5 |
 | **kanban** | El tauler de la cua d'impressió: *Per imprimir · Imprimint · Fet* | SA5 |
@@ -72,6 +77,12 @@
 |---------|-------------|:----:|
 | **empatia** | Posar-te al lloc de qui farà servir el que dissenyes, per entendre què necessita | SA6 |
 | **disseny centrat en l'usuari** | Dissenyar a partir del que necessita una persona real, no del que t'agrada a tu | SA6 |
+| **requisit mesurable** | Un requisit amb un número. Exemple: «es fa girar amb un dit, 10 vegades de 10» | SA6 |
+| **full de proves** | La llista per comprovar cada requisit: ✔ o ✘ | SA6 |
+| **contracte d'interfície** | L'acord escrit de com s'uneixen dues peces: tipus d'unió, mida i tolerància | SA6 |
+| **proveta** | Una prova petita, només de les unions, abans d'imprimir la peça sencera | SA6 |
+| **integració** | El dia que ajunteu totes les peces per primer cop | SA6 |
+| **mecanisme** | Una part que es mou: gira, fa clic, llisca o s'obre | SA6 |
 | **assemblatge** | Un conjunt de peces que encaixen entre elles per formar una cosa | SA6 |
 | **impacte** | La diferència real que la teva solució fa en la vida de qui la fa servir | SA6 |
 

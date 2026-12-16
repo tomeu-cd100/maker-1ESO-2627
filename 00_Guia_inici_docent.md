@@ -6,7 +6,7 @@
 ---
 
 ## 1. En 1 minut: de què va l'assignatura
-- Optativa **anual** de 1r d'ESO, **2 h/setmana** (1 bloc), enfocament **STEAM i maker**.
+- Optativa **anual** de 1r d'ESO, **2 h/setmana** (enguany: dimarts 1 h + dijous 1 h), enfocament **STEAM i maker**.
 - L'alumnat aprèn **fent**: dissenya i fabrica objectes reals amb làser i 3D, i crea contingut
   immersiu (360/VR).
 

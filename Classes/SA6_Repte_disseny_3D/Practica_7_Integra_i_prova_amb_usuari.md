@@ -8,7 +8,7 @@
 
 ⏱️ 100 min
 
-📦 Les peces impreses, alicates, llima, el full de proves, l'usuari (o la prova delegada)
+📦 Les peces impreses, alicates, llima, **ulleres de protecció**, el full de proves, l'usuari (o la prova delegada)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ### Pas 1 · Acabeu les peces
 
-Traieu els suports i el brim amb les alicates. Talleu sempre **lluny de la mà**. Llimeu les vores
+**Primer, poseu-vos les ulleres de protecció.** Traieu els suports i el brim amb les alicates. Talleu sempre **lluny de la mà**. Llimeu les vores
 que punxen.
 
 ✅ **Comprova:** cap peça no punxa ni té fils.

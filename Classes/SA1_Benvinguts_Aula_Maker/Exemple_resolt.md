@@ -70,7 +70,7 @@ què es grava i quant fa cada cosa.)*
 
 ## 📔 Exemple d'entrada al diari de taller (ben feta)
 
-> **Data:** 12/09 · **Sessió:** 3
+> **Data:** 06/10 · **Sessió:** 3
 >
 > **1. Objectiu d'avui:** fabricar el meu clauer a la làser i guanyar-me el carnet.
 >
@@ -86,7 +86,7 @@ què es grava i quant fa cada cosa.)*
 > **5. Evidència:** [foto del clauer acabat]
 >
 > **6. Pròxim cop:** provar una forma que no sigui un rectangle.
-> **Autoavaluació:** 😀 AN
+> **Autoavaluació:** 💪 AN
 
 **Per què aquesta entrada és bona:** és **concreta** (no diu "he fet el clauer" i prou),
 explica un **problema real i com l'ha resolt**, i connecta amb el **vocabulari clau** (tall,

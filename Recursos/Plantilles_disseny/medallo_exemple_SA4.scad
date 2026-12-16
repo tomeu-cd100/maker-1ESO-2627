@@ -1,12 +1,12 @@
 // Medalló d'exemple de la SA4 (Aula Maker 1r ESO): l'abella de la Laia (Exemple_resolt.md)
-// Nivell 🙂 «en capes»: fons de 3 mm + cos de +2 mm + ratlles de +1 mm, ales i vora de +1 mm,
+// Nivell 2 «en capes»: fons de 3 mm + cos de +2 mm + ratlles de +1 mm, ales i vora de +1 mm,
 // i un forat (l'ull). Fa 54 × 54 × 6 mm.
 // Dors pla: s'enganxa a la rajola del rusc amb cola o cinta de doble cara.
 // S'imprimeix tal com surt (fons a la placa): pla i sense suports.
 //
 // Tres peces (variable PECA):
 //   "medallo"       → dors pla, per enganxar amb cola o cinta           → medallo_exemple_SA4.stl
-//   "medallo_forat" → nivell 💪: forat de 10 mm i 2 mm de fons al dors  → medallo_exemple_SA4_forat.stl
+//   "medallo_forat" → Nivell 3: forat de 10 mm i 2 mm de fons al dors  → medallo_exemple_SA4_forat.stl
 //   "pern"          → pern de Ø9,8 × 5 mm, imprès a part (dret)         → pern_SA4.stl
 // El pern entra 2 mm al medalló i 3 mm a la rajola llisa amb forat de 10 mm.
 //

@@ -9,11 +9,11 @@
 ## 🔑 Exemple de producte: el calendari giratori de P5
 
 <figure style="margin:1.2rem 0;text-align:center">
-  <img src="Recursos/imatges/sa6_exemple_calendari.svg" alt="Calendari giratori de quatre peces: una base quadrada, una roda blava amb els dies de la setmana que gira sobre un pern, una fletxa que marca el dia i un penjador; al costat, el contracte d'interfície amb les mides." style="width:100%;max-width:620px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.6rem">
-  <figcaption style="font-size:.9rem;color:var(--ink-soft);margin-top:.4rem">Quatre peces, quatre persones i un <strong>mecanisme</strong> (🌱 gir amb pern). Les peces encaixen perquè tots han seguit el <strong>contracte</strong>.</figcaption>
+  <img src="Recursos/imatges/sa6_exemple_calendari.svg" alt="Calendari giratori de quatre peces: una base quadrada, una roda blava amb els dies de la setmana que gira sobre el pern de la base, una fletxa que marca el dia i un penjador; al costat, el contracte d'interfície amb les mides." style="width:100%;max-width:620px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.6rem">
+  <figcaption style="font-size:.9rem;color:var(--ink-soft);margin-top:.4rem">Quatre peces, quatre persones i un <strong>mecanisme</strong> (Nivell 1, gir amb pern). Les peces encaixen perquè tots han seguit el <strong>contracte</strong>.</figcaption>
 </figure>
 
-**Per què és un bon producte (🌟):**
+**Per què és un bon producte (nota 💪, amb un mecanisme de Nivell 1):**
 
 - És per a un **usuari real**: la mestra de P5 i els seus alumnes. Cada matí, un nen gira la roda
   i marca el dia.
@@ -27,8 +27,8 @@
 ## 📝 Exemple de fitxa d'equip (emplenada)
 
 **Usuari:** la Marta, mestra de P5, i els seus alumnes (5 anys).
-**Mecanisme:** 🌱 gir amb pern (la roda dels dies).
-**Peces:** ① base (Lia) · ② roda (Èric) · ③ fletxa amb clip (Jana) · ④ penjador (Nil).
+**Mecanisme:** Nivell 1, gir amb pern (la roda dels dies).
+**Peces:** ① base amb el pern (Lia) · ② roda (Èric) · ③ fletxa amb clip (Jana) · ④ penjador (Nil).
 
 ### 📋 Full de proves
 
@@ -43,9 +43,12 @@
 
 | Unió | Tipus | Peça A | Peça B | Mida | Tolerància | Proveta | v2 | Integració |
 |---|---|---|---|---|---|:---:|---|:---:|
-| base ↔ roda | gir amb pern | base (Lia) | roda (Èric) | pern Ø 8,0 | base 8,2 (fix) · roda 8,4 (gira) | ✘ la roda frega | roda **8,6** | ✔ |
+| base ↔ roda | gir amb pern | base amb el pern a sobre (Lia) | roda: forat (Èric) | pern Ø 8,0 | roda 8,4 (gira) | ✘ la roda frega | roda **8,6** | ✔ |
 | roda ↔ fletxa | clip | roda: vora de 3 mm (Èric) | fletxa (Jana) | vora 3,0 | clip obert a 3,2 | ✔ | = | ✔ |
 | base ↔ penjador | ranura | base (Lia) | penjador (Nil) | 3,0 | ranura 3,4 | ✔ | = | ✔ |
+
+El pern **no és una peça solta**: és part de la base. Així ningú el perd i cap peça petita no es pot
+empassar (la restricció R).
 
 ---
 

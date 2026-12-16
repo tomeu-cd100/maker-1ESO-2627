@@ -45,18 +45,18 @@ def panell(x0, y0, titol, linia1, linia2):
 
 # ---------- 1 · catàleg de mecanismes (2 × 2) ----------
 c = text(20, 34, "Catàleg de mecanismes: tria'n un per a la solució de l'equip", 19, pes="700")
-# 🌱 gir amb pern (secció)
+# Nivell 1: gir amb pern (secció)
 x, y = 20, 56
-c += panell(x, y, "🌱 Gir amb pern", "Forat = pern + 0,4 mm → gira.", "Forat = pern + 0,2 mm → queda fix (SA4).")
+c += panell(x, y, "Nivell 1 · Gir amb pern", "Forat = pern + 0,4 mm → gira.", "Forat = pern + 0,2 mm → queda fix (SA4).")
 c += rect(x + 60, y + 70, 110, 26) + rect(x + 210, y + 70, 110, 26)               # peça fixa (dues meitats de la secció)
 c += rect(x + 60, y + 112, 260, 22, PLA2)                                            # roda
 c += rect(x + 170, y + 56, 40, 14, "#fff") + rect(x + 174, y + 70, 32, 90, "#fff")  # pern amb cap (blanc)
 c += rect(x + 160, y + 160, 60, 12, "#fff")
 c += text(x + 330, y + 88, "base", 13) + text(x + 330, y + 128, "roda", 13)
 c += text(x + 190, y + 196, "pern amb cap", 13, anchor="middle")
-# 🙂 clip a pressió
+# Nivell 2: clip a pressió
 x, y = 420, 56
-c += panell(x, y, "🙂 Clip a pressió", "Llengüeta de 2 mm de gruix i 15 mm de llarg:", "es doblega una mica i la dent (1 mm) fa «clic».")
+c += panell(x, y, "Nivell 2 · Clip a pressió", "Llengüeta de 2 mm de gruix i 15 mm de llarg:", "es doblega una mica i la dent (1 mm) fa «clic».")
 c += rect(x + 60, y + 150, 260, 24)                                                    # base
 c += poly([(x + 90, y + 150), (x + 90, y + 70), (x + 100, y + 70), (x + 100, y + 150)], PLA2)  # llengüeta
 c += poly([(x + 100, y + 70), (x + 112, y + 80), (x + 100, y + 90)], PLA2)            # dent
@@ -64,17 +64,17 @@ c += rect(x + 112, y + 90, 180, 22, BLAU)                                       
 c += text(x + 200, y + 106, "tapa", 13, anchor="middle")
 c += (f'<line x1="{x + 70}" y1="{y + 70}" x2="{x + 70}" y2="{y + 150}" stroke="{COTA}" stroke-width="2" '
       f'marker-start="url(#f)" marker-end="url(#f)"/>') + text(x + 66, y + 115, "15", 13, COTA, "700", "end")
-# 💪 lliscament (secció d'una guia en cua d'oronella)
+# Nivell 3: lliscament (secció d'una guia en cua d'oronella)
 x, y = 20, 320
-c += panell(x, y, "💪 Lliscament", "Guia en cua d'oronella, com el rusc:", "0,3-0,4 mm d'aire per costat → llisca.")
+c += panell(x, y, "Nivell 3 · Lliscament", "Guia en cua d'oronella, com el rusc:", "0,3-0,4 mm d'aire per costat → llisca.")
 c += poly([(x + 60, y + 170), (x + 60, y + 100), (x + 150, y + 100), (x + 135, y + 140), (x + 245, y + 140),
            (x + 230, y + 100), (x + 320, y + 100), (x + 320, y + 170)])                 # carril (femella)
 c += poly([(x + 139, y + 136), (x + 154, y + 96), (x + 221, y + 96), (x + 236, y + 136)], BLAU)  # corredora
 c += rect(x + 154, y + 66, 67, 30, BLAU)
 c += text(x + 188, y + 60, "calaix", 13, anchor="middle") + text(x + 330, y + 160, "carril", 13)
-# 🌟 frontissa (vista de dalt: nusos alternats + filament)
+# Nivell 4: frontissa (vista de dalt: nusos alternats + filament)
 x, y = 420, 320
-c += panell(x, y, "🌟 Frontissa", "Nusos alternats i un tros de filament (1,75 mm)", "com a eix. Forat dels nusos: 2,0 mm.")
+c += panell(x, y, "Nivell 4 · Frontissa", "Nusos alternats i un tros de filament (1,75 mm)", "com a eix. Forat dels nusos: 2,0 mm.")
 for k in range(5):
     fill = PLA if k % 2 == 0 else BLAU
     c += rect(x + 70 + k * 50, y + 100, 46, 40, fill)
@@ -86,7 +86,7 @@ c += text(x + 300, y + 86, "eix: filament", 13, anchor="middle")
 # ---------- 2 · exemple resolt: calendari giratori (vista explosionada simplificada) ----------
 c = text(20, 34, "Exemple: el calendari giratori de P5 (4 peces, 1 mecanisme)", 19, pes="700")
 c += rect(60, 70, 220, 220, PLA, 'rx="14"')                                                     # base
-c += text(170, 312, "① base (Lia)", 14, anchor="middle")
+c += text(170, 312, "① base amb el pern (Lia)", 14, anchor="middle")
 c += f'<circle cx="170" cy="180" r="90" fill="{BLAU}" stroke="{TINTA}" stroke-width="2.5"/>'      # roda
 for k, d in enumerate(["DL", "DT", "DC", "DJ", "DV"]):
     a = math.radians(-90 + k * 72)
@@ -97,7 +97,7 @@ c += text(340, 70, "② roda que gira (Èric)", 14) + text(340, 92, "③ fletxa 
 c += text(340, 114, "④ penjador (Nil)", 14)
 c += text(340, 160, "Contracte d'interfície", 15, pes="700")
 c += text(340, 184, "· pern Ø 8,0 mm · forat de la roda 8,4 (gira)", 14, GRIS)
-c += text(340, 206, "· forat de la base 8,2 (fix, provat a la SA5)", 14, GRIS)
+c += text(340, 206, "· el pern és part de la base (no és una peça solta)", 14, GRIS)
 c += text(340, 228, "· clip: llengüeta de 2 mm, dent d'1 mm", 14, GRIS)
 c += text(340, 262, "Requisit amb número: un nen de 5 anys la fa", 14)
 c += text(340, 284, "girar amb un dit → prova: 5 de 5 ✔", 14)

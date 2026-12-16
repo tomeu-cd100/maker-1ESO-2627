@@ -31,7 +31,7 @@ connectors** a Drive. A l'estació Maker, el profe t'ensenya la impressora per d
 hi ha peça.
 
 ⭐ **Fora de la ruta, per a qui vol més:** [Pràctica 7 · La peça funcional del
-rusc](Practica_7_Peca_funcional_del_rusc.md) (nivell 🌟).
+rusc](Practica_7_Peca_funcional_del_rusc.md) (Nivell 4).
 
 ## 🏁 Entrega final
 
@@ -42,7 +42,7 @@ rusc](Practica_7_Peca_funcional_del_rusc.md) (nivell 🌟).
 3. ✅ El **checklist** de la teva fitxa (`Fitxa_alumnat.md`) i l'autoavaluació amb la rúbrica
    amigable (🌱🙂💪🌟).
 
-> ✅ **Versió nucli** (per aprovar n'hi ha prou amb): un medalló 🌱 amb ≥3 cossos i ≥1 forat,
+> ✅ **Versió nucli** (per aprovar n'hi ha prou amb): un medalló de **Nivell 1** amb ≥3 cossos i ≥1 forat,
 > agrupat, de com a màxim 56 mm, exportat en STL amb el teu nom.
 
 ## 📦 Què has d'entregar

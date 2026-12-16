@@ -8,7 +8,7 @@
 
 ⏱️ 50 min
 
-📦 La teva peça impresa, alicates de tall, llima, la teva cosa
+📦 La teva peça impresa, alicates de tall, llima, **ulleres de protecció**, la teva cosa
 
 </div>
 
@@ -16,7 +16,8 @@
 
 ### Pas 1 · Treu els suports i el brim
 
-El **postprocés** és la feina que es fa després d'imprimir. Treu el brim i els suports amb les
+El **postprocés** és la feina que es fa després d'imprimir. **Primer, posa't les
+ulleres de protecció**: quan talles plàstic, pot saltar un tros. Treu el brim i els suports amb les
 **alicates de tall**. Talla sempre **lluny de la mà**. Després, llima les vores que punxen.
 
 ✅ **Comprova:** la peça no punxa i no té fils.
@@ -38,15 +39,15 @@ Per exemple: «Faria la ranura 0,2 mm més estreta, perquè el mòbil balla una 
 
 ✅ **Comprova:** tens una millora concreta, amb un número.
 
-### Pas 4 · Entra al rànquing
+### Pas 4 · Entra al rànquing (si vols)
 
 A la pissarra hi ha el **rànquing**. Guanya qui fa la mateixa feina amb **menys grams** de
 plàstic. Escriu-hi el teu objecte, el nivell i els grams de Bambu Studio. Només hi entren les
 peces que funcionen. No compta per a la nota.
 
-Per exemple: «Suport de mòbil · 🙂 · 26 g».
+Per exemple: «Suport de mòbil · Nivell 2 · 26 g».
 
-✅ **Comprova:** la teva peça és al rànquing (si funciona).
+✅ **Comprova:** has decidit si hi entres. És **voluntari**.
 
 ### Pas 5 · Galeria
 

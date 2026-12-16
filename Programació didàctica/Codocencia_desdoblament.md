@@ -14,6 +14,10 @@
 
 ## 1. Model de rotació: dins de la mateixa sessió
 
+> ⏱️ **Enguany: dimarts 1 h + dijous 1 h.** La rotació es fa **entre dies**: dimarts, torn 1 (A a un
+> espai i B a l'altre); dijous, al revés. Cada hora: 5' d'obertura, 50' de feina i 5' de diari. No cal
+> el canvi d'espai a mitja classe. La taula de sota val quan les 2 h són seguides.
+
 Règim per defecte de cada sessió de 2 h:
 
 | Franja | Grup A (10) | Grup B (10) |
@@ -37,7 +41,8 @@ Règim per defecte de cada sessió de 2 h:
 **Excepcions (grup sencer, els dos docents junts, a l'aula ordinària o espai gran):**
 
 - La **SA0 sencera** (setmanes 1-2: benvinguda, cohesió, gimcana de seguretat i avaluació 0).
-- Sessió 1 de cada SA (presentació del repte i activació).
+- Sessió 1 de gairebé cada SA (presentació del repte i activació). Excepcions, que ja van en rotació:
+  SA1 (setmana 3), SA3 (setmana 9) i SA8 (setmana 29).
 - Galeries, coavaluacions i tancaments de SA.
 - Les **tres Fires trimestrals** — SA3 (T1), SA6 (T2) i la gran Fira de SA9 (T3), totes amb
   famílies convidades: els visitants passen per l'aula Maker en grups de ≤10, respectant
@@ -124,11 +129,11 @@ dues:
 | SA1 | Fabricació batch del clauer + checkpoint carnet 🔴 + repàs de fitxers a punt de tall | Esbós amb mides, **disseny Inkscape (Chromebook)**, repàs del contracte (signat a SA0), vocabulari, diari |
 | SA2 | Fabricació batch, preparació a XCS, postprocés | Esbós, **Inkscape: operacions de camí i vectorització (Chromebook)**, fitxa, diari |
 | SA3 | Mostra de connectors + kerf, fabricació de rajoles i connectors, muntatge de la bresca | Fitxa de decisions, **rajola a Inkscape sobre plantilla (Chromebook)**, rols d'equip, guió de presentació |
-| SA4 | Demo P2S + batch de placa de mostres + observació d'impressió | **Tot el modelatge Tinkercad** (navegador), reptes 3D, diari |
-| SA5 | Laminat (Bambu Studio per torns), checkpoint carnet 🟠, kanban, primera capa, postprocés | Mesures reals, modelatge Tinkercad, revisió v1→v2 per parelles, fitxa tècnica |
-| SA6 | Laminat i batches de placa, impressió, muntatge, proves amb l'usuari | Empatia i requisits, modelatge de cada peça, coordinació de mides, presentació |
-| SA7 | Càmera 360 (torns de captura), checkpoint carnet 🟢, visualització VR | Pla de rodatge, guió i etiquetes del tour, selecció d'imatges, muntatge del tour (navegador) |
-| SA8 | Exploració i proves amb ulleres (5 ulleres per a 10 = parelles usuari-guia perfectes), checkpoint carnet 🔵 | Fitxa d'anàlisi crítica, escena CoSpaces (navegador), preparació del debat |
+| SA4 | Demo P2S + **connector del rusc (Pràctica ④)** + batch de placa de medallons | Modelatge a Tinkercad (navegador): cos + forat i medalló, reptes 3D, diari |
+| SA5 | Laminat (Bambu Studio per torns), prova de la tira de toleràncies, checkpoint carnet 🟠, kanban, primera capa, postprocés i prova real | Mesures reals, modelatge Tinkercad, revisió v1→v2 per parelles, fitxa tècnica |
+| SA6 | Provetes, laminat i batches de placa, impressió, integració, proves amb l'usuari | Requisits amb números, proveta i modelatge de cada peça segons el contracte, presentació |
+| SA7 | Càmera 360 (torns de captura), checkpoint carnet 🟢, visualització del tour en pantalla (ulleres: complement) | Pla de rodatge, guió i etiquetes del tour, selecció d'imatges, muntatge del tour (navegador) |
+| SA8 | Exploració i proves **en pantalla** per parelles, checkpoint carnet 🔵; ulleres com a complement, per a qui té edat i autorització | Fitxa d'anàlisi crítica, escena CoSpaces (navegador), preparació del debat |
 | SA9 | Fabricació de l'estand (làser/3D) + prova del component immersiu | Pla de projecte, retolació, guions, CoSpaces/tour, assaig de presentació |
 
 ## 5. Grups i equips
@@ -159,7 +164,7 @@ dues:
    - **T2:** a més, pot supervisar el **kanban** i els batches de placa (gestió visual, no
      tècnica) un cop tingui el carnet 🟠.
 
-   - **T3:** pot dur l'**estació VR** (el protocol és de gestió: torns, temps, higiene, guies)
+   - **T3:** pot dur l'**estació VR** en pantalla i, si n'hi ha, amb ulleres (el protocol és de gestió: torns, temps, higiene, guies)
      amb el carnet 🔵.
 
 4. **Repartiment de l'avaluació** — cadascú avalua allò que veu a la seva estació:

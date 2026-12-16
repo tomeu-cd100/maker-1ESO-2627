@@ -19,7 +19,7 @@
 
 | Símbol | Vol dir |
 |--------|---------|
-| 👥 **Grup sencer** | Sessió amb els 20 alumnes junts (aula ordinària o espai gran), els dos docents. És l'excepció pautada: SA0, sessió 1 de cada SA, galeries/tancaments i la Fira (`Codocencia_desdoblament.md` §1). |
+| 👥 **Grup sencer** | Sessió amb els 20 alumnes junts (aula ordinària o espai gran), els dos docents. És l'excepció pautada: SA0, la sessió 1 de gairebé cada SA (les setmanes 3, 9 i 29 ja van en rotació), galeries/tancaments i la Fira (`Codocencia_desdoblament.md` §1). |
 | 🔁 **Rotació** | El règim per defecte: obertura conjunta (10') → torn 1 (50') → canvi (10') → torn 2 (45') → tancament (5'). Cada grup passa pels dos espais. |
 | 🔧 | Estació Maker (aula Maker, **docent Maker**) — el que s'hi descriu **es fa dues vegades**, una per grup. |
 | 💻 | Estudi de disseny (aula ordinària, **co-docent**) — també es fa dues vegades. |
@@ -28,6 +28,17 @@
 
 **Qui obre l'aula Maker:** setmanes **senars → grup A**, setmanes **parelles → grup B**
 (així la fatiga del segon torn no toca sempre als mateixos). A cada fitxa ho tens indicat.
+
+> ⏱️ **Enguany: dimarts 1 h + dijous 1 h.** Les fitxes estan escrites per a 2 h. Com es parteixen:
+>
+> - 🔁 **Rotació:** dimarts, torn 1 · dijous, torn 2 (el grup que dimarts era a Maker passa a
+>   l'aula, i a l'inrevés). Cada hora: obertura 5' → 50' de feina → tancament 5'. No hi ha canvi
+>   d'espai a mitja classe.
+> - **Tancament «conjunt»:** es fa dijous, o cada grup fa el seu a la seva estació.
+> - 👥 **Grup sencer:** es parteix per un punt natural del «Desenvolupament»; el diari, al final
+>   de cada hora (5').
+> - **Pràctiques que no caben en un torn:** es comencen a Maker i s'acaben a l'aula ordinària (o a
+>   l'inrevés). A les setmanes 16, 18, 22 i 24 tens el repartiment escrit.
 
 **El ritme invariant** (val per a tot el curs): obertura amb 🎯 *feed-forward* (si comença SA)
 
@@ -50,7 +61,7 @@ es conegui**. **Avui no es formen equips** (encara no tens el diagnòstic): nom�
 
 **🎒 Abans:**
 
-- [ ] Impresos: fitxes SA0, material de la **dinàmica de cohesió** (bingo maker «Busca algú que…», `Classes/SA0_Punt_de_partida/Dinamica_cohesio_grup.md`), i el **quadern del diari de taller T1** (un per alumne/a, 8 fulls a doble cara: `web_assets/impressos/diari_taller_T1.html`).
+- [ ] Impresos: fitxes SA0, **passaports** (avui s'hi posa el nom), `Avaluació/Avaluacio_explicada_alumnat.md`, material de la **dinàmica de cohesió** (bingo maker «Busca algú que…», `Classes/SA0_Punt_de_partida/Dinamica_cohesio_grup.md`), i el **quadern del diari de taller T1** (un per alumne/a, 8 fulls a doble cara: `web_assets/impressos/diari_taller_T1.html`).
 - [ ] Pòster de les 5 Grans Idees a la paret; vídeo activador provat; quadern digital creat.
 
 **▶️ Desenvolupament (2 h, tots dos docents):**
@@ -75,7 +86,7 @@ formar els grups**. **Res no es qualifica.**
 
 **🎒 Abans:**
 
-- [ ] Impresos: contracte d'aula, passaports (amb nom per posar), `Avaluació/Avaluacio_explicada_alumnat.md`, avaluació 0.
+- [ ] Impresos: contracte d'aula i avaluació 0.
 - [ ] **Gimcana muntada**: les 3 escenes fotografiades amb els errors plantats + targetes retallades (`Classes/SA0_Punt_de_partida/Material_gimcana_seguretat.md`).
 
 **▶️ Desenvolupament (2 h, tots dos docents):**
@@ -94,7 +105,7 @@ prèvia més important de la setmana. I no cedeixis a «tocar una màquina, va»
 
 ---
 
-## Setmana 3 · SA1 · S1/3 — «El clauer en paper + la làser en directe» 🔁 rotació (obre Maker: **grup B**) · 📴 sense ordinadors
+## Setmana 3 · SA1 · S1/3 — «El clauer en paper + la làser en directe» 🔁 rotació (obre Maker: **grup A**) · 📴 sense ordinadors
 
 **Fil del dia:** l'alumnat **encara no té Chromebook — i no en fa cap falta**: avui es
 dissenya amb regle i llapis (Gran Idea 3: el plànol abans que l'eina) i es veu la làser
@@ -140,7 +151,7 @@ amb precisió».
 **Desenvolupament (grup sencer a l'estudi de disseny):**
 
 1. **Demo Inkscape (30')** — llenç, formes, text, mides en mm. El co-docent fa d'«alumne 21» i pregunta el que l'alumnat no gosa.
-2. **Digitalització guiada (60')** — cada alumne/a passa el seu esbós a Inkscape amb les mides acotades. Primer «Anomena i desa»: **`Nom_SA1_v1.svg`** — cap fitxer mal anomenat entrarà mai a cua de fabricació.
+2. **Digitalització guiada (50')** — cada alumne/a passa el seu esbós a Inkscape amb les mides acotades. Primer «Anomena i desa»: **`Nom_SA1_v1.svg`** — cap fitxer mal anomenat entrarà mai a cua de fabricació.
 3. **Capes tall/gravat (20')** — tall vermell / gravat negre, com al paper; **tu revises cada fitxer**.
 **⏸️ Mínim:** forma + nom + forat amb capes revisades (el detall decoratiu és ampliació).
 **⏹️ Tancament (10'):** diari.
@@ -153,7 +164,7 @@ minuts: les decisions ja les té al cap.
 
 ---
 
-## Setmana 5 · SA1 · S3/3 — «Fabricació del clauer + carnet 🔴» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 5 · SA1 · S3/3 — «Fabricació del clauer + carnet 🔴» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** primer contacte operatiu amb la làser, amb el checkpoint del carnet com a
 porta. Tothom se'n va a casa amb un objecte fet per ell/a.
@@ -198,7 +209,7 @@ que més es descuida i que més fitxers espatlla a la làser — repeteix-lo fin
 
 ---
 
-## Setmana 7 · SA2 · S2/3 — «Vectoritzar + dissenyar el marcapàgines» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 7 · SA2 · S2/3 — «Vectoritzar + dissenyar el marcapàgines» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** de la imatge al vector, i el disseny del producte sencer.
 
@@ -220,7 +231,7 @@ imatges simples i d'alt contrast, o banc de plantilles.
 
 ---
 
-## Setmana 8 · SA2 · S3/3 — «Fabricació + 1a coavaluació del curs» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 8 · SA2 · S3/3 — «Fabricació + 1a coavaluació del curs» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** segon producte acabat — i la primera coavaluació, que s'ha de **calibrar** abans.
 
@@ -240,7 +251,7 @@ imatges simples i d'alt contrast, o banc de plantilles.
 
 ---
 
-## Setmana 9 · SA3 · 1/3 — «⭐ El rusc: decisions + kerf» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 9 · SA3 · S1/5 — «⭐ El rusc: decisions + kerf» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** arrenca el projecte del trimestre: cada alumne fa una rajola hexagonal i
 totes juntes faran el rusc. Ritme real del grup: **≈ 3-4 h per alumne** per al rusc (setmanes
@@ -270,7 +281,7 @@ l'una de l'altra**: funciona igual qui va primer a Maker o a l'aula.
 
 ---
 
-## Setmana 10 · SA3 · 2/3 — «La rajola a Inkscape» 👥 grup sencer (dimarts)
+## Setmana 10 · SA3 · S2/5 — «La rajola a Inkscape» 👥 grup sencer (dimarts)
 
 **Fil del dia:** passar l'esbós a la plantilla digital, tots junts.
 
@@ -293,7 +304,7 @@ de mida i el connector ja no hi entra. Es fa petit el símbol, no la rajola.
 
 ---
 
-## Setmana 11 · SA3 · 3/3 + 🎄 SA3b — «Fabriquem el rusc · dissenyem l'adorn» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 11 · SA3 · S3/5 + 🎄 SA3b — «Fabriquem el rusc · dissenyem l'adorn» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** a Maker, el rusc es fa real; a l'aula, el mini-repte de Nadal reaprofita el
 símbol de la rajola (`Reptes/Repte_Nadal_adorns_SA3b.md`).
@@ -316,7 +327,7 @@ munta el batch d'adorns sobre els **retalls** de les planxes del rusc.
 
 ---
 
-## Setmana 12 · 🎄 SA3b — «Adorns a l'arbre i rusc a la paret» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 12 · SA3 · S4/5 + 🎄 SA3b — «Adorns a l'arbre i rusc a la paret» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** tancar les peces del trimestre i deixar-ho tot a punt per a la Fira.
 
@@ -354,7 +365,7 @@ voluntària de la setmana de Fira.
 presentació (el públic també s'avalua: CA5.3 en viu).
 **Desenvolupament:**
 
-1. **Fira davant del rusc amb famílies (60')** — cada equip, davant de la seva bresca: la frase de cada membre + el procés (mostra → kerf → millora) (5-6' per equip, temporitzador visible). Els dos docents passen rúbrica en paral·lel (tu CA2/CA3, el co-docent CA1/CA5). Les famílies s'acomiaden en acabar aquest bloc.
+1. **Fira davant del rusc amb famílies (60')** — cada equip, davant de la seva bresca: la frase de cada membre + el procés (mostra → kerf → millora) (5-6' per equip, temporitzador visible). Els dos docents passen rúbrica en paral·lel (tu CA2.3 i CA3; el co-docent CA1, CA2.1/CA2.2 i CA5). Les famílies s'acomiaden en acabar aquest bloc.
 2. **Coavaluació (20')** — amb la pauta ja calibrada.
 3. **Tancament del T1 (25')** — portafoli del trimestre (foto de la rajola al rusc), autoavaluació, 🏆 votació de *L'error del trimestre* (Museu), tiquet anònim de valoració, anunci que els **equips es re-formen al T2**. El full de progrés individual: el que no hi capiga avui, primera sessió del T2.
 **⏹️ Tancament (5'):** diari + 🎯 objectiu personal per al T2.
@@ -380,6 +391,11 @@ mesurant una cosa que ja existeix**. 🧭 Gran Idea 2: *petit i acabat guanya gr
 rajoles del rusc a les taules** (el rusc és desmuntat) i peus de rei; llista de **qui no té
 rajola** (rajola llisa: `Recursos/Plantilles_disseny/rajola_hexagonal_SA3.dxf`, 2' de làser cada
 una); equips T2 anunciats; retorn del tiquet T1 preparat.
+**📅 Enguany:** el dimarts 8 de desembre és festiu i només hi ha la sessió de dijous. Fes l'obertura
+curta i les pràctiques ① i ②. El que falti del disc (②) es recupera a l'obertura de la setmana 15.
+**📔 Quadern del T2:** reparteix-lo avui (setmanes 14-25). Si ja el tens imprès, pot dur les cares
+velles (😟🙂😀🤩) i els nivells de producte amb 🌱🙂💪🌟. Avisa'n a classe: «🌱🙂💪🌟 són per a la
+**nota**; el producte té **Nivell 1, 2, 3 o 4**, i un Nivell 1 ben fet aprova».
 **▶️ Obertura (10'):** retorn del tiquet del T1 («ens heu dit que els projectes eren massa
 iguals: ara canviem la manera de començar») + repte: «fes que la teva cel·la surti de la paret».
 Qui no té rajola: «el teu medalló serà el teu símbol».
@@ -397,12 +413,15 @@ escrit a mà. Qui llegeix 10,0 al peu de rei està llegint cm.
 
 ---
 
-## Setmana 15 · SA4 · S2/3 — «Cos + forat» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 15 · SA4 · S2/3 — «Cos + forat» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** el truc central de Tinkercad: el forat que resta. I conèixer la impressora de prop.
 
+> 🔄 **Torn d'aquesta setmana (15 i 17 de desembre):** si dimarts va obrir Maker el grup B, dijous
+> manteniu el torn i hi va el grup A. La regla (senars A, parelles B) torna a comptar al gener.
+
 **🎒 Abans:** impressió de mostra llançada abans de classe; **rajoles llises tallades** per a qui
-no en té; per al nivell 💪, **rajoles llises amb forat** (`rajola_llisa_forat10_SA4.dxf`) i **2-3
+no en té; per al Nivell 3, **rajoles llises amb forat** (`rajola_llisa_forat10_SA4.dxf`) i **2-3
 mostres de perns** impreses (`mostra_tetons_SA4.stl`, ~15 min). Porta el **medalló d'exemple** imprès (`medallo_exemple_SA4.stl`, i la versió amb forat + `pern_SA4.stl`).
 **▶️ Obertura (10'):** demo ràpida projectada: cilindre + cilindre buit → Agrupa = anella.
 
@@ -412,17 +431,19 @@ mostres de perns** impreses (`mostra_tetons_SA4.stl`, ~15 min). Porta el **medal
 - 🔧 **Estació Maker:** **demo de la P2S** (20'): anatomia, com neix una peça capa a capa, primera capa i
   per què és sagrada; vocabulari. Després, **Pràctica ④ El connector del rusc** (30'): importar
   `connector_rusc_SA4.svg` (posa'l abans a la carpeta de Drive de la SA4), mides 15 × 15 × 3 i
-  una còpia 0,2 mm més petita. Ensenya la **mostra** (`connector_rusc_SA4.stl`) a l'osca d'una rajola. Ensenya la **mostra de perns** i el forat de la rajola llisa:
-  «la setmana vinent, qui faci 💪 triarà el seu pern aquí».
+  una còpia 0,2 mm més petita per costat (14,6 mm). Ensenya la **mostra** (`connector_rusc_SA4.stl`) a l'osca d'una rajola. Ensenya la **mostra de perns** i el forat de la rajola llisa:
+  «la setmana vinent, qui faci el Nivell 3 triarà el seu pern aquí».
 **⏹️ Tancament (5'):** diari amb captura de l'anella.
 
-**📋 En acabar:** seguiment.
+**📋 En acabar:** seguiment. **Imprimeix un connector de cada mida i prova'l a l'osca d'una rajola
+real abans de muntar la placa** de la setmana 16: l'osca té uns 14,7 mm útils, i el connector de 15
+pot quedar massa just. Si no entra, imprimeix només el de 14,6 o ajusta la mida.
 **⚠️ Vigila:** a Tinkercad tot sembla fàcil fins que cal *alinear*: insisteix en l'eina
 d'alineació, evita el «a ull».
 
 ---
 
-## Setmana 16 · SA4 · S3/3 — «El meu medalló + batch de placa» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 16 · SA4 · S3/3 — «El meu medalló + batch de placa» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** disseny lliure dins de límits (≤ 56 mm, pla, sense suports) i el primer
 **batch de placa** del curs.
@@ -430,14 +451,18 @@ d'alineació, evita el «a ull».
 **🎒 Abans:** PLA carregat, placa neta; carpeta `SA4/` de Drive a punt per als STL; mostres de
 perns, medalló d'exemple i rajoles amb forat a l'estació Maker.
 **▶️ Obertura (10'):** els límits del disseny **són el repte** (Gran Idea 2): només el que cap en
-el cercle de 56 mm i s'imprimeix pla entra a la placa. Recorda els nivells 🌱🙂💪🌟.
+el cercle de 56 mm i s'imprimeix pla entra a la placa. Recorda els Nivells 1-4: un Nivell 1 ben fet
+aprova; la nota (🌱🙂💪🌟) mira com està fet, no quin nivell has triat.
 
-- 💻 **Estudi de disseny:** **Pràctica ⑤ El meu medalló** (al nivell de cadascú) + **Pràctica ⑥**:
+- 💻 **Estudi de disseny:** **Pràctica ⑤ El meu medalló** (al nivell de cadascú) + primera part de la **Pràctica ⑥**:
   exportar `Nom_SA4_v1.stl` a Drive.
-- 🔧 **Estació Maker:** qui fa 💪 prova la **mostra de perns** al forat i tria el diàmetre; amb els
-  STL que van arribant, **muntar el batch de placa** a Bambu Studio (medallons + connectors) (temps i grams!) i **llançar la
+- 🔧 **Estació Maker:** qui fa el Nivell 3 prova la **mostra de perns** al forat i tria el diàmetre; amb els
+  STL que van arribant, **muntar el batch de placa** a Bambu Studio (medallons + connectors ja provats; temps i grams!) i **llançar la
   primera placa** (12-16 medallons per placa).
-**⏸️ Mínim:** medalló 🌱 (3 cossos + 1 forat) agrupat i exportat — amb això ja s'entra a placa.
+- 🔀 **Repartiment entre els dos dies:** la Pràctica ⑤ no cap en un sol torn. El grup que comença a
+  Maker hi fa l'esbós i les mides i tria el pern, i dijous modela i exporta a l'aula. El que comença
+  a l'aula modela dimarts, i dijous acaba i exporta a Maker abans de muntar la placa.
+**⏸️ Mínim:** medalló de Nivell 1 (3 cossos + 1 forat) agrupat i exportat — amb això ja s'entra a placa.
 **⏹️ Tancament (10'):** diari + autoavaluació amb la rúbrica amigable.
 
 **📋 En acabar:** STL amb noms a Drive → checklist → full de progrés. **Programa les plaques
@@ -450,37 +475,42 @@ restants fora d'horari**: tothom ha de tenir el seu medalló abans de la setmana
 
 ## Setmana 17 · SA5 · S1/4 — «Una peça per a tu: mida clau, tira i v1 → v2» 👥 grup sencer
 
-**Fil del dia:** un objecte per a ells (catàleg amb nivells 🌱🙂💪🌟) que **encaixa amb una cosa
+**Fil del dia:** un objecte per a ells (catàleg amb Nivells 1-4) que **encaixa amb una cosa
 seva**. Mida clau amb el peu de rei, **tira de toleràncies** a Drive, versió 1, revisió per
-parelles, versió 2 — la iteració **en digital**, abans de gastar filament.
+parelles, versió 2 (la setmana 18) — la iteració **en digital**, abans de gastar filament.
 
 **🎒 Abans:** peus de rei; avís la setmana anterior: **«porteu el mòbil amb funda, l'estoig, el llibre…»** (la cosa que ha d'encaixar); catàleg projectat; recupera de les fitxes SA0 el «què t'agradaria fabricar» (connecta!).
 **🐝 Primer de tot (10'):** cada alumne **col·loca el seu medalló** a la rajola (cola, cinta o pern), **prova els dos connectors** i uneix la seva rajola amb la d'un company, i fa la foto d'abans i després (Pràctica ⑥ de la SA4). Si hi ha temps a final de trimestre, es torna a muntar el rusc per a la Fira del T2.
-**▶️ Obertura (10'):** 🎯 *feed-forward* + límits del repte des del minut zero: **< 1 h i < 40 g** (ho dirà Bambu Studio).
+**▶️ Obertura (5'):** 🎯 *feed-forward* + límits del repte des del minut zero: **< 1 h i < 40 g** (ho dirà Bambu Studio).
 **Desenvolupament:**
 
 1. **Catàleg, mida clau i tira (45', Pràctica ①)** — objecte i nivell, mida clau amb el peu de rei, tres mides de prova (+0,2/+0,4/+0,6) i **tira de toleràncies a Drive**.
 2. **Modelar v1 (50', Pràctica ②)** — al nivell triat; gruix de paret **≥3 mm**, evitar suports.
-3. **Revisió per parelles (15')** — checklist d'imprimibilitat de la fitxa → cadascú fa la **v2** (evidència de CA1.4!).
-**⏸️ Mínim:** mida clau + **tira a Drive** + v1 modelada; si la revisió no hi cap, obre-hi la setmana 18.
-**⏹️ Tancament (10'):** diari amb captura v1 i v2 + «què he canviat i per què».
+3. **Revisió per parelles i v2 (25', Pràctica ③)** — es fa **la setmana 18, a l'aula**. Avui, només qui ja tingui la v1 (evidència de CA1.4!).
+**⏸️ Mínim:** mida clau + **tira a Drive** + v1 modelada.
+**⏹️ Tancament (10'):** diari amb captura de la v1.
 
-**📋 En acabar:** 🖨️ **imprimeix totes les tires en una placa** (unes 2 g i uns 10 min cadascuna) i deixa-les per ordre a la safata; seguiment; llista de qui té v2 llesta (entren primers a laminar).
-**⚠️ Vigila:** mides inventades («més o menys així») = peça que no funciona a la S4. El peu de
+**📋 En acabar:** 🖨️ **imprimeix totes les tires en una placa** (unes 2 g i uns 10 min cadascuna) i deixa-les per ordre a la safata; seguiment; llista de qui té la v1 llesta (entren primers a laminar).
+**⚠️ Vigila:** mides inventades («més o menys així») = peça que no funciona a la setmana 20. El peu de
 rei a la mà és mig aprovat.
 
 ---
 
-## Setmana 18 · SA5 · S2/4 — «Laminar + carnet 🟠 + kanban» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 18 · SA5 · S2/4 — «Laminar + carnet 🟠 + kanban» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** del model a la màquina: laminat amb límits, checkpoint del carnet 🟠 i la cua
 d'impressió amb kanban que governarà tres setmanes.
 
 **🎒 Abans:** **kanban a la paret** (Per imprimir · Imprimint · Fet — una targeta per placa, mateix nom que el fitxer); Bambu Studio operatiu; carnets 🟠.
-**▶️ Obertura (10'):** **cadascú prova la seva tira** (Pràctica ④): tria el forat que «entra i no balla» i el posa a la v2. Després, com funciona la cua justa: el kanban decideix, no qui crida més.
+**▶️ Obertura (10'):** **cadascú prova la seva tira** (Pràctica ④, 10'): tria el forat que «entra i no balla» i el posa a la v2. Després, com funciona la cua justa: el kanban decideix, no qui crida més.
 
 - 🔧 **Estació Maker:** **laminat per torns** (orientar, capa, farciment 15-20 %, brim) → comprovar **< 1 h / < 40 g** (si se supera: una iteració més!) → **checkpoint carnet 🟠** (3 preguntes + enviar amb supervisió) → **batches de placa** (4-8 peces compatibles; les d'un kit, juntes) a la cua kanban.
-- 💻 **Estudi de disseny:** polir v2, **fitxa tècnica** (mides, paràmetres), reptes 3D; parelles d'ajuda per a qui encara no té v2.
+- 💻 **Estudi de disseny:** **Pràctica ③** (revisió per parelles i **v2**, amb «què he canviat i per què») + **Pràctica ④** (la mida de la tira passa a la v2); després, **fitxa tècnica** (mides, paràmetres), reptes 3D; parelles d'ajuda per a qui encara no té v2.
+- 🔀 **Repartiment entre els dos dies:** la **Pràctica ⑤** (laminar) es comença a Maker (laminar i
+  carnet 🟠) i s'acaba a l'aula (paràmetres i captura al diari); la **⑥** (targeta al kanban) es fa a
+  l'estació on s'acabi. El grup que **comença a Maker** encara no té la v2: prova la tira els
+  primers 10', lamina la v1 de manera provisional i dijous, a l'aula, fa la v2. El STL definitiu el
+  lamines tu abans d'entrar-lo a la cua.
 **⏹️ Tancament (5'):** diari.
 
 **📋 En acabar:** kanban al dia; **plaques que no caben, fora d'horari** (planifica-les ara,
@@ -489,7 +519,7 @@ regala hores de màquina que no tens (la matemàtica és a `Gestio_temps_maquina
 
 ---
 
-## Setmana 19 · SA5 · S3/4 — «Impressió i treball paral·lel» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 19 · SA5 · S3/4 — «Impressió i treball paral·lel» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** la màquina treballa; l'aula també. La sessió amb més risc de «temps mort» del
 trimestre — el treball paral·lel és el pla, no el pegat.
@@ -507,14 +537,14 @@ d'anàlisi d'errors feta. Tingues-ne el reflex.
 
 ---
 
-## Setmana 20 · SA5 · S4/4 — «Postprocés, prova real i galeria» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 20 · SA5 · S4/4 — «Postprocés, prova real i galeria» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** la pregunta única del dia: **funciona per al que la vas pensar?**
 
-**🎒 Abans:** alicates de tall, llimes; totes les plaques impreses (les últimes, fora d'horari aquesta setmana).
+**🎒 Abans:** alicates de tall, llimes, **ulleres de protecció** (una per alumne de l'estació); totes les plaques impreses (les últimes, fora d'horari aquesta setmana).
 **▶️ Obertura (10'):** recordar criteris d'èxit; com es fa una prova de funcionalitat honesta.
 
-- 🔧 **Estació Maker:** retirar suports/brim, llimar, **muntar els kits sense cola**, **prova de funcionalitat real** amb la cosa de l'alumne (el suport amb el seu mòbil, el ganxo a la seva taula). **Rànquing d'optimització** a la pissarra: per objecte i nivell, mateixa funció amb menys grams (només hi entra el que funciona; no compta per a la nota).
+- 🔧 **Estació Maker:** **ulleres de protecció posades** → retirar suports/brim, llimar, **muntar els kits sense cola**, **prova de funcionalitat real** amb la cosa de l'alumne (el suport amb el seu mòbil, el ganxo a la seva taula). **Rànquing d'optimització** (voluntari) a la pissarra: per objecte i nivell, mateixa funció amb menys grams (només hi entra el que funciona; no compta per a la nota).
 - 💻 **Estudi de disseny:** acabar la **fitxa tècnica**, entrada llarga de diari (tancament de SA), autoavaluació.
 **⏹️ Tancament (15', conjunt):** **galeria** d'objectes + guanyadors del rànquing + coavaluació + tiquet de sortida.
 
@@ -534,12 +564,12 @@ aguanta el mòbil és una iteració pendent, i dir-ho així és Gran Idea 4.
 - [ ] Catàleg de reptes (ajuda tècnica / joc / peça per al centre) i **catàleg de mecanismes** (`Recursos/imatges/sa6_mecanismes.svg`) projectats.
 - [ ] L'exemple resolt (calendari de P5) a mà: és el model del full de proves i del contracte.
 - [ ] **Usuaris reals contactats** si feu APS (un mestre, el conserge, un familiar…): la prova de la setmana 24 depèn d'avui.
-**▶️ Obertura (10'):** 🎯 *feed-forward* + «qui ho farà servir decideix què és bo».
+**▶️ Obertura (5'):** 🎯 *feed-forward* + «qui ho farà servir decideix què és bo».
 **Desenvolupament:**
 
 1. **Catàleg de reptes (20')** — cada equip (nous equips T2!) en tria un.
-2. **Empatia i requisits amb números (50', Pràctiques ①②)** — entrevista, mides i **full de proves**: cada requisit amb número i prova («ha de ser fàcil» no val).
-3. **Mecanisme i contracte (40', Pràctica ③)** — 3 idees puntuades, **mecanisme** del catàleg (🌱 gir · 🙂 clip · 💪 lliscament · 🌟 frontissa), repartiment amb **signatura de peça** i **contracte d'interfície** (cada unió: tipus, mida, tolerància, qui fa cada costat). **Valides cada contracte.**
+2. **Empatia i requisits amb números (45', Pràctiques ①②)** — entrevista, mides i **full de proves**: cada requisit amb número i prova («ha de ser fàcil» no val).
+3. **Mecanisme i contracte (40', Pràctica ③)** — 3 idees puntuades, **mecanisme** del catàleg (Nivell 1 gir · Nivell 2 clip · Nivell 3 lliscament · Nivell 4 frontissa), repartiment amb **signatura de peça** i **contracte d'interfície** (cada unió: tipus, mida, tolerància, qui fa cada costat). **Valides cada contracte.**
 **⏹️ Tancament (10'):** diari.
 
 **📋 En acabar:** plans validats; confirma dates amb els usuaris reals per a la setmana 24.
@@ -548,7 +578,7 @@ es torna ficció retòrica.
 
 ---
 
-## Setmana 22 · SA6 · S2/5 — «Proveta + modelatge per membre + v2» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 22 · SA6 · S2/5 — «Proveta + modelatge per membre + v2» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** primer la **proveta** (només les unions) per validar el contracte; després,
 cadascú la seva peça **sense veure les dels altres**. Validació docent com a porta de la cua.
@@ -558,6 +588,10 @@ cadascú la seva peça **sense veure les dels altres**. Validació docent com a 
 
 - 💻 **Estudi de disseny:** **Pràctica ④ La proveta** (25': cadascú el tros de la seva unió, l'operador/a ho ajunta) → **Pràctica ⑤** modelatge per membre amb el contracte.
 - 🔧 **Estació Maker:** **imprimeix la placa de provetes** tan aviat com arribin; els equips les proven i escriuen el **contracte v2** → revisió amb tu (el 📏 comprova els números de les unions) → cada membre fa la **v2** → **validació docent**.
+- 🔀 **Repartiment entre els dos dies:** la **④** es modela a l'aula; la **⑤** (la meva peça) ocupa
+  els dos dies. El grup que comença a Maker modela allà el seu tros de la proveta i tu l'imprimeixes;
+  dijous, a l'aula, la prova i fa la peça. El que comença a l'aula modela dimarts la proveta i la v1,
+  i dijous prova la proveta a Maker i fa la v2. Imprimeix les provetes entre dimarts i dijous.
 **⏸️ Mínim:** proveta provada, contracte v2 i cada membre amb **la seva peça imprimible** — sense això l'equip no entra a la cua de la setmana 23.
 **⏹️ Tancament (5'):** diari (què ha canviat a la v2).
 
@@ -567,7 +601,7 @@ existeix exactament per a això, i és fila de rúbrica.
 
 ---
 
-## Setmana 23 · SA6 · S3/5 — «Impressió per equips» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 23 · SA6 · S3/5 — «Impressió per equips» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** setmana de màquina: batches de placa per equip, kanban i treball paral·lel.
 
@@ -586,17 +620,21 @@ d'avui és arribar al mínim de la S2, no colar-se a la cua.
 
 ---
 
-## Setmana 24 · SA6 · S4/5 — «Muntatge + prova amb l'usuari» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 24 · SA6 · S4/5 — «Muntatge + prova amb l'usuari» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** el moment de la veritat del T2: l'usuari real prova la solució i diu la seva.
 
 **🎒 Abans:** **usuari disponible i confirmat** (si no pot venir, l'equip hi va o es grava la
-prova); material de muntatge; les últimes peces impreses. Confirma l'assistència aproximada
+prova); material de muntatge; **ulleres de protecció**, alicates i llimes; les últimes peces impreses. Confirma l'assistència aproximada
 de famílies a la 🎪 Fira de la setmana vinent.
 **▶️ Obertura (10'):** com es recull feedback sense defensar-se: escoltar, apuntar, donar les gràcies.
 
-- 🔧 **Estació Maker:** postprocés i **dia d'integració** (muntar sense cola; cada unió del contracte ✔/✘; mecanisme 10 vegades) → **full de proves amb l'usuari** (per torns d'equip; cada requisit ✔/✘ amb el número) → decidir la millora que faci passar un requisit; refabricar el que sigui ràpid.
+- 🔧 **Estació Maker (Pràctica ⑦):** postprocés **amb ulleres de protecció** i **dia d'integració** (muntar sense cola; cada unió del contracte ✔/✘; mecanisme 10 vegades) → **full de proves amb l'usuari** (per torns d'equip; cada requisit ✔/✘ amb el número) → decidir la millora que faci passar un requisit; refabricar el que sigui ràpid.
 - 💻 **Estudi de disseny:** preparar la presentació d'impacte + **evidència del feedback** (què va dir, què canviem — foto/cita al portafoli).
+- 🔀 **Repartiment entre els dos dies:** la **Pràctica ⑦** es comença a Maker (postprocés, integració i
+  mecanisme) i s'acaba a l'aula (full de proves i millora). El grup que comença a l'aula hi munta les
+  peces **ja netes** (neteja-les tu abans) i dijous fa la prova amb l'usuari a Maker. Digues a
+  l'usuari quin dia el necessites.
 **⏹️ Tancament (5'):** diari (rutina: *Què ha dit l'usuari / Què canviem*).
 
 **📋 En acabar:** full de proves i integració recollits de tots els equips (és fila de rúbrica: CA1.4 + TA); **imprimeix les millores fora d'horari** perquè es puguin tornar a provar abans de la Fira.
@@ -610,7 +648,7 @@ la trobada passi, encara que sigui 10 minuts.
 **Fil del dia:** la segona Fira trimestral (famílies i, si poden, els usuaris reals) i el
 tancament de trimestre en una sola sessió — cronometra.
 
-**🎒 Abans:** invitacions enviades la setmana 24; espai a punt (aforament ≤10 a l'aula Maker);
+**🎒 Abans:** invitacions enviades la setmana 23; espai a punt (aforament ≤10 a l'aula Maker);
 `Rubrica_SA6.md` completa + rúbrica de producte final; tiquets anònims; fulls de progrés al
 dia; candidates a 🏆 del Museu; **publica la tasca «T2 · Repàs acumulatiu»** (DRAFT a
 Classroom): la mini-lliga de la setmana de Fira.
@@ -619,8 +657,8 @@ Classroom): la mini-lliga de la setmana de Fira.
 
 0. **Abans d'obrir la Fira (10')** — cada equip torna a fer la prova que no passava amb la peça millorada (abans / després).
 1. **Fira de solucions amb famílies (60')** — repte, solució, **impacte amb números** (el full de proves, abans i després; si l'usuari és a la sala, que ho digui ell/a!). Rúbriques en paral·lel entre els dos docents. Les famílies s'acomiaden en acabar aquest bloc.
-2. **Coavaluació (25')** — calibratge exprés si és la primera del T2.
-3. **Tancament T2 (25')** — portafoli, autoavaluació, 🏆 error del trimestre, tiquet anònim, full de progrés individual (el que no hi capiga, primera sessió del T3), anunci de re-formació d'equips per al T3.
+2. **Coavaluació (20')** — calibratge exprés si és la primera del T2.
+3. **Tancament T2 (20')** — portafoli, autoavaluació, 🏆 error del trimestre, tiquet anònim, full de progrés individual (el que no hi capiga, primera sessió del T3), anunci de re-formació d'equips per al T3.
 **⏹️ Tancament (5'):** diari + 🎯 objectiu personal per al T3.
 
 **📋 En acabar (fites T2):** rúbrica completa + valoració T2 al progrés · revisió d'equitat amb
@@ -647,7 +685,7 @@ a càmeres: el pla abans de sortir).
 **Desenvolupament:**
 
 1. **Immersió (20')** — exemples 360/tours; què el fa diferent del vídeo pla.
-2. **La càmera (40')** — parts, projecció equirectangular, **on s'amaga el fotògraf**, transferència. **Checkpoint carnet 🟢** (drets d'imatge + captura estable; es pot completar al primer torn de la setmana 27).
+2. **La càmera (30')** — parts, projecció equirectangular, **on s'amaga el fotògraf**, transferència. **Checkpoint carnet 🟢** (drets d'imatge + captura estable; es pot completar al primer torn de la setmana 27).
 3. **Ètica i privadesa (20')** — drets d'imatge, permisos, espais a evitar (CA6.3 comença aquí).
 4. **Pla de rodatge (30')** — espais, ordre, punts de captura, rols per equip.
 **⏹️ Tancament (10'):** diari.
@@ -658,15 +696,15 @@ publicació de la setmana 28 depèn de tu com a TIC.
 
 ---
 
-## Setmana 27 · SA7 · S2/3 — «Captura al centre per torns» 🔁 rotació + torns de càmera (obre Maker: **grup B**)
+## Setmana 27 · SA7 · S2/3 — «Captura al centre per torns» 🔁 rotació + torns de càmera (obre Maker: **grup A**)
 
-**Fil del dia:** la sessió més coreografiada del curs: 1 càmera, 6-7 equips, torns de ~12
+**Fil del dia:** la sessió més coreografiada del curs: 1 càmera, ~5 equips, torns de ~15
 minuts amb temporitzador visible.
 
 **🎒 Abans:** **full de reserva de torns** públic i omplert; càmera carregada + trípode/perxa; temporitzador; rutes per equip validades.
 **▶️ Obertura (10'):** repàs de la mecànica de torns i del criteri d'or: estable, ben il·luminat, **ningú no autoritzat al pla**.
 
-- 🔧 **Estació Maker (i passadissos!):** **torns de càmera de ~12'** per equip (tu acompanyes els primers; el carnet 🟢 es completa aquí) — repeticions si cal.
+- 🔧 **Estació Maker (i passadissos!):** **torns de càmera de ~15'** per equip (tu acompanyes els primers; el carnet 🟢 es completa aquí) — repeticions si cal.
 - 💻 **Estudi de disseny (estacions):** guió i redacció d'etiquetes del tour · **transferència i selecció** de captures ja fetes · repte immersiu (`Reptes/Reptes_immersius_360_VR.md`).
 **⏸️ Mínim:** cada equip té **2 espais capturats i utilitzables**.
 **⏹️ Tancament (20', conjunt):** posada en comú i **selecció final** de captures per equip.
@@ -677,15 +715,15 @@ té una repetició al següent forat de torn — per això el full de reserva t�
 
 ---
 
-## Setmana 28 · SA7 · S3/3 — «Muntar, PUBLICAR i mirar en VR» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 28 · SA7 · S3/3 — «Muntar, PUBLICAR i mirar el tour» 🔁 rotació (obre Maker: **grup B**)
 
-**Fil del dia:** el tour es munta, **es publica de veritat** (web/QR) i es visita amb les ulleres.
+**Fil del dia:** el tour es munta, **es publica de veritat** (web/QR) i es visita **en pantalla**. Les ulleres són un complement.
 
-**🎒 Abans:** espai web/QR **preparat per tu com a TIC** (aquest és el teu deure de la setmana); ulleres carregades i netes; visor de tours provat.
+**🎒 Abans:** espai web/QR **preparat per tu com a TIC** (aquest és el teu deure de la setmana); visor de tours provat a la pantalla gran i als Chromebooks; ulleres carregades i netes si algú les pot fer servir.
 **▶️ Obertura (10'):** revisió de drets d'imatge abans de publicar (CA6.3): checklist en veu alta.
 
 - 💻 **Estudi de disseny:** **muntar el tour** (enllaçar escenes, punts de navegació, títols/etiquetes) al navegador.
-- 🔧 **Estació Maker:** **visualització VR per torns** (protocol VR: temps, higiene, alternativa en pantalla sempre) + control de qualitat de les escenes.
+- 🔧 **Estació Maker:** **visualització del tour en pantalla** (projector o ordinador) + control de qualitat de les escenes. **Complement:** ulleres per torns, només per a qui té l'edat i l'autorització (`Normativa/Protocol_us_VR.md` §1); la resta fa la variant «guia VR» del carnet 🔵.
 **⏹️ Tancament (20', conjunt):** **PUBLICACIÓ** (pujar a la web del centre / generar QR) + coavaluació de la galeria de tours + diari.
 
 **📋 En acabar:** checklist → progrés. **El tour ha arribat a l'audiència real?** Si l'audiència
@@ -695,36 +733,37 @@ l'enviament/QR avui mateix.
 📍 **Punt de decisió de calendari:** amb SA7 tancada queden 7 setmanes justes (SA8 + SA9 + Fira).
 Si portes **≥1 setmana de retard acumulat**, activa la vàlvula **avui** — fusionar les 2 sessions
 de SA8 o comprimir SA9 (`Programació didàctica/Temporitzacio_anual.md`); decidir-ho a la
-setmana 33 ja no salva la Fira.
+setmana 33 ja no salva la Fira. La sessió ⭐ de SA8 **no** és marge: és una sessió de més.
 **⚠️ Vigila:** la publicació no és decorativa: és criteri d'èxit de la SA. I només tu la pots
 fer real.
 
 ---
 
-## Setmana 29 · SA8 · S1/2 — «Viure i entendre la VR» 🔁 rotació per estacions (obre Maker: **grup B**)
+## Setmana 29 · SA8 · S1/2 — «Viure i entendre la VR» 🔁 rotació per estacions (obre Maker: **grup A**)
 
-**Fil del dia:** primera immersió amb ulleres, amb protocol i mirada crítica alhora.
+**Fil del dia:** viure la VR —en pantalla, i amb ulleres qui pugui— amb protocol i mirada crítica alhora.
 
 **🎒 Abans:**
 
 - [ ] Ulleres carregades i **netes** (microfibra per a lents, tovalloletes per a la interfície).
-- [ ] **Fitxa §8 del protocol VR omplerta** (verificació anual d'edat/via feta).
+- [ ] **Fitxa §8 del protocol VR:** l'has d'omplir tu (verificació anual de l'edat i de la via). Fins que no ho estigui, només pantalla.
+- [ ] Llista de qui té **edat i autorització** per a les ulleres.
 - [ ] Experiències triades de `Simulacions/Experiencies_VR_360.md`; fitxes d'anàlisi impreses.
 **▶️ Obertura (10'):** `Normativa/Protocol_us_VR.md` en directe: temps, higiene, espai, «si et
 mareges, para» + com funciona el **checkpoint carnet 🔵** (ajustar les ulleres i fer de guia).
 
-- 🔧 **Estació Maker:** **exploració VR en parelles usuari-guia** (5 ulleres per a 10 = perfecte), rondes de ~10'; el carnet 🔵 va caient a mesura que cadascú fa de guia.
-- 💻 **Estudi de disseny (estacions):** **fitxa d'anàlisi crítica** · la mateixa experiència **en pantalla** (l'alternativa existeix sempre) · preparació d'arguments per al debat.
-**⏹️ Tancament (30', conjunt):** **debat** (20') — usos, beneficis, riscos, ètica (privadesa, addicció) + cada equip **tria el tema** i fa la **demo-construint de CoSpaces** (15': en acabar, l'escena de l'equip ja existeix amb 1 objecte — vegeu SA8 §4) + diari (5').
+- 🔧 **Estació Maker:** **exploració en pantalla** per parelles (la mateixa experiència per a tothom), rondes de ~10'. **Complement:** qui té edat i autorització la fa amb ulleres, amb un company de guia; el carnet 🔵 va caient a mesura que cadascú fa de guia.
+- 💻 **Estudi de disseny (estacions):** **fitxa d'anàlisi crítica** · tria d'un cas real · preparació d'arguments per al debat.
+**⏹️ Tancament (40', conjunt; enguany, dijous):** **debat** (20') — usos, beneficis, riscos, ètica (privadesa, addicció) + cada equip **tria el tema** i fa la **demo-construint de CoSpaces** (15': en acabar, l'escena de l'equip ja existeix amb 1 objecte — vegeu SA8 §4) + diari (5').
 
 **📋 En acabar:** fitxes d'anàlisi recollides (CA4.3); neteja de les ulleres registrada.
 Recordeu a l'alumnat el **públic real de l'escena**: s'estrena a l'estand de SA9, a la Gran Fira.
-**⚠️ Vigila:** el primer mareig del curs passarà avui. Resposta tranquil·la i pública:
+**⚠️ Vigila:** si algú fa servir ulleres, pot haver-hi el primer mareig. Resposta tranquil·la i pública:
 «seure, aigua, pantalla» — normalitzar-ho és el protocol funcionant, no fallant.
 
 ---
 
-## Setmana 30 · SA8 · S2/2 — «Crear l'escena VR» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 30 · SA8 · S2/2 — «Crear l'escena VR» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** de consumidors a creadors: una escena CoSpaces **petita i acabada** (Gran Idea 2).
 
@@ -733,12 +772,12 @@ Recordeu a l'alumnat el **públic real de l'escena**: s'estrena a l'estand de SA
 exprés: objectes, càmera, «play») + objectius del dia per equips.
 
 - 💻 **Estudi de disseny:** **construcció en equip** (cada membre, la seva part del tema); qui va ràpid, interaccions ⭐ amb blocs de codi (Blockly).
-- 🔧 **Estació Maker:** **visualització creuada per torns**: cada equip prova la seva escena i la d'un altre amb les ulleres; ajustos ràpids.
+- 🔧 **Estació Maker:** **visualització creuada per torns**: cada equip prova la seva escena i la d'un altre **en pantalla** (amb ulleres, qui té edat i autorització); ajustos ràpids.
 **⏸️ Mínim:** escena amb 3-4 objectes, un text i la càmera ben posada, explorable de principi a fi.
 **⏹️ Tancament (15', conjunt):** galeria d'escenes + coavaluació + diari.
 
 **📋 En acabar:** checklist → progrés. Si el calendari va folgat, apunta la **sessió ⭐
-d'ampliació** de SA8 com a candidata (és el marge del 3r trimestre; ja no hi ha coixí de juny).
+d'ampliació** de SA8 com a candidata (és una sessió de més, no una vàlvula).
 📲 **Publica el qüestionari de repàs SA8** al Classroom.
 **⚠️ Vigila:** l'equip que vol «un món sencer» i no acaba res: el mínim del dia és la Gran
 Idea 2 aplicada — retalla ambició, no acabat.
@@ -759,7 +798,7 @@ rols + calendari de màquines. El pla validat és el contracte de la Fira.
 
 1. **Repte i exemples (20')**.
 2. **Tema i abast (40')** — què farà l'equip a làser/3D i què en 360/VR.
-3. **Pla de projecte (50')** — requisits, peces, tasques, **calendari amb temps de màquina** (batch làser + cua 3D), rols amb **signatura de peça**. **Valides el document de pla.**
+3. **Pla de projecte (40')** — requisits, peces, tasques, **calendari amb temps de màquina** (batch làser + cua 3D), rols amb **signatura de peça**. **Valides el document de pla.**
 **⏹️ Tancament (10'):** diari.
 
 **📋 En acabar:** plans validats i arxivats — són l'evidència CE1 i el teu instrument de
@@ -769,7 +808,7 @@ seguiment de les 4 setmanes següents.
 
 ---
 
-## Setmana 32 · SA9 · S2/5 — «Disseny i fabricació» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 32 · SA9 · S2/5 — «Disseny i fabricació» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** tot el múscul de fabricació del curs, en una setmana. El que no s'envia avui
 potser no arriba a la Fira.
@@ -783,21 +822,21 @@ potser no arriba a la Fira.
 **⏹️ Tancament (10'):** diari + kanban en veu alta.
 
 **📋 En acabar:** batches/cua en marxa; plaques llargues fora d'horari **aquesta setmana** (la
-32 la màquina ha d'estar lliure per repescar).
+33 la màquina ha d'estar lliure per repescar).
 **⚠️ Vigila:** aquí es paga l'abast mal retallat de la setmana 31. Si un equip no arriba, la
 conversa és sobre el pla («què treiem?»), no sobre córrer més.
 
 ---
 
-## Setmana 33 · SA9 · S3/5 — «El component immersiu» 🔁 rotació (obre Maker: **grup B**)
+## Setmana 33 · SA9 · S3/5 — «El component immersiu» 🔁 rotació (obre Maker: **grup A**)
 
 **Fil del dia:** el 360/VR de l'estand: tour de l'espai del tema o escena explicativa.
 
-**🎒 Abans:** càmera/ulleres segons els plans; comptes CoSpaces; fabricació pendent de la setmana 32 repescada.
+**🎒 Abans:** **envia o recorda les invitacions de la Gran Fira** (setmana 35); càmera i pantalles segons els plans (ulleres, si escau); comptes CoSpaces; fabricació pendent de la setmana 32 repescada.
 **▶️ Obertura (10'):** criteri de qualitat immersiva: que el visitant de la Fira ho entengui **sense que ningú li ho expliqui**.
 
 - 💻 **Estudi de disseny:** crear el component immersiu (CoSpaces / muntatge de tour al navegador).
-- 🔧 **Estació Maker:** captura 360 si algun equip en necessita (torns curts) + fabricació repescada + primeres proves del component immersiu amb ulleres.
+- 🔧 **Estació Maker:** captura 360 si algun equip en necessita (torns curts) + fabricació repescada + primeres proves del component immersiu en pantalla (ulleres, complement).
 **⏹️ Tancament (10'):** diari.
 
 **📋 En acabar:** seguiment contra el pla de projecte: cada equip, semàfor 🔴🟡🟢 de les seves fites.
@@ -806,15 +845,15 @@ les dues coses, i la rúbrica també.
 
 ---
 
-## Setmana 34 · SA9 · S4/5 — «Muntatge de l'estand + assaig» 🔁 rotació (obre Maker: **grup A**)
+## Setmana 34 · SA9 · S4/5 — «Muntatge de l'estand + assaig» 🔁 rotació (obre Maker: **grup B**)
 
 **Fil del dia:** integrar-ho tot i assajar. Un estand que s'explica sol i un guió de
 presentació repartit.
 
-**🎒 Abans:** material de retolació; dispositius per mostrar l'immersiu a cada estand decidits (ulleres per torns? pantalla? QR?).
+**🎒 Abans:** material de retolació; dispositius per mostrar l'immersiu a cada estand decidits: **pantalla** o QR; les ulleres, només com a complement.
 **▶️ Obertura (10'):** l'assaig és amb cronòmetre: a la Fira, el públic no espera.
 
-- 🔧 **Estació Maker:** **muntatge físic** de l'estand (objectes + dispositiu immersiu) + prova completa amb ulleres.
+- 🔧 **Estació Maker:** **muntatge físic** de l'estand (objectes + dispositiu immersiu) + prova completa en pantalla.
 - 💻 **Estudi de disseny:** retolació, guió de presentació, **assaig per equips** (repartiment de veus, prova del recorregut del visitant).
 **⏹️ Tancament (10'):** diari + checklist d'estand (es veu? s'entén? funciona?).
 
@@ -831,10 +870,10 @@ absorbir aquesta setmana; el dia de la Fira, no.
 coneixen el camí (T1 i T2) i ara s'hi sumen 6è i altres grups. Els equips exposen; el curs es
 tanca.
 
-**🎒 Abans:** estands muntats (o muntatge exprés a primera hora); ulleres carregades; **aforament organitzat** (grups de ≤10 amb el controlador comptant a la porta); rúbriques SA9 + producte final a mà; full de votació de la galeria; **publica la tasca «T3 · Repàs acumulatiu»** (DRAFT a Classroom): l'última mini-lliga, amb perles de tot el curs.
+**🎒 Abans:** estands muntats (o muntatge exprés a primera hora); pantalles provades (i ulleres carregades, si se'n fan servir); **aforament organitzat** (grups de ≤10 amb el controlador comptant a la porta); rúbriques SA9 + producte final a mà; full de votació de la galeria; **publica la tasca «T3 · Repàs acumulatiu»** (DRAFT a Classroom): l'última mini-lliga, amb perles de tot el curs.
 **Desenvolupament:**
 
-1. **Fira (70')** — els visitants recorren els estands; cada equip presenta en bucle. Els dos docents passen rúbrica observant presentacions reals (tu CE2-CE4 i seguretat; el co-docent CE1, CA5.3 i TE).
+1. **Fira (70')** — els visitants recorren els estands; cada equip presenta en bucle. Els dos docents passen rúbrica observant presentacions reals (tu CA2.3, CA3, CA4 i CA6.1/CA6.2; el co-docent CA1, CA2.1/CA2.2, CA5, CA6.3 i TE).
 2. **Coavaluació + votació de la galeria (20')**.
 3. **Tancament de curs (30')** — portafoli final, autoavaluació global, **retorn de l'avaluació 0** (cada alumne/a rellegeix les seves respostes de setembre —autopercepció + vocabulari— i les compara amb les d'ara: l'evidència d'evolució més neta del curs), rutina *El meu viatge maker* (abans sabia / ara sé / després vull), valoració de l'optativa.
 **⏹️ Tancament:** últim diari del curs.
@@ -847,9 +886,11 @@ material, inventari. Arxivar la llista de feines i regenerar-la per al 27-28 · 
 qüestionari de repàs SA9** (tanca la col·lecció; l'acumulatiu T3 ja és fora des d'abans de la Fira).
 **⚠️ Vigila:** l'aforament de l'aula Maker és **normatiu** també amb famílies dins. El rol de
 controlador és una responsabilitat real i avaluable — tria bé qui el fa i digues-li per què.
-**📅 Sense coixí de juny:** la SA0 de 2 setmanes n'ha consumit el marge. Si s'ha perdut alguna
-sessió del trimestre, la vàlvula és la **sessió ⭐ d'ampliació VR de la SA8** o comprimir
-muntatge+assaig (setmanes 33-34); si es preveu més d'una pèrdua, negocieu una **36a setmana**.
+**📅 Marge de juny:** amb el calendari oficial 2026-27, la setmana 35 cau l'1-3 de juny i el curs
+s'acaba el 21 de juny: queden unes **2 setmanes de marge**, sense ús assignat (falta descomptar-hi
+els festius locals i de lliure disposició). Si tot i així s'ha perdut més temps, la vàlvula és
+**comprimir SA9** (muntatge + assaig, setmanes 33-34) o **fusionar les 2 sessions de SA8**. La
+sessió ⭐ de SA8 no és marge: és una sessió de més.
 
 ---
 
@@ -860,7 +901,7 @@ muntatge+assaig (setmanes 33-34); si es preveu més d'una pèrdua, negocieu una 
 | Substitut sense perfil maker | Tot el grup a l'estudi de disseny: fitxa + simulacions + diari + reptes. **Cap màquina.** |
 | Làser morta | Permuta amb SA4 (100 % navegador); registra la incidència. |
 | Impressora morta | Disseny i laminat continuen (previsualitza sense màquina); cua en tornar, o avança SA7. |
-| Setmana perduda | Sense coixí de juny (el consumeix la SA0 de 2 setmanes): la vàlvula és la sessió ⭐ de SA8 i comprimir muntatge+assaig (setm. 33-34). Si en cau més d'una, negocieu una 36a setmana. |
+| Setmana perduda | Primer, el marge de juny (unes 2 setmanes després de la 35). Si no n'hi ha prou: comprimir muntatge+assaig de SA9 (setm. 33-34) o fusionar les 2 sessions de SA8. |
 | Grup regirat, dia impossible | Mínim viable (guia docent §5·bis): seguretat + diari + kanban; la resta es recupera. |
 
 > **Després de cada sessió, 3 minuts:** una línia a la bitàcola

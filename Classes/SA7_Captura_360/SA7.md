@@ -7,7 +7,7 @@
 | **Trimestre** | 3r |
 | **Temporització** | 3 sessions de 2 h (setmanes 26–28) |
 | **Eix** | Imatge i vídeo immersiu (càmera 360) |
-| **Producte final** | Un **tour virtual** d'espais del centre, visualitzable amb les ulleres VR |
+| **Producte final** | Un **tour virtual** d'espais del centre, visualitzable en pantalla (i, com a complement, amb ulleres VR) |
 
 ---
 
@@ -18,7 +18,7 @@ visualitza, i crearem un **tour virtual** del nostre centre per donar-lo a conè
 a alumnat nou de 6è de primària…).
 
 > **Repte:** «Captureu en 360 els espais més interessants del centre i munteu un **tour virtual**
-> navegable que es pugui veure amb les ulleres VR.»
+> navegable que tothom pugui veure en pantalla.»
 
 ## 🎯 Pregunta guia
 > «Com capturo i comparteixo un espai perquè algú el pugui explorar com si hi fos?»
@@ -58,6 +58,7 @@ a alumnat nou de 6è de primària…).
 - **CE5** → CA5.3
 - **CE6** → CA6.3
 - **Constants (totes les SA)** → CA1.4 · CA5.1 · CA5.2 · CA6.1
+- **Transversal** → **TA** (orientació a l'usuari/APS): el tour arriba a un públic real.
 
 ## 3. Sabers
 - Imatge i vídeo 360: concepte, projecció equirectangular, punt de captura.
@@ -111,9 +112,9 @@ a alumnat nou de 6è de primària…).
 > persones no autoritzades) — més espais és ampliació; amb 2 escenes ja es munta un tour
 > navegable a la sessió 3.
 >
-> 🅱️ **Pla B si la càmera 360 falla** (bateria, targeta): mode **«photo sphere»** de la tauleta
-> o el mòbil del centre (l'app de Street View fa fotos 360 prou bones per al tour), o un **banc
-> d'imatges 360 lliures** ja descarregades. El tour es pot muntar igual: cap equip es queda
+> 🅱️ **Pla B si la càmera 360 falla** (bateria, targeta): un **banc d'imatges 360 lliures** ja
+> descarregades, o una app de fotos 360 que **hàgiu provat abans** en un aparell del centre (l'app
+> de Street View ja no existeix: Google la va tancar el 2023). El tour es pot muntar igual: cap equip es queda
 > sense evidència.
 
 ### Sessió 3 — Muntatge, publicació i visualització (2 h)
@@ -128,10 +129,10 @@ a alumnat nou de 6è de primària…).
    tour, la lliçó apresa és que era ficció retòrica: l'APS només funciona si el lliurament és
    real. Revisió prèvia de **drets d'imatge** abans de publicar (CA6.3).
 
-3. **Visualització (30')**: explorar el tour. Amb ulleres VR **per torns** (segons l'edat del
-   model, `Normativa/Protocol_us_VR.md`) i **sempre amb alternativa en pantalla** per a qui no en
-   faci ús. 🔵 **Abans del primer torn amb ulleres, mini-checkpoint del carnet VR** (les 4
-   regles: temps, mareig, higiene, guia) — és el primer ús real de VR del curs.
+3. **Visualització (30')**: explorar el tour **en pantalla** (és la via principal). Les ulleres VR
+   són un **complement voluntari**, per torns, només per a qui té l'edat i l'autorització
+   (`Normativa/Protocol_us_VR.md` §1). 🔵 **Mini-checkpoint del carnet VR** per a tothom (les 4
+   regles: temps, mareig, higiene, guia): qui no es posa les ulleres fa la variant «guia VR».
 
 4. **Avaluació i galeria (20')**: coavaluació + diari de taller.
 
@@ -141,7 +142,7 @@ a alumnat nou de 6è de primària…).
 
 ## 5. Producte final
 Tour virtual del centre (navegable) **publicat per a l'audiència real** (web/QR, jornada de
-portes obertes o visita de 6è) + visualització VR + documentació del procés.
+portes obertes o visita de 6è) + visualització en pantalla + documentació del procés.
 
 ## 6. Atenció a la diversitat (DUA)
 > 📌 Adaptacions completes (per barrera i per màquina) i la fila d'aquesta SA:
@@ -153,8 +154,8 @@ portes obertes o visita de 6è) + visualització VR + documentació del procés.
 
 ## 7. Recursos i materials
 - 🎬 Càpsula «Inspira't»: **Patrimoni que no es pot perdre (Ullastret en VR)** — guió de 5 minuts a `Recursos/Capsules_inspirat.md` §SA7.
-- **Càmera 360** + trípode/perxa; ordinadors; ulleres VR.
-- **Eina de muntatge del tour: CoSpaces Edu** (la mateixa que s'aprofundeix a SA8): cada foto
+- **Càmera 360** + trípode/perxa; ordinadors i projector; ulleres VR (complement).
+- **Eina de muntatge del tour: CoSpaces Edu** (des del 2025 es diu **Delightex Edu**; la mateixa que s'aprofundeix a SA8): cada foto
   360 es posa com a **fons d'escena** i s'enllacen les escenes amb punts de navegació. Així
   l'alumnat estrena CoSpaces aquí (tour senzill) i a SA8 hi afegeix interacció. *Alternativa
   sense CoSpaces:* Marzipano (web, sense compte) o H5P «Virtual Tour (360)» si el centre té
@@ -186,10 +187,11 @@ portes obertes o visita de 6è) + visualització VR + documentació del procés.
 
 | Evidència (sessió d'on surt) | Instrument | Qui avalua | Criteris |
 |------------------------------|-----------|------------|----------|
-| **Tour navegable i publicat** (S3) | Checklist de criteris d'èxit + fila CA4.2 de `Rubrica_SA7.md` | Docent + autoaval. | CA4.1, CA4.2 |
-| **Captures estables i ben il·luminades** (S2) | Fila CA4.1 de la rúbrica | Docent | CA4.1 |
+| **Tour navegable i publicat** (S3) | Checklist de criteris d'èxit + fila CA4.2 de `Rubrica_SA7.md` | Docent + autoaval. | CA4.1, CA4.2, TA |
+| **Captures estables i ben il·luminades** (S2) | Files CA4.1 i CA3.3 de la rúbrica | Docent | CA4.1, CA3.3 |
 | **Drets d'imatge i permisos** (S1-S3, revisió abans de publicar) | Fila CA6.3 de la rúbrica + carnet 🟢 | Docent | CA6.3 |
 | **Pla de rodatge i rol dins l'equip** (S1-S2) | Full de reserva de torns + observació | Els dos docents | CA5.1, CA1.4 |
+| **Ús segur: les 4 regles VR** i material (S2-S3) | Fila CA4.3/CA6.1 de la rúbrica + carnet 🔵 (val la variant «guia VR») | Docent | CA4.3, CA6.1 |
 | **Diari** (1 entrada/sessió + tancament amb 🎯) | Pauta del diari | Docent | CA5.2 |
 | **Coavaluació de la galeria de tours** (S3) | `Avaluació/Autoavaluacio_coavaluacio.md` (C) | Companys | CA5.3 (contrast) |
 

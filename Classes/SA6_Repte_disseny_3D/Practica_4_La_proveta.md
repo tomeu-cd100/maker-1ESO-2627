@@ -19,11 +19,10 @@
 Una **proveta** és un tros petit de les vostres peces: **només la part que s'ajunta**. És com la
 tira de la SA5, però per a l'equip. Gasta poc plàstic i surt de pressa.
 
-Per exemple, al calendari giratori la proveta té 3 trossos:
+Per exemple, al calendari giratori la proveta de la unió base ↔ roda té 2 trossos:
 
-- un quadrat de 25 × 25 × 3 mm amb el forat de la base (8,2 mm);
-- un disc de 25 mm amb el forat de la roda (8,4 mm);
-- el pern d'8,0 mm.
+- un quadrat de 25 × 25 × 3 mm amb el pern d'8,0 mm a sobre (la base);
+- un disc de 25 mm amb el forat de 8,4 mm (la roda).
 
 ✅ **Comprova:** sabeu quines unions i quin mecanisme heu de provar.
 

@@ -8,9 +8,12 @@
 
 ## Com funciona cada sessió (el ritme de sempre)
 
+> ⏱️ **Enguany** tenim **1 hora dimarts i 1 hora dijous**. Dimarts fas un torn i dijous, l'altre. Per
+> exemple: dimarts, aula Maker; dijous, estudi de disseny. Cada hora acaba amb 5' de diari.
+
 1. **Obertura (10')** — recordem l'objectiu, els criteris d'èxit i la 🧭 Gran Idea del dia.
 2. **Dos torns de 50'** — la meitat del grup a l'**aula Maker** 🔧 (màquines) i l'altra meitat
-   a l'**estudi de disseny** 💻 (Chromebooks); a mitja classe, canvi d'espai.
+   a l'**estudi de disseny** 💻 (Chromebooks); després, canvi.
 
 3. **Tancament (5-10')** — la teva entrada al **diari de taller** 📔. Sempre. És la prova del
    que has après.
@@ -143,20 +146,20 @@ que ajuntarà la teva rajola amb la d'un company.
 **No te n'oblidis:** captura de la teva anella al diari i el connector a Drive.
 
 ### Setmana 16 — El teu medalló 3D 🐝 🔁
-**Què farem:** el teu **medalló**, al teu nivell: 🌱 bàsic, 🙂 en capes, 💪 amb un pern que el fixa
-a la rajola o 🌟 una peça per al rusc. Com a màxim **56 mm** i sense parts penjant — així entra a
+**Què farem:** el teu **medalló**. Tries el nivell: **Nivell 1** bàsic, **Nivell 2** en capes, **Nivell 3**
+amb un pern que el fixa a la rajola o **Nivell 4** una peça per al rusc. Un Nivell 1 ben fet aprova. Com a màxim **56 mm** i sense parts penjant — així entra a
 la **placa compartida** amb els de tothom. Exportaràs el teu primer **STL**.
 **⏸️ Mínim d'avui:** 3 cossos + 1 forat, agrupats i exportats amb nom (`Nom_SA4_v1.stl`).
 
 ### Setmana 17 — Una peça per a tu 📐 👥
 **Què farem:** tries un **objecte per a tu** (suport de mòbil, portabolis, aguanta-pàgines, ganxo
-de taula…) i el teu **nivell** 🌱🙂💪🌟. Mesures la cosa que hi ha d'encaixar, dissenyes una
-**tira de toleràncies** per provar-ne la mida i fas la **versió 1** i la **versió 2**.
+de taula…) i el **nivell** (de l'1 al 4; un Nivell 1 ben fet aprova). Mesures la cosa que hi ha d'encaixar, dissenyes una
+**tira de toleràncies** per provar-ne la mida i fas la **versió 1**.
 **🎒 Vine amb:** **la cosa que ha d'encaixar**: el mòbil amb funda, els teus bolis, el teu llibre…
 **⏸️ Mínim d'avui:** mida clau mesurada + tira a Drive + v1 modelada.
 
 ### Setmana 18 — Laminar + carnet 🟠 + kanban 🖨️ 🔁
-**Què farem:** provar la teva **tira de toleràncies** i posar la mida bona a la v2. Després,
+**Què farem:** provar la teva **tira de toleràncies** i posar la mida bona a la **versió 2**. Després,
 convertir el model en instruccions per a la impressora (**laminar** amb Bambu Studio), amb dos límits que són llei: **menys d'1 hora i menys de 40 grams**. Checkpoint del
 **carnet 🟠 d'impressora** i estrena del **kanban**: la cua justa on tothom imprimeix.
 **En sortir sabràs:** si la teva peça compleix els límits — i si no, què retallar.
@@ -168,8 +171,8 @@ per al **Museu dels Errors** i a analitzar què ha passat.
 **🎒 No te n'oblidis:** omplir la **fitxa tècnica** de la teva peça i una targeta del Museu.
 
 ### Setmana 20 — Funciona de veritat? ✅ 🔁
-**Què farem:** retirar suports, llimar, muntar el kit i fer **la prova de veritat**: l'objecte
-amb la teva cosa. Galeria, coavaluació i **rànquing d'optimització**: qui fa la mateixa feina amb
+**Què farem:** posar-te les **ulleres de protecció**, retirar suports, llimar, muntar el kit i fer **la prova de veritat**: l'objecte
+amb la teva cosa. Galeria, coavaluació i **rànquing d'optimització** (només qui vulgui): qui fa la mateixa feina amb
 menys grams?
 **En sortir tindràs:** un objecte teu que funciona — o una iteració pendent ben documentada
 (també val!).
@@ -194,7 +197,7 @@ millores, guió de la presentació d'impacte i reptes.
 **No te n'oblidis:** la teva targeta del kanban porta el mateix nom que el teu fitxer.
 
 ### Setmana 24 — L'usuari prova la vostra solució 👀 🔁
-**Què farem:** el **dia d'integració**: ajuntareu les peces per primer cop. Encaixen a la
+**Què farem:** el **dia d'integració**: ajuntareu les peces per primer cop (amb ulleres de protecció si talleu suports). Encaixen a la
 primera? Després, el moment de la veritat: **l'usuari ho prova** i passeu el **full de proves**
 (cada requisit: ✔ o ✘). Decidiu una millora.
 **En sortir sabràs:** si la solució ajuda de veritat (ho decideix l'usuari, no vosaltres!).
@@ -218,7 +221,7 @@ Checkpoint del **carnet 🟢 de càmera**.
 **⏸️ Mínim d'avui:** pla de rodatge escrit i validat — sense pla no se surt a rodar.
 
 ### Setmana 27 — Rodatge pel centre 🎥 🔁
-**Què farem:** cada equip té el seu **torn de càmera (~12 minuts)** per capturar els seus
+**Què farem:** cada equip té el seu **torn de càmera (~15 minuts)** per capturar els seus
 espais: estable, amb bona llum i **ningú sense permís al pla**. Mentre no és el vostre torn:
 guió, etiquetes i selecció de captures.
 **⏸️ Mínim d'avui:** 2 espais capturats i aprofitables per equip.
@@ -226,20 +229,22 @@ guió, etiquetes i selecció de captures.
 ### Setmana 28 — Munteu i PUBLIQUEU el tour 🚀 🔁
 **Què farem:** enllaçar les escenes amb punts de navegació i títols, revisar els drets
 d'imatge i **publicar el tour de veritat** (web del centre / codi QR): el veuran famílies i
-l'alumnat de 6è. I el provareu amb les **ulleres VR**.
+l'alumnat de 6è. I el mirareu **en pantalla**. Si tens l'edat i
+l'autorització, també el pots provar amb les **ulleres VR**.
 **En sortir tindràs:** una cosa teva publicada al món real. 😎
 **🎒 No te n'oblidis:** el tour necessita **punts de navegació** (si no, no es pot passejar) i
 revisar els **drets d'imatge** abans de publicar.
 
-### Setmana 29 — Primera immersió a la VR 🥽 🔁
+### Setmana 29 — Entenem la realitat virtual 🥽 🔁
 **Què farem:** el **protocol VR** (temps, higiene, espai — i si et mareges, para i avisa: és
-normal), exploració en **parelles usuari-guia** (checkpoint del **carnet 🔵**), fitxa d'anàlisi
-i un **debat**: per a què serveix la VR de veritat, i quins riscos té?
-**🎒 Vine amb:** l'autorització de família signada (si encara no l'has portada!).
+normal), explorar una experiència **en pantalla** per parelles (checkpoint del **carnet 🔵**), fitxa
+d'anàlisi i un **debat**: per a què serveix la VR de veritat, i quins riscos té?
+**Les ulleres són voluntàries:** només les fa servir qui té l'edat i l'autorització de la família.
+En pantalla aprens el mateix i la nota és la mateixa.
 
 ### Setmana 30 — Creeu la vostra escena VR 🏗️ 🔁
 **Què farem:** de consumidors a **creadors**: amb CoSpaces, cada equip construeix la seva
-escena (museu, recorregut o mini-història) i la prova amb les ulleres — la vostra i la d'un
+escena (museu, recorregut o mini-història) i la prova en pantalla — la vostra i la d'un
 altre equip.
 **⏸️ Mínim d'avui:** escena amb 3-4 objectes, un text i la càmera ben posada, explorable de
 principi a fi. Recorda la Gran Idea 2: **petit i acabat guanya gran i a mitges**.
@@ -268,7 +273,7 @@ entengui **sense que ningú li ho hagi d'explicar**.
 
 ### Setmana 35 — 🎪 LA GRAN FIRA AULA MAKER + tancament de curs 👥
 **Què farem:** el dia gran — la tercera Fira del curs, la de debò de debò: famílies, alumnat
-de 6è i altres grups visiten els vostres estands. Presenteu en bucle, feu de guies VR, controleu l'aforament (màxim 10 a l'aula
+de 6è i altres grups visiten els vostres estands. Presenteu en bucle, feu de guies, controleu l'aforament (màxim 10 a l'aula
 Maker — és un rol de veritat). Després: coavaluació, votació de la galeria i **tancament de
 curs** amb el portafoli final. I un moment màgic: rellegiràs **les teves respostes de la
 setmana 2** (l'avaluació 0) i veuràs tot el camí fet — ja no ets la mateixa persona que va

@@ -1,5 +1,5 @@
 # Temporització anual — «Aula Maker» (1r ESO)
-### 1 sessió de 2 h/setmana · ~35 setmanes
+### 2 h/setmana · ~35 setmanes (enguany: dimarts 1 h + dijous 1 h)
 
 > Calendari orientatiu: ajusteu les setmanes al calendari escolar real del centre (festius,
 > sortides, avaluacions). Cada SA inclou marge per a iteració i imprevistos de màquina.
@@ -26,17 +26,17 @@
 
 | Setmana | SA | Sessió / contingut | Fita |
 |--------:|----|--------------------|------|
-| 14 | SA4 | Del 2D al 3D: pensament tridimensional, Tinkercad bàsic | Compte Tinkercad |
-| 15 | SA4 | Cossos, moure/escalar, agrupar, foradar | Primer cos 3D |
-| 16 | SA4 | Repte de modelatge guiat + exportar STL (les plaques del grup s'imprimeixen **fora d'horari**, setmanes 16-17, i es reparteixen a l'inici de SA5) | Producte SA4 |
-| 17 | SA5 | Repte: mesures i requisits + modelatge de la peça (v1 → v2 amb la revisió per parelles) | Requisits + STL |
-| 18 | SA5 | Laminat amb Bambu Studio + **carnet 🟠** + kanban | Carnet 🟠 |
-| 19 | SA5 | Impressió P2S (seguiment) + treball paral·lel | — |
-| 20 | SA5 | Postprocés i avaluació | Producte SA5 |
-| 21 | SA6 | Repte de disseny: problema real (ajuda tècnica/joc) | Repte triat |
-| 22 | SA6 | Disseny i mesures + **1a tanda de laminat/impressió fora d'horari** | — |
-| 23 | SA6 | Reimpressió de la iteració (la 1a tanda ja és feta) | — |
-| 24 | SA6 | Muntatge i proves | — |
+| 14 | SA4 | Mesurar la rajola del rusc + disc de 56 mm a Tinkercad | Rajola mesurada + disc |
+| 15 | SA4 | Cos + forat (aula) · la P2S i el connector del rusc (Maker) | Anella + connector |
+| 16 | SA4 | El meu medalló (≤ 56 mm) + exportar STL (les plaques del grup s'imprimeixen **fora d'horari**, setmanes 16-17, i es reparteixen a l'inici de SA5) | Producte SA4 |
+| 17 | SA5 | Una peça per a tu: objecte, mida clau, **tira de toleràncies** i versió 1 | Tira + v1 |
+| 18 | SA5 | Prova de la tira + revisió per parelles → v2 + laminat amb Bambu Studio + **carnet 🟠** + kanban | Carnet 🟠 |
+| 19 | SA5 | Impressió P2S (seguiment) + fitxa tècnica i treball paral·lel | Peces en marxa |
+| 20 | SA5 | Postprocés, prova real i avaluació | Producte SA5 |
+| 21 | SA6 | Repte amb usuari real: requisits amb números, mecanisme i **contracte d'interfície** | Full de proves + contracte |
+| 22 | SA6 | **Proveta** (només les unions) → contracte v2 → la peça de cada membre | Peces validades |
+| 23 | SA6 | Impressió de les peces per equips (+ plaques fora d'horari) | Peces impreses |
+| 24 | SA6 | Integració + full de proves amb l'usuari | Full de proves passat |
 | 25 | SA6 | 🎪 **Fira de mostres T2** (famílies convidades) + tancament trimestre | **Producte final T2** |
 
 ## 3r TRIMESTRE — Realitat immersiva i projecte integrador
@@ -45,8 +45,8 @@
 |--------:|----|--------------------|------|
 | 26 | SA7 | Imatge/vídeo 360: conceptes i càmera | — |
 | 27 | SA7 | Captura 360 d'espais del centre (torns de càmera) | Captures fetes |
-| 28 | SA7 | Muntatge tour virtual + visualització VR | Producte SA7 |
-| 29 | SA8 | Exploració VR per estacions (ús segur i crític) + tria del tema | Fitxa d'anàlisi |
+| 28 | SA7 | Muntatge del tour virtual + publicació + visualització en pantalla | Producte SA7 |
+| 29 | SA8 | Exploració de la VR en pantalla per estacions (ús segur i crític) + tria del tema | Fitxa d'anàlisi |
 | 30 | SA8 | Creació d'escena amb CoSpaces Edu + visualització i avaluació | Producte SA8 |
 | 31 | SA9 | Projecte final integrador: planificació en equip | Pla de projecte |
 | 32 | SA9 | Disseny i fabricació (làser/3D) | — |
@@ -70,14 +70,14 @@
 - ⏱️ **Temps-dispositiu al 3r trimestre:** amb 1 càmera 360 i 5 ulleres VR, les sessions de
   SA7/SA8 usen **rotació cronometrada per estacions** (`Gestio_temps_maquina_fabricacio.md` §5).
 
-- 📅 **Marge de final de curs (atenció):** la SA0 ocupa **2 setmanes** (la sessió de cohesió de
-  grup n'és la causa), i això **consumeix el coixí** que abans quedava a la setmana 35. Per tant
-  la **Gran Fira és ara la setmana 35** (l'última) i **no hi ha coixí propi de juny**. Si es perd
-  una setmana, la **vàlvula real** és **comprimir SA9** (fusionar disseny i component immersiu, o
-  muntatge i assaig) i, si cal, **fusionar les 2 sessions de SA8**. ⚠️ La sessió ⭐ d'ampliació de
-  SA8 **no ocupa cap setmana del calendari**: és destí del temps *sobrant*, mai una font de temps.
-  Si el calendari del centre ho permet, val la pena **guanyar una setmana** (36 en total) per
-  recuperar el coixí de juny.
+- 📅 **Marge de final de curs 2026-27:** amb el calendari escolar oficial (vacances del 22-12-2026
+  al 7-1-2027 i del 20 al 29-3-2027; final de curs, el 21-6-2027), la **setmana 35** (la Gran Fira)
+  cau l'**1 i el 3 de juny**. Queden unes **2 setmanes de marge**, encara **sense ús assignat**. Falta
+  descomptar-hi els **festius locals i els dies de lliure disposició** del centre. Les dates de cada
+  setmana són a `Calendari_dia_a_dia.html`. Si es perd més temps que el marge, la **vàlvula real** és
+  **comprimir SA9** (fusionar disseny i component immersiu, o muntatge i assaig) i, si cal,
+  **fusionar les 2 sessions de SA8**. ⚠️ La sessió ⭐ d'ampliació de SA8 **no ocupa cap setmana del
+  calendari**: és destí del temps *sobrant*, mai una font de temps.
 
 - 📍 **Punt de decisió — setmana 28** (en tancar SA7): mireu el retard acumulat. Amb **≥1
   setmana perduda**, activeu la vàlvula **llavors mateix** (fusionar les 2 sessions de SA8 o
@@ -99,7 +99,7 @@
 
 - Els reptes express (`Reptes/`) cobreixen els temps morts i els *fast finishers*.
 - 🏛️ **Museu dels Errors al calendari:** **5' d'obertura del Museu** a la primera sessió de
-  fabricació de cada SA amb màquina (setmanes 5, 11, 19, 23, 32) i **vot de 🏆 «L'error del
+  fabricació de cada SA amb màquina (setmanes 5, 12, 19, 23, 32) i **vot de 🏆 «L'error del
   trimestre» (10')** a les setmanes de Fira (13, 25, 35). Sense slot, la cultura de l'error es
   queda al paper (`Museu_dels_errors.md`).
 
@@ -112,7 +112,7 @@
 | **Absència del docent Maker** (substitut sense perfil) | La sessió sencera passa a l'estació de disseny: fitxa de la SA + `Simulacions/` + diari + reptes. **Cap màquina s'engega.** El substitut segueix la `00_Guia_inici_codocent.md` (està pensada per a algú sense coneixements maker). La fabricació pendent es recupera per batch la setmana següent. |
 | **Làser avariada** a mig 1r trimestre | S'avança la SA de navegador més propera: **SA4 (Tinkercad) es pot permutar** amb la SA pendent — és 100 % Chromebook. Es registra la incidència i es reprèn el làser quan torni. |
 | **Impressora avariada** al 2n trimestre | El disseny i el laminat continuen (Bambu Studio previsualitza sense màquina); la cua s'imprimeix en tornar (batch de placa) o s'avança SA7 (càmera, sense impressora). |
-| **Setmana perduda** (festiu, sortida, vaga) | Sense coixí propi de juny (el consumeix la SA0 de 2 setmanes): la primera vàlvula real és **comprimir SA9** (fusionar muntatge+assaig, setmana 34) i, si en cau una segona, **fusionar les 2 sessions de SA8** — atenció: SA9 pressuposa l'escena de SA8; en sessió única el ⏸️ mínim és l'**escena de 3 objectes + càmera feta durant la demo-construint** (vegeu la contingència 🅱️ a `Classes/SA8_Explorem_la_VR/SA8.md` §4). (La sessió ⭐ de SA8 no allibera temps: no ocupa setmana.) Si es preveu més d'una pèrdua, negocieu una **36a setmana** amb prefectura d'estudis. |
+| **Setmana perduda** (festiu, sortida, vaga) | Primer, el **marge de juny** (unes 2 setmanes, vegeu «Marge de final de curs»). Si no n'hi ha prou, la primera vàlvula és **comprimir SA9** (fusionar muntatge+assaig, setmana 34) i, si en cau una segona, **fusionar les 2 sessions de SA8** — atenció: SA9 pressuposa l'escena de SA8; en sessió única el ⏸️ mínim és l'**escena de 2 objectes + càmera feta durant la demo-construint** (vegeu la contingència 🅱️ a `Classes/SA8_Explorem_la_VR/SA8.md` §4). (La sessió ⭐ de SA8 no allibera temps: no ocupa setmana.) |
 
 > La regla general: **cap tecnologia és bloquejant** — sempre hi ha una SA o una fase que
 > funciona només amb Chromebooks. Registreu la incidència a

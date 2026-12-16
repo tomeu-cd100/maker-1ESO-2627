@@ -50,7 +50,7 @@ Bambu Studio et dirà el **temps** i els **grams**.
 Si passa d'1 hora o de 40 g, has de fer canvis. Per exemple:
 
 - Fes la peça **més petita** (10 mm menys d'alçada estalvien molt).
-- Fes-la **buida per dins**.
+- Fes-la **buida per dins**, però **oberta per dalt**, com un got. Un buit tancat no es veu i falla.
 - Baixa el farciment al **10 %**.
 
 ✅ **Comprova:** ara sí que compleix els dos límits.

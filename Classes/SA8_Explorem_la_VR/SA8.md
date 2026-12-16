@@ -5,7 +5,7 @@
 | **Matèria** | Aula Maker (optativa) |
 | **Nivell** | 1r ESO |
 | **Trimestre** | 3r |
-| **Temporització** | 2 sessions de 2 h (setmanes 29–30) — ampliable amb la sessió ⭐ opcional si el calendari ho permet (és el marge del 3r trimestre; ja no hi ha coixí de juny) |
+| **Temporització** | 2 sessions de 2 h (setmanes 29–30) — ampliable amb la sessió ⭐ opcional si sobra temps (no ocupa calendari: no és una vàlvula) |
 | **Eix** | Ús educatiu i crític de la VR + creació d'escenes (CoSpaces Edu) |
 | **Producte final** | Una **escena VR interactiva** creada en equip (museu, recorregut, mini-història) |
 
@@ -15,10 +15,10 @@
 
 Després de consumir contingut immersiu (SA7), ara l'alumnat **crea** una experiència de
 realitat virtual i n'aprèn l'ús segur, saludable i crític. Amb CoSpaces Edu construiran una
-escena 3D que es pot explorar amb les ulleres VR.
+escena 3D que es pot explorar **en pantalla** i, com a complement, amb les ulleres VR.
 
 > **Repte:** «Creeu en equip una **escena VR** (un petit museu, un recorregut temàtic o una
-> mini-història interactiva) que es pugui explorar amb les ulleres, i analitzeu usos reals de
+> mini-història interactiva) que es pugui explorar en pantalla, i analitzeu usos reals de
 > la VR.»
 
 > 🎪 **L'escena té públic real**: és la **llavor del component immersiu de l'estand de SA9**
@@ -84,11 +84,12 @@ escena 3D que es pot explorar amb les ulleres VR.
    higiene, espai, guia). El **carnet 🔵 ja es va guanyar a SA7 (sessió 3)**; qui no hi era el
    completa aquí durant les rondes (`Normativa/Carnet_de_maquina.md`).
 
-2. **Exploració guiada per estacions (50' ≈ 5 rondes de ~10')**: ⏱️ amb **5 ulleres** per a tot
-   el grup, rotació cronometrada (vegeu
-   `Programació didàctica/Gestio_temps_maquina_fabricacio.md` §5): estació VR (5 alumnes + els
-   seus guies, experiències de `Simulacions/Experiencies_VR_360.md`) · fitxa d'anàlisi crítica ·
-   la mateixa experiència en pantalla · preparació d'arguments per al debat.
+2. **Exploració guiada per estacions (50' ≈ 5 rondes de ~10')**: ⏱️ rotació cronometrada (vegeu
+   `Programació didàctica/Gestio_temps_maquina_fabricacio.md` §5): exploració **en pantalla** per
+   parelles (experiències de `Simulacions/Experiencies_VR_360.md`) · fitxa d'anàlisi crítica ·
+   preparació d'arguments per al debat. **Complement voluntari:** la mateixa experiència amb
+   ulleres i un company de guia, només per a qui té l'edat i l'autorització
+   (`Normativa/Protocol_us_VR.md` §1).
 
 3. **La VR al món real (20')**: debat sobre usos, beneficis, riscos i ètica (privadesa,
    addicció). El debat **arrenca amb les notes benefici/risc que cadascú va apuntar a SA7-S1**:
@@ -127,8 +128,8 @@ escena 3D que es pot explorar amb les ulleres VR.
 
 2. **Construcció en equip (65')**: cada membre construeix la seva part del tema acordat;
    qui va ràpid afegeix interaccions ⭐ amb blocs de codi.
-3. **Visualització VR per torns (30')**: cada equip prova la seva escena i la d'un altre equip
-   (rotació d'estacions, com a la sessió 1); ajustos ràpids.
+3. **Visualització per torns (30')**: cada equip prova **en pantalla** la seva escena i la d'un altre
+   equip (ulleres, com a complement); ajustos ràpids.
 4. **Galeria i avaluació (15')**: coavaluació + diari.
 
 > ⏸️ **Mínim d'avui**: escena amb **3-4 objectes, un text i la càmera ben posada**, explorable
@@ -138,6 +139,8 @@ escena 3D que es pot explorar amb les ulleres VR.
 > (quins objectes, on, quin recorregut i quin text) — és la mateixa planificació i és evidència
 > vàlida; es passa a CoSpaces quan el servei torni. Per a la visualització, **banc d'imatges
 > 360 lliures** ja descarregades.
+> ℹ️ Des del 2025, CoSpaces Edu es diu **Delightex Edu**: és la mateixa eina amb un altre nom.
+>
 > ⚠️ *Requisit:* les interaccions ⭐ amb blocs (CoBlocks) i el treball simultani en grup
 > demanen la **llicència Pro** de CoSpaces (o la prova docent activada la setmana abans).
 > **Amb el pla Basic**, l'equip esdevé un **estudi**: escenes individuals sobre el **tema comú**
@@ -147,9 +150,9 @@ escena 3D que es pot explorar amb les ulleres VR.
 
 ### Sessió ⭐ d'ampliació (opcional, si el calendari ho permet)
 Polir l'escena, afegir interaccions amb blocs de codi (Blockly), narració, i una segona ronda
-de visualització creuada entre equips. És la **vàlvula de marge del 3r trimestre**: com que la
-SA0 de 2 setmanes ha consumit el coixí de juny, aquesta sessió ⭐ només es fa si s'ha guanyat
-temps; si s'ha perdut cap sessió, es reprograma o se salta (vegeu `Temporitzacio_anual.md`).
+de visualització creuada entre equips. Només es fa si **sobra temps**: no ocupa cap setmana del
+calendari i, per tant, **no és una vàlvula**. Si falta temps, es fusionen les 2 sessions de SA8 o es
+comprimeix SA9 (vegeu `Temporitzacio_anual.md`).
 
 ## 5. Producte final
 Escena VR explorable + fitxa d'anàlisi crítica d'usos de la VR + documentació del procés.
@@ -161,12 +164,13 @@ Escena VR explorable + fitxa d'anàlisi crítica d'usos de la VR + documentació
 - Rols variats (disseny, construcció, narració, proves).
 - Plantilla d'escena buida i banc d'objectes per començar.
 - Base (escena estàtica) i ampliació ⭐ (interaccions amb codi).
-- **Atenció:** alternativa per a alumnat que no pugui/vulgui usar ulleres (visualització en
-  pantalla); respectar avisos de marejos.
+- **Atenció:** la pantalla és la via principal i no penalitza; les ulleres són voluntàries. Respectar
+  els avisos de marejos.
 
 ## 7. Recursos i materials
 - 🎬 Càpsula «Inspira't»: **La realitat virtual que cura (VR hospitalària)** — guió de 5 minuts a `Recursos/Capsules_inspirat.md` §SA8.
-- 5 ulleres VR; ordinadors/tauletes; comptes CoSpaces Edu; tovalloletes de neteja.
+- Ordinadors/tauletes i projector; comptes CoSpaces Edu; 5 ulleres VR (complement), microfibra seca per
+  a les lents i tovalloletes sense alcohol per a la interfície facial.
 - `Normativa/Protocol_us_VR.md`; `Simulacions/Experiencies_VR_360.md`.
 - `Fitxa_alumnat.md` · `Rubrica_SA8.md`.
 
@@ -188,9 +192,9 @@ Escena VR explorable + fitxa d'anàlisi crítica d'usos de la VR + documentació
 
 | Evidència (sessió d'on surt) | Instrument | Qui avalua | Criteris |
 |------------------------------|-----------|------------|----------|
-| **Escena VR explorable** (S2) | Checklist de criteris d'èxit + fila CA4.2 de `Rubrica_SA8.md` | Docent + autoaval. | CA4.2, CA1.2 |
-| **Fitxa d'anàlisi crítica** d'usos i riscos de la VR (S1) | Fila CA4.3 de la rúbrica | Docent | CA4.3 |
-| **Protocol VR complert** (torns, temps, higiene, guia) + carnet 🔵 (S1-S2) | Observació a l'estació VR + checkpoint | Docent | CA6.1, CA4.3 |
+| **Escena VR explorable** (S2) | Checklist de criteris d'èxit + files CA4.2, CA1.2 i CA3.3 de `Rubrica_SA8.md` | Docent + autoaval. | CA4.2, CA1.2, CA3.3 |
+| **Fitxa d'anàlisi crítica** d'usos i riscos de la VR (S1) | Files CA4.3 i CA6.3 de la rúbrica | Docent | CA4.3, CA6.3 |
+| **Protocol VR complert** (torns, temps, higiene, guia) + carnet 🔵 (S1-S2; amb ulleres o com a guia) | Observació a l'estació VR + checkpoint | Docent | CA6.1, CA4.3 |
 | **Treball d'equip a l'escena** (repartiment del tema) (S1-S2) | Observació + diari | Els dos docents | CA5.1 |
 | **Diari** (1 entrada/sessió + tancament amb 🎯) | Pauta del diari | Docent | CA5.2, CA1.4 |
 | **Galeria d'escenes creuada** (S2) | `Avaluació/Autoavaluacio_coavaluacio.md` (C) | Companys | CA5.3 (contrast) |

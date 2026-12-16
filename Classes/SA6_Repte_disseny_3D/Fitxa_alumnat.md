@@ -43,7 +43,8 @@ un dit» → «5 nens de P5 ho proven: passa si ho aconsegueixen tots 5».
   | | | |
   | | | |
   | | | |
-- ⚙️ El nostre **mecanisme**: 🌱 gir amb pern · 🙂 clip a pressió · 💪 lliscament · 🌟 frontissa
+- ⚙️ El nostre **mecanisme**: Nivell 1, gir amb pern · Nivell 2, clip a pressió · Nivell 3, lliscament ·
+  Nivell 4, frontissa
   → a quina peça va? ____________
 
 ### 📐 Contracte d'interfície

@@ -7,7 +7,7 @@
 | **Trimestre** | 2n |
 | **Temporització** | 4 sessions de 2 h (setmanes 17–20) |
 | **Eix** | Disseny 3D funcional + impressió (Bambu Lab P2S) |
-| **Producte final** | Un **objecte per a l'alumne** imprès en 3D (suport de mòbil, portabolis, aguanta-pàgines, ganxo de taula…) que **encaixa amb una cosa seva**, a un dels 4 nivells 🌱🙂💪🌟 |
+| **Producte final** | Un **objecte per a l'alumne** imprès en 3D (suport de mòbil, portabolis, aguanta-pàgines, ganxo de taula…) que **encaixa amb una cosa seva**, a un dels 4 nivells (Nivell 1-4) |
 
 ---
 
@@ -36,7 +36,10 @@ dificultat depenia de la idea, no del disseny. Ara hi ha tres canvis:
 A més, hi ha un **rànquing d'optimització** voluntari (mateixa funció, menys grams), que no compta
 per a la nota.
 
-| Objecte | 🌱 | 🙂 | 💪 | 🌟 |
+Els **nivells (1-4)** són la dificultat del producte, no la nota: un Nivell 1 ben fet aprova. Els
+emojis 🌱🙂💪🌟 es reserven per a la nota (NA/AS/AN/AE).
+
+| Objecte | Nivell 1 | Nivell 2 | Nivell 3 | Nivell 4 |
 |---|---|---|---|---|
 | 📱 Suport de mòbil | Falca amb ranura a la mida del mòbil amb funda | + forat per al cable i obertura per a l'altaveu | **Kit de 2 peces** que s'encaixen en creu | **Angle regulable** (2-3 posicions) |
 | ✏️ Portabolis | Got amb 3 compartiments | Forats a la mida exacta dels seus estris | **Modular**: mòduls amb cua d'oronella (com el rusc) | Amb **calaix lliscant** o tapa que gira |
@@ -44,7 +47,7 @@ per a la nota.
 | 🎒 Ganxo de taula | Ganxo per a la motxilla, a la mida del gruix del tauler | + segon ganxo per als auriculars | S'aguanta **per pressió**, sense cinta | **Plegable** |
 | 🎧 Auriculars i cables | Clip per enrotllar el cable | Suport de taula d'una peça | Suport en **kit pla** | Organitzador **modular** |
 
-> 🖨️ **Els kits plans (💪)** són la manera de fer objectes grans (un faristol, un suport) dins els
+> 🖨️ **Els kits plans (Nivell 3)** són la manera de fer objectes grans (un faristol, un suport) dins els
 > límits: peces planes de 3 mm sense suports, que s'encaixen per ranures (gruix + tolerància).
 > El límit de < 1 h i < 40 g és per a l'objecte sencer.
 
@@ -88,6 +91,8 @@ per a la nota.
 - **CE3** → CA3.2, CA3.3
 - **CE6** → CA6.2
 - **Constants (totes les SA)** → CA1.4 · CA5.1 · CA5.2 · CA6.1
+- **Transversal** → **TA** (orientació a l'usuari): aquí l'usuari ets tu i la teva cosa. S'observa a la
+  prova real (fila «Funcionalitat»).
 
 ## 3. Sabers
 - Disseny 3D funcional: mesures reals, toleràncies, gruixos mínims.
@@ -127,7 +132,7 @@ per a la nota.
    enviar la **tira de toleràncies** a Drive. Recordar els **límits**: < 1 h i < 40 g per objecte.
 
 2. **Disseny a Tinkercad — versió 1 (50')**: al nivell triat (kit pla: ranura = gruix + tolerància;
-   modular: cua d'oronella; 🌟 moviment: 0,4 mm d'aire). modelar la peça amb les mides correctes; gruix
+   modular: cua d'oronella; Nivell 4, moviment: 0,4 mm d'aire). Modelar la peça amb les mides correctes; gruix
    de paret **≥3 mm** (el llindar de sempre, com a SA4); evitar suports si és possible.
    Si la peça ha d'**encaixar** amb un objecte real: deixa **marge (tolerància)** — el forat una
    mica més gran que l'objecte, com el kerf de SA3 però al revés.
@@ -210,9 +215,9 @@ portafoli.
 > 📌 Adaptacions completes (per barrera i per màquina) i la fila d'aquesta SA:
 > `Programació didàctica/DUA_adaptacions_SA.md`.
 
-- Catàleg d'objectes amb 4 nivells (🌱🙂💪🌟): el mateix objecte a diferents dificultats.
+- Catàleg d'objectes amb 4 nivells (Nivell 1-4): el mateix objecte a diferents dificultats.
 - Plantilles de mides i de paràmetres de laminat.
-- El mínim és 🌱 amb encaix provat; ampliació: kit pla, modular o moviment (💪🌟).
+- El mínim és el Nivell 1 amb encaix provat; ampliació: kit pla, modular o moviment (Nivells 3 i 4).
 
 ## 7. Recursos i materials
 - 🎬 Càpsula «Inspira't»: **Mans impreses per voluntaris (comunitat e-NABLE)** — guió de 5 minuts a `Recursos/Capsules_inspirat.md` §SA5.

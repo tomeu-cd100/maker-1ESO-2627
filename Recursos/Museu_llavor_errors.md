@@ -37,7 +37,8 @@ Donada per: el/la docent (museu llavor)
 ## Peça 2 — L'encaix que balla (SA3, làser i *kerf*)
 
 **Com fabricar-la expressament (~20'):** genereu una caixa petita amb
-`Plantilles_disseny/generador_caixa_encaix.py` posant **kerf = 0** i talleu-la en DM 3 mm.
+`Plantilles_disseny/generador_caixa_encaix.py` (dibuixa les mides exactes, **sense compensar el
+kerf**) i talleu-la en DM 3 mm.
 Les pestanyes ballaran. Guardeu al costat la mateixa cantonada tallada **amb el kerf
 compensat** (la de `mostra_encaix_kerf_SA3.svg`): el contrast s'entén amb els dits.
 

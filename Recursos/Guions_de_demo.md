@@ -2,7 +2,7 @@
 
 > Una **demo curta abans de cada tècnica nova** és la rutina que més rendiment dona (guia
 > docent §6) — i també el moment més fàcil d'espatllar: si s'allarga, es menja la sessió; si
-> improvises, es perd el pas clau. Aquí tens **el guió de les 8 demos crítiques del curs**:
+> improvises, es perd el pas clau. Aquí tens **el guió de les 10 demos crítiques del curs**:
 > què prepares, què fas i dius, l'error que veuràs segur i la frase que ha de quedar.
 >
 > Regles d'or de tota demo: **projectada i curta** (el temps indicat és un màxim), l'alumnat
@@ -15,7 +15,7 @@
 
 ---
 
-## Demo 1 — Inkscape: el primer disseny (setmana 3 · SA1 · màx. 30')
+## Demo 1 — Inkscape: el primer disseny (setmana 4 · SA1 · màx. 30')
 
 **Prepara:** Inkscape obert i projectat; la plantilla `Plantilles_disseny/clauer_SA1.svg` a mà.
 **El guió:**
@@ -31,7 +31,7 @@
 forat massa a la vora (es trenca). Ensenya el camp de mides i la regla «forat a ≥3 mm de la vora».
 **La frase que ha de quedar:** «El material mana: dissenyem amb les mides de veritat.»
 
-## Demo 2 — Capes de tall i gravat + text a camí (setmanes 3 i 5 · SA1-SA2 · màx. 15')
+## Demo 2 — Capes de tall i gravat + text a camí (setmanes 4 i 6 · SA1-SA2 · màx. 15')
 
 **Prepara:** el clauer de la demo 1 acabat.
 **El guió:**
@@ -48,7 +48,7 @@ forat massa a la vora (es trenca). Ensenya el camp de mides i la regla «forat a
 surt) i línies de tall gruixudes «perquè es vegin» — el gruix no importa, el color sí.
 **La frase que ha de quedar:** «Vermell talla, negre grava, i el text sempre a camí.»
 
-## Demo 3 — Vectoritzar una imatge (setmana 6 · SA2 · màx. 15')
+## Demo 3 — Vectoritzar una imatge (setmana 7 · SA2 · màx. 15')
 
 **Prepara:** dues imatges del banc: una **bona** (silueta simple, alt contrast) i una **dolenta**
 (foto amb ombres).
@@ -65,7 +65,7 @@ surt) i línies de tall gruixudes «perquè es vegin» — el gruix no importa, 
 (la làser la grava com un borrissol gris).
 **La frase que ha de quedar:** «Imatge simple i amb contrast, i la foto original s'esborra.»
 
-## Demo 4 — La cua d'oronella, el connector i el kerf (setmana 10 · SA3 · màx. 25')
+## Demo 4 — La cua d'oronella, el connector i el kerf (setmana 9 · SA3 · màx. 25')
 
 **Prepara:** dues rajoles hexagonals tallades, connectors de kerf 0,0 i 0,2, la
 `mostra_connectors_SA3.svg` tallada i el peu de rei.
@@ -88,13 +88,13 @@ no hi entra), i equips que volen saltar-se la mostra per anar de pressa.
 
 ## Demo 5 — Tinkercad: cossos, forats i agrupar (setmanes 14-15 · SA4 · màx. 20')
 
-**Prepara:** compte de classe obert; un objecte simple pensat (un got: cilindre + cilindre forat).
+**Prepara:** compte de classe obert; un objecte simple pensat (una anella: cilindre + cilindre forat).
 **El guió:**
 
 1. Navegació 3D primer: orbita, zoom, el **cub de vistes**. «En 3D, mirar és una habilitat.»
 2. Arrossega un **cilindre**; mides amb els quadradets (números, no a ull).
 3. Arrossega un segon cilindre més petit → marca'l com a **forat** → col·loca'l dins.
-4. **Alinear** (eina d'alineació, mai a ull!) → selecciona-ho tot → **Agrupa**: el got apareix.
+4. **Alinear** (eina d'alineació, mai a ull!) → selecciona-ho tot → **Agrupa**: l'anella apareix.
 5. Desagrupa i torna a agrupar: «el forat no esborra res fins que agrupes — i sempre pots
    tornar enrere».
 **L'error que veuràs segur:** peces «alineades» a ull que queden tortes, i forats que no
@@ -136,7 +136,7 @@ el «només són 65 minuts, va…» — el límit és el límit.
 captures caminant.
 **La frase que ha de quedar:** «La càmera ho veu tot — planifica on ets tu i qui surt.»
 
-## Demo 8 — CoSpaces: l'escena mínima explorable (setmana 30 · SA8 · màx. 20')
+## Demo 8 — CoSpaces: l'escena mínima explorable (setmana 29 · SA8 · màx. 20')
 
 **Prepara:** compte de classe; una escena d'exemple mig feta (3 objectes + un text).
 **El guió:**
@@ -148,7 +148,7 @@ captures caminant.
 3. La **càmera**: on comença el visitant i què veu primer. «La càmera és els ulls del visitant:
    posa-la a alçada de persona.»
 
-4. **Play** → explora en pantalla → ensenya com es veu en mode VR.
+4. **Play** → explora en pantalla → si en fas servir, ensenya també el mode VR.
 5. Digues: «això ja és una escena explorable — tot el que afegiu a partir d'aquí és ampliació
    (⭐ interaccions amb blocs de codi per a qui vagi ràpid)».
 **L'error que veuràs segur:** equips que passen 40 minuts triant objectes sense col·locar la
@@ -193,6 +193,15 @@ assignats (tot a gravar, o el gravat a tallar). Ensenya a comprovar mida i modes
 **L'error que veuràs segur:** equips que fan una escena preciosa però **sense punt de
 navegació** (no es pot passejar) i títols oblidats.
 **La frase que ha de quedar:** «Un tour és escenes connectades: la fletxa és el que el fa tour.»
+
+## Mini-demos del T2 (5' cadascuna, peça en mà)
+
+- **El connector del rusc (setmana 15 · SA4):** prova davant de tothom el de 15 mm i el de 14,6 mm a
+  l'osca d'una rajola. «Dues peces de la mateixa mida no entren: cal una mica de joc.»
+- **La tira de toleràncies (setmanes 17-18 · SA5):** passa el teu objecte pels 3 forats (+0,2 / +0,4 /
+  +0,6). «Tria el que entra i no balla.»
+- **El contracte i la proveta (setmanes 21-22 · SA6):** escriu una fila a la pissarra (unió · mida ·
+  tolerància · qui fa cada costat). «Ningú no mira la peça de l'altre: tothom mira el contracte.»
 
 ---
 

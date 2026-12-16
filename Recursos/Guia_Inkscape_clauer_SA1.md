@@ -86,12 +86,12 @@ elaborat.
 
 1. Amb l'eina **El·lipse** (`E`), dibuixa un cercle petit a prop d'una vora (mentre dibuixes,
    prem `Ctrl` per fer-lo perfectament rodó).
-2. Selecciona'l i posa'n la mida des de la barra superior: **Ø mínim 5 mm** perquè hi passi
+2. Selecciona'l i posa'n la mida des de la barra superior: **Ø 4-5 mm** (mínim 4) perquè hi passi
    l'anella.
 3. Comprova la distància a la vora **a ull i amb regla si cal**: ha de quedar a **3 mm o més**
    del contorn — si queda més a prop, aquest tros de material és massa fi i es trenca en tallar.
 
-<img src="imatges/guia_inkscape_capes_forat.svg" alt="Esquema: forat a 3 mm o més de la vora, diàmetre mínim 5 mm, i codi de colors tall en vermell / gravat en negre" style="width:100%;max-width:460px;border:1px solid var(--line);border-radius:8px">
+<img src="imatges/guia_inkscape_capes_forat.svg" alt="Esquema: forat a 3 mm o més de la vora, diàmetre de 4 a 5 mm, i codi de colors tall en vermell / gravat en negre" style="width:100%;max-width:460px;border:1px solid var(--line);border-radius:8px">
 
 📸 *[CAPTURA 5: forat de l'anella dibuixat, prop de la vora]*
 

@@ -53,7 +53,7 @@ i el **cub de vistes** de dalt a l'esquerra (clica DAVANT, DALT…).
 Després, passa a la [Pràctica 2](Practica_2_El_disc_de_56_mm.md).
 
 ⭐ **Si acabes abans:** mesura també l'osca en cua d'oronella (vora, fons i fondària). La
-necessitaràs si fas la peça 🌟.
+necessitaràs si fas la peça de Nivell 4.
 
 <details markdown="1">
 <summary>🧗 Si t'encalles</summary>

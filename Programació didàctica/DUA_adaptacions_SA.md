@@ -147,11 +147,11 @@ Barrera més probable de cada SA i adaptació clau (a més del "menú base" del 
 | SA1 | Por a equivocar-se / vocabulari nou | Producte petit i d'èxit ràpid; word wall il·lustrat | Forma pròpia complexa |
 | SA2 | "Full en blanc" a Inkscape; motricitat fina | Plantilla + banc d'imatges; dissenyar en paper i digitalitzar | Patró/calat |
 | SA3 | Decidir sol/a (poca autonomia); coordinació; mesures (kerf) | Decisions tancades a la fitxa; plantilla de rajola amb osques fixes i zona guia; esbós 1:1 imprès; rols d'equip | Símbol en calat; rajola «de vora» del rusc |
-| SA4 | Visió espacial | Vistes predefinides; **Codeblocks** com a alternativa | Figura multi-peça |
-| SA5 | Mesurar i toleràncies (discalcúlia) | Plantilla de mides; perfils de laminat predefinits | Peça amb encaix/moviment |
-| SA6 | Empatia abstracta; coordinació | Usuari concret i proper; guió d'entrevista pautat | Solució amb diverses peces |
+| SA4 | Visió espacial | Vistes predefinides; **Codeblocks** com a alternativa; el Nivell 1 ben fet aprova | Medalló amb pern a part (Nivell 3) |
+| SA5 | Mesurar i toleràncies (discalcúlia) | Plantilla de mides; perfils de laminat predefinits | Kit pla o mòduls (Nivell 3) |
+| SA6 | Empatia abstracta; coordinació | Usuari concret i proper; guió d'entrevista pautat; contracte amb els números ja escrits | Lliscament o frontissa (Nivells 3-4) |
 | SA7 | Manipulació de la càmera; drets d'imatge | Trípode + rols; captures en horari sense gent | Narració/àudio al tour |
-| SA8 | VR: salut/sensorial; abstracció | **Alternativa en pantalla**; temps curts; escena base | Interacció amb codi |
+| SA8 | VR: salut/sensorial; abstracció | **Pantalla com a via principal**; temps curts; escena base | Interacció amb codi |
 | SA9 | Projecte llarg, autoregulació | Pla amb fites visibles (kanban); rols clars | Combinar 3 tecnologies |
 
 ---

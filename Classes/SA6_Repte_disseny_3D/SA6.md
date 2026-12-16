@@ -36,11 +36,12 @@ era una opinió de l'usuari. Ara hi ha tres canvis:
    altres. Les unions segueixen un contracte escrit (tipus d'unió, mida, tolerància, qui fa cada
    costat). Una **proveta** (només les unions, < 10 min i < 5 g per equip) el valida a la S2. A la
    S4, el **dia d'integració** diu si encaixen a la primera.
-3. **Un mecanisme obligatori per equip**, d'un catàleg amb nivells: 🌱 gir amb pern (forat =
-   pern + 0,4) · 🙂 clip a pressió (llengüeta de 2 × 15 mm, dent d'1 mm) · 💪 lliscament (guia en
-   cua d'oronella, 0,3-0,4 mm d'aire per costat) · 🌟 frontissa (nusos amb 0,4 mm d'aire i un tros
+3. **Un mecanisme obligatori per equip**, d'un catàleg amb nivells: Nivell 1, gir amb pern (forat =
+   pern + 0,4) · Nivell 2, clip a pressió (llengüeta de 2 × 15 mm, dent d'1 mm) · Nivell 3, lliscament (guia en
+   cua d'oronella, 0,3-0,4 mm d'aire per costat) · Nivell 4, frontissa (nusos amb 0,4 mm d'aire i un tros
    de filament d'1,75 mm com a eix, forat de 2,0 mm). Il·lustració:
-   `Recursos/imatges/sa6_mecanismes.svg` (generador `generador_imatges_SA6.py`).
+   `Recursos/imatges/sa6_mecanismes.svg` (generador `generador_imatges_SA6.py`). El nivell és la
+   dificultat, no la nota: un Nivell 1 que funciona bé aprova.
 
 ## 🎯 Pregunta guia
 > «Com dissenyo una solució 3D que ajudi de veritat algú?»
@@ -128,7 +129,7 @@ era una opinió de l'usuari. Ara hi ha tres canvis:
    **requisits mesurables**, cadascun amb la seva prova al **full de proves**.
 
 3. **Idear, mecanisme i contracte (40')**: 3 idees puntuades per requisit, **mecanisme** del
-   catàleg (🌱🙂💪🌟), repartiment de peces i **contracte d'interfície** (cada unió: tipus, mida,
+   catàleg (Nivell 1-4), repartiment de peces i **contracte d'interfície** (cada unió: tipus, mida,
    tolerància, qui fa cada costat).
 4. **Diari (10')**.
 
@@ -147,8 +148,8 @@ era una opinió de l'usuari. Ara hi ha tres canvis:
    unions de cada peça (no si és bonica); cada membre fa la **v2** i anota al diari què hi ha
    canviat (CA1.4). Validació del docent.
 
-> ⏸️ **Mínim d'avui**: cada membre té **la seva peça imprimible** (dins els límits) i les mides
-> comunes acordades — l'optimització fina pot esperar; sense el mínim, l'equip no entra a la
+> ⏸️ **Mínim d'avui**: cada membre té **la seva peça imprimible** (dins els límits), amb les
+> mides del **contracte d'interfície** — l'optimització fina pot esperar; sense el mínim, l'equip no entra a la
 > cua d'impressió de la sessió 3.
 
 ### Sessió 3 — Impressió (2 h)
@@ -166,7 +167,8 @@ era una opinió de l'usuari. Ara hi ha tres canvis:
 > queda sense peça per a la prova amb l'usuari de la sessió 4.
 
 ### Sessió 4 — Muntatge, proves i iteració (2 h)
-1. **Postprocés i dia d'integració (60')**: muntar sense cola i apuntar cada unió del contracte
+1. **Postprocés i dia d'integració (60')**: amb ulleres de protecció si es tallen
+   suports; muntar sense cola i apuntar cada unió del contracte
    (✔ encaixa a la primera / ✘ per què); el mecanisme, 10 vegades.
 2. **Full de proves amb l'usuari (40')**: cada requisit, ✔ o ✘ amb el número obtingut; triar la
    millora que faci passar un requisit.
@@ -204,8 +206,8 @@ Solució 3D funcional al repte triat + evidència de proves amb l'usuari + prese
 > 📌 Adaptacions completes (per barrera i per màquina) i la fila d'aquesta SA:
 > `Programació didàctica/DUA_adaptacions_SA.md`.
 
-- Catàleg de reptes amb nivells de dificultat i catàleg de mecanismes amb nivells (🌱 gir amb pern
-  → 🌟 frontissa): l'equip tria el que pot assumir.
+- Catàleg de reptes amb nivells de dificultat i catàleg de mecanismes amb nivells (del Nivell 1, gir amb
+  pern, al Nivell 4, frontissa): l'equip tria el que pot assumir.
 - Rols diferenciats segons fortaleses; peces de complexitat variable dins el mateix projecte.
 - Bastides de disseny i de laminat reutilitzades de la SA5; el contracte i el full de proves
   tenen plantilla a la fitxa i un exemple complet a `Exemple_resolt.md`.

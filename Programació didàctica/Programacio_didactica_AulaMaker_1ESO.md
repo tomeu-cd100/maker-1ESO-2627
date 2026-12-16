@@ -44,7 +44,7 @@ educatiu), Bambu Studio, xTool Creative Space, CoSpaces Edu, visor de fotos 360.
   **competències STEM** del perfil de sortida.
 
 > Aquesta optativa, en ser de disseny de centre, pren com a referència les competències
-> específiques i els criteris d'avaluació de *Tecnologia i Digitalització* de 1r cicle d'ESO,
+> específiques i els criteris d'avaluació de *Tecnologia i Digitalització* de 1r a 3r d'ESO,
 > adaptats al nivell de 1r i als recursos de fabricació digital. El **pont explícit** entre la
 > codificació pròpia (CE1–CE6), les competències específiques oficials, les competències clau del
 > perfil de sortida i els vectors del currículum és a `Mapatge_competencial_oficial.md`
@@ -179,7 +179,7 @@ educatiu), Bambu Studio, xTool Creative Space, CoSpaces Edu, visor de fotos 360.
 
 ## 7. Temporització anual (visió de conjunt)
 
-Curs de ~35 setmanes lectives (1 sessió de 2 h/setmana). Vegeu el detall a
+Curs de ~35 setmanes lectives (2 h/setmana; enguany, dimarts 1 h + dijous 1 h). Vegeu el detall a
 `Temporitzacio_anual.md`.
 
 | Trim. | Eix | SA | Setmanes aprox. |
@@ -190,6 +190,23 @@ Curs de ~35 setmanes lectives (1 sessió de 2 h/setmana). Vegeu el detall a
 
 > Les Fires trimestrals tanquen cada trimestre: setmanes **13** (T1), **25** (T2) i **35** (gran
 > Fira). Detall setmana a setmana a `Temporitzacio_anual.md`.
+
+### Resum: què es treballa a cada SA
+
+| SA | Criteris focals | Sabers (blocs del §5) |
+|----|-----------------|-----------------------|
+| SA1 | CA1.1, CA2.1, CA3.1 | A, B, E |
+| SA2 | CA1.1, CA1.2, CA2.1, CA2.3, CA3.1, CA3.3, CA6.2, CA6.3 | B, E |
+| SA3 | CA1.1, CA1.2, CA1.3, CA2.1, CA2.3, CA3.1, CA3.3, CA5.3, CA6.2 | A, B, E |
+| SA4 | CA2.2, CA2.3 | C, E |
+| SA5 | CA1.1, CA1.2, CA1.3, CA2.2, CA2.3, CA3.2, CA3.3, CA6.2 | A, C, E |
+| SA6 | CA1.1, CA1.2, CA1.3, CA2.2, CA2.3, CA3.2, CA3.3, CA5.3, CA6.2 | A, C, E |
+| SA7 | CA3.3, CA4.1, CA4.2, CA4.3, CA5.3, CA6.3 | D, E |
+| SA8 | CA1.2, CA3.3, CA4.2, CA4.3, CA5.3, CA6.3 | D, E |
+| SA9 | Tots (segons la tecnologia triada) | A-E |
+
+> Constants a totes les SA: CA1.4, CA5.1, CA5.2 i CA6.1. La SA0 és diagnòstica. Surt de la matriu de
+> `Avaluació/Criteris_i_qualificacio.md` §4; els vectors són a `Mapatge_competencial_oficial.md` §5.
 
 ---
 

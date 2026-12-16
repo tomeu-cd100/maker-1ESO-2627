@@ -1,8 +1,8 @@
 # 📅 Calendari d'inici de curs 2026-27 — setmana a setmana
 
-> Primer dia de curs: **dimarts 8 de setembre de 2026**. Encara sense horari definitiu:
-> cada setmana té **1 sessió de 2 h** («el dia de classe»); quan sàpigues el dia, apunta'l
-> aquí: el meu dia de classe és ____________.
+> Primer dia de curs: **dimarts 8 de setembre de 2026**. Horari
+> d'enguany: **dimarts 1 h + dijous 1 h**. Quan aquí diu «la sessió» o «el dia de classe», són
+> aquestes dues hores.
 >
 > Les dates són **orientatives** (setmanes naturals; cal quadrar-les amb el calendari
 > escolar real del centre — festius, sortides — tal com recorda la
@@ -43,8 +43,8 @@
 - (El kanban d'impressió i els fulls de torns de càmera poden esperar: desembre i març.)
 
 ### Paperassa i coordinació
-- [ ] **Ajustar la temporització al calendari real** del centre (⚠️ ja no hi ha coixí de
-  juny; si es pot, guanyar una **36a setmana**).
+- [ ] **Ajustar la temporització al calendari real** del centre (queden unes
+  2 setmanes de marge al juny; falten els festius locals i de lliure disposició).
 - [ ] **Reservar les 3 dates de Fira** al calendari del centre (setmanes lectives 13, 25 i
   35 ≈ principis de desembre, març i juny) — es reserven ARA, al setembre.
 - [ ] **Verificar la política d'edat de Meta Quest 3S** + fitxa de verificació anual

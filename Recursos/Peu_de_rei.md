@@ -1,7 +1,7 @@
 # 📏 Com es llegeix el peu de rei — micro-fitxa
 
 > 🖨️ Per tenir a la zona de mesura (al costat dels peus de rei) i enllaçada des de les fitxes
-> de SA3 (kerf) i SA5 (mides reals). Sense saber llegir el nonius, «mesurar el kerf» és soroll:
+> de SA3 (kerf), SA4 (la rajola) i SA5 (mida clau). Sense saber llegir el nonius, «mesurar el kerf» és soroll:
 > aquesta fitxa és la diferència entre mesurar i endevinar.
 
 ## Les 3 parts que has de conèixer

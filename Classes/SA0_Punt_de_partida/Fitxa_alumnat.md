@@ -119,7 +119,7 @@ Tria **una màquina** del taller i completa:
 - **Penso** que serveix per: ____________________________
 - **Em pregunto:** ______________________________________
 
-## ✅ En sortir d'avui
+## ✅ En acabar la SA0 (després de la sessió 2)
 
 - [ ] He signat el **contracte d'aula** (després de la gimcana — ja sé per què cada norma!)
 - [ ] Tinc el meu **passaport** amb el nom posat

@@ -6,11 +6,11 @@ encara que eren Creative Commons, s'ha optat per **enllaçar-ne la font** en com
 per respectar-ne l'autoria i mantenir el repositori net de material d'altri.
 
 ## Materials propis d'aquesta carpeta
-- **[`Guions_de_demo.md`](Guions_de_demo.md)** — les 8 demostracions crítiques del curs, pas a
+- **[`Guions_de_demo.md`](Guions_de_demo.md)** — les 10 demostracions crítiques del curs, pas a
   pas: què prepares, què fas i dius, l'error típic i la frase que ha de quedar.
 
 - **[`Guia_Inkscape_clauer_SA1.md`](Guia_Inkscape_clauer_SA1.md)** — 🖥️ guia pas a pas per a
-  l'alumnat (13 anys): primer disseny amb Inkscape (mm, formes, text, forat, codi de colors
+  l'alumnat (12 anys): primer disseny amb Inkscape (mm, formes, text, forat, codi de colors
   tall/gravat) per digitalitzar el clauer de la SA1. Amb esquemes il·lustratius i punts marcats
   on enganxar captures de pantalla reals de la vostra versió d'Inkscape.
 
@@ -32,8 +32,8 @@ per respectar-ne l'autoria i mantenir el repositori net de material d'altri.
   fitxers/Drive, amb símptoma, causa i solució. Primer pas abans de cridar el docent.
 
 - **[`Peu_de_rei.md`](Peu_de_rei.md)** — 📏 micro-fitxa per **llegir el peu de rei** (nonius
-  pas a pas, versió digital, errors típics): imprescindible abans de mesurar el kerf (SA3) i
-  les mides reals (SA5).
+  pas a pas, versió digital, errors típics): imprescindible abans de mesurar el kerf (SA3), la
+  rajola del rusc (SA4) i la mida clau (SA5).
 
 - **[`Semafor_maker.md`](Semafor_maker.md)** — 🚦 les **3 comprovacions obligatòries**
   (mides reals · capes i colors · nom i destí) abans d'enviar cap fitxer a la làser o a

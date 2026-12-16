@@ -16,10 +16,11 @@
 
 ### Pas 1 · Tria l'objecte i el nivell
 
-Faràs un objecte **per a tu**. Tria'l de la taula. Després tria el **nivell**: 🌱 és el més
-fàcil i 🌟, el més difícil.
+Faràs un objecte **per a tu**. Tria'l de la taula. Després tria el **nivell**: el
+Nivell 1 és el més fàcil i el Nivell 4, el més difícil. El nivell **no és la nota**: un Nivell 1 ben
+fet aprova.
 
-| Objecte | 🌱 | 🙂 | 💪 | 🌟 |
+| Objecte | Nivell 1 | Nivell 2 | Nivell 3 | Nivell 4 |
 |---|---|---|---|---|
 | 📱 Suport de mòbil | Una peça amb una ranura per al **teu** mòbil | + un forat per al cable | **2 peces** que s'encaixen en creu | Pots canviar la **inclinació** |
 | ✏️ Portabolis | Un got amb 3 compartiments | Forats a la mida dels **teus** bolis | **Mòduls** que s'enganxen com les rajoles del rusc | Amb un **calaix** que llisca |
@@ -27,7 +28,7 @@ fàcil i 🌟, el més difícil.
 | 🎒 Ganxo de taula | Un ganxo per a la motxilla, a la mida de la **teva taula** | + un ganxo per als auriculars | S'aguanta **sense cinta** | Es **plega** |
 | 🎧 Auriculars i cables | Un clip per enrotllar el cable | Un suport de taula | Un suport de **peces planes** | Un organitzador de **mòduls** |
 
-Per exemple: l'Ona tria el **suport de mòbil** al nivell 🙂.
+Per exemple: l'Ona tria el **suport de mòbil** al Nivell 2.
 
 ✅ **Comprova:** has dit al profe el teu objecte i el teu nivell. Vols fer una altra cosa?
 Proposa-la i digues quin nivell seria.
@@ -107,7 +108,7 @@ El teu objecte s'hi assembla?
 |-----------|---------|----------------|
 | No tinc la cosa a classe | És a casa | Porta-la demà. Mentrestant, fes la tira amb la mida que et digui el profe |
 | Les 3 mesures no són iguals | La cosa no és perfecta | Apunta la **més gran**. Si no, no hi entrarà |
-| El meu objecte és molt gran | No cabrà a la impressora | Fes-lo de **peces planes** que s'encaixen (nivell 💪) |
+| El meu objecte és molt gran | No cabrà a la impressora | Fes-lo de **peces planes** que s'encaixen (Nivell 3) |
 
 </details>
 

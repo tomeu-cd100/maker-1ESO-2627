@@ -3,7 +3,7 @@
 **Nom:** ______________________  **Compte Tinkercad:** ________
 
 > 🧭 **Com treballes:** segueix la **ruta de la SA4** (la portada de la SA a la web): sis
-> pràctiques curtes amb passos. Aquesta fitxa és el resum i el checklist.
+> pràctiques curtes amb passos i una d'ampliació (⭐). Aquesta fitxa és el resum i el checklist.
 
 ## El repte
 Fes que **la teva cel·la del rusc surti de la paret**: modela un **medalló 3D** amb Tinkercad
@@ -16,7 +16,7 @@ el medalló serà el teu símbol.)* Requisits:
 - [ ] S'imprimeix **pla i sense suports** (així entra al *batch* de placa amb els dels companys)
 - [ ] Exportat en **.STL**
 - [ ] **Connector** en dues mides, provat a l'osca, i la meva rajola unida a la d'un company
-- [ ] ⭐ *Ampliació:* 🙂 en capes · 💪 amb pern · 🌟 peça funcional del rusc
+- [ ] ⭐ *Ampliació:* Nivell 2, en capes · Nivell 3, amb pern · Nivell 4, peça funcional del rusc
 
 ## Les mides de la meva rajola (Pràctica 1)
 | Què mesuro | Mida (mm) |
@@ -24,7 +24,7 @@ el medalló serà el teu símbol.)* Requisits:
 | Amplada entre costats plans | |
 | Gruix del DM | |
 | Cercle del símbol | |
-| 💪 Diàmetre del pern que entra just (mostra de perns) | |
+| (Nivell 3) Diàmetre del pern que entra just (mostra de perns) | |
 
 ## El connector (Pràctica 4)
 | Connector | Mides | Abans d'imprimir: quin entrarà? | Prova a l'osca: massa just / ✔ / balla |

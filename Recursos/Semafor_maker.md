@@ -34,8 +34,10 @@ Després mira les mides del fitxer digital.
 
 - [ ] La peça **toca el pla de treball** (tecla **D**).
 - [ ] Forats **agrupats** amb la peça (Ctrl+G) — comprova que foraden de veritat.
-- [ ] Parets d'un mínim de **3 mm** (el llindar de sempre del curs).
-- [ ] Cap peça flotant ni buit invisible per dins.
+- [ ] Parets d'un mínim de **3 mm** (el llindar de sempre del curs). Excepció: les parts que s'han
+      de doblegar, com la llengüeta d'un **clip** (2 mm de gruix i 15 mm de llarg).
+- [ ] Cap peça flotant ni buit **tancat** per dins. Si la vols buida, deixa-la **oberta per dalt**,
+      com un got.
 
 ## 🔴 Llum 3 — Nom normatiu i destí
 

@@ -50,12 +50,13 @@
 
 ## 5. Què avalues tu (i què no)
 
-- **Tu:** el **procés** (CA1: requisits, idees, planificació, iteració), l'**equip, la
+- **Tu:** el **procés** (CA1: requisits, idees, planificació, iteració), el **disseny 2D i 3D** que
+  passa a la teva estació (CA2.1/CA2.2, amb els criteris de la fitxa), l'**equip, la
   documentació i la comunicació** (CA5), l'**ètica digital** (CA6.3) i que **tothom participi
   per igual** (TE). Tot això es veu perfectament des de la teva estació.
 
-- **No tu:** la qualitat tècnica del disseny i la fabricació (CA2, CA3, CA4) i la seguretat de
-  màquines (CA6.1) — això ho avalua el docent Maker.
+- **No tu:** la viabilitat tècnica abans de fabricar (CA2.3), la fabricació i l'immersiu (CA3, CA4),
+  la seguretat de màquines i el material (CA6.1, CA6.2) — això ho avalua el docent Maker.
 
 - Les **rúbriques** de cada SA es passen conjuntament a la coordinació.
 

@@ -9,10 +9,10 @@
 
 <figure style="margin:1.2rem 0;text-align:center">
   <img src="Recursos/imatges/exemple_SA4_medallo.svg" alt="Rajola del rusc amb un medalló d'abella en tres capes al centre: fons groc, cos de l'abella i ales, i ratlles fosques." style="width:100%;max-width:520px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.6rem">
-  <figcaption style="font-size:.9rem;color:var(--ink-soft);margin-top:.4rem">Un medalló 🙂 en capes resolt a Tinkercad: <strong>5 cossos</strong> (fons, cos, dues ales i ratlles) i <strong>1 forat</strong> (l'ull). Cap al cercle de 56 mm de la rajola i s'imprimeix pla i sense suports.</figcaption>
+  <figcaption style="font-size:.9rem;color:var(--ink-soft);margin-top:.4rem">Un medalló de Nivell 2 (en capes) resolt a Tinkercad: <strong>5 cossos</strong> (fons, cos, dues ales i ratlles) i <strong>1 forat</strong> (l'ull). Cap al cercle de 56 mm de la rajola i s'imprimeix pla i sense suports.</figcaption>
 </figure>
 
-**Per què és un bon producte (🌟):**
+**Per què és un bon producte (nota 🌟, i és de Nivell 2):**
 
 - Parteix de **mides reals**: la Laia va mesurar el cercle de la seva rajola (56 mm) i va fer
   el medalló de **54 mm**, amb 1 mm de marge per banda.
@@ -24,7 +24,7 @@
 
 ## 📝 Exemple de fitxa (emplenada)
 - **Mides de la rajola:** 100,2 mm entre costats · DM de 3,1 mm · cercle de 56 mm.
-- **Nivell:** 🙂 en capes.
+- **Nivell:** Nivell 2, en capes.
 - **Cossos:** disc de 54 × 54 × 3 mm (fons) + cos de l'abella (el·lipsoide escalat, +2 mm) + dues
   ales (+2 mm) + ratlles (+1 mm).
 - **Forat:** un cilindre "buit" de 3 mm per a l'ull, agrupat amb el cos.

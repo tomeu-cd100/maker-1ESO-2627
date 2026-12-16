@@ -109,14 +109,16 @@ Marca la contribució principal (●) i secundària (○) de la matèria a cada 
 
 ## 5. Vectors del currículum de Catalunya
 
-> ⚠️ **Verifica la llista i la redacció oficial dels vectors** al Decret 175/2022 (poden actualitzar-se).
+> Els **sis vectors clau** de l'article 3.1 del Decret 175/2022 (text consolidat, vigència des del
+> 08-01-2025). Comprova'n la redacció cada curs: pot actualitzar-se.
 > Indica per a cada vector com s'hi dona resposta i on és l'evidència al material.
 
 | Vector | Com es concreta a l'Aula Maker | Document de referència |
 |--------|--------------------------------|------------------------|
-| Aprenentatge competencial i amb sentit | Reptes/projectes amb producte real (ABP/ABR) | `Programacio_didactica…`, cada `SAx.md` |
+| Aprenentatges competencials | Reptes/projectes amb producte real (ABP/ABR) | `Programacio_didactica…`, cada `SAx.md` |
 | Perspectiva de gènere | Referents diversos STEAM, agrupaments i reptes equitatius | `Equitat_genere_STEAM.md` |
-| Universalitat del currículum (DUA) | Menú base + adaptacions per barrera i per màquina | `DUA_adaptacions_SA.md` |
+| Universalitat del currículum | Menú base + adaptacions per barrera i per màquina | `DUA_adaptacions_SA.md` |
+| Qualitat de l'educació de les llengües | Diari de taller, vocabulari il·lustrat, presentacions a les Fires, suport a l'alumnat nouvingut | `Vocabulari_basic.md` (SA0), `Avaluació/Diari_de_taller.md`, `DUA_adaptacions_SA.md` |
 | Benestar emocional | Cultura de l'error, espai de calma, semàfor, parelles d'ajuda | `Avaluació/Instruments_formatius.md`, `Aprenentatge_cooperatiu.md` |
 | Ciutadania democràtica i consciència global | ODS, drets d'imatge, sostenibilitat, APS | `Interdisciplinarietat_i_APS.md`, PD §10 |
 

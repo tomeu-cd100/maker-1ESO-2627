@@ -31,16 +31,17 @@ a cada requisit, i sumeu.
 ### Pas 3 · Trieu el mecanisme
 
 La vostra solució ha de tenir **una part que es mou**: un **mecanisme**. Trieu-lo del catàleg.
-Com més difícil, més amunt arribeu a la rúbrica.
+El nivell diu si és fàcil o difícil. **No és la nota**: un Nivell 1 que funciona bé **aprova**. Amb un
+Nivell 3 o 4 que funciona podeu arribar més amunt a la rúbrica.
 
 ![Catàleg de mecanismes: gir amb pern, clip a pressió, lliscament i frontissa](../../Recursos/imatges/sa6_mecanismes.svg)
 
 | Nivell | Mecanisme | Per exemple |
 |:---:|---|---|
-| 🌱 | **Gir amb pern** | Una roda que gira (calendari, ruleta) |
-| 🙂 | **Clip a pressió** | Una tapa que fa «clic» |
-| 💪 | **Lliscament** | Un calaix que entra i surt |
-| 🌟 | **Frontissa** | Una tapa que s'obre i es tanca |
+| Nivell 1 | **Gir amb pern** | Una roda que gira (calendari, ruleta) |
+| Nivell 2 | **Clip a pressió** | Una tapa que fa «clic» |
+| Nivell 3 | **Lliscament** | Un calaix que entra i surt |
+| Nivell 4 | **Frontissa** | Una tapa que s'obre i es tanca |
 
 ✅ **Comprova:** el mecanisme és a la fitxa, amb el seu nivell.
 
@@ -48,7 +49,7 @@ Com més difícil, més amunt arribeu a la rúbrica.
 
 Escriviu a la taula de la fitxa cada peça, qui la fa i la seva mida. **Cada membre fa una peça.**
 
-Per exemple: ① base (Lia) · ② roda (Èric) · ③ fletxa (Jana) · ④ penjador (Nil).
+Per exemple: ① base amb el pern (Lia) · ② roda (Èric) · ③ fletxa (Jana) · ④ penjador (Nil).
 
 ✅ **Comprova:** cada membre té **una peça** al seu nom.
 
@@ -62,8 +63,11 @@ Per exemple:
 
 | Unió | Tipus | Peça A (qui) | Peça B (qui) | Mida | Tolerància |
 |---|---|---|---|---|---|
-| base ↔ roda | gir amb pern | base: forat (Lia) | roda: forat (Èric) | pern Ø 8,0 | roda 8,4 (gira) · base 8,2 (fix) |
+| base ↔ roda | gir amb pern | base: pern (Lia) | roda: forat (Èric) | pern Ø 8,0 | roda 8,4 (gira) |
 | roda ↔ fletxa | clip | roda: vora de 3 mm (Èric) | fletxa: clip (Jana) | vora 3,0 | clip obert a 3,2 |
+
+El pern surt de la base: és **part de la peça** de la Lia. Si feu un pern **a part**, apunteu qui el fa.
+Si l'usuari és un nen petit, el pern solt ha de fer **30 mm o més**: no se l'ha de poder empassar.
 
 Les toleràncies les sabeu de la SA4 (el pern i el connector) i de la SA5 (la tira).
 

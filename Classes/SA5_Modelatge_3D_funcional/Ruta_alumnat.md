@@ -9,7 +9,8 @@ Per exemple:
 - un **portabolis** per als teus bolis;
 - un **ganxo** per penjar la motxilla a la taula.
 
-Tu tries l'objecte i el nivell (🌱🙂💪🌟).
+Tu tries l'objecte i el nivell (de l'1, el més fàcil, al 4, el més difícil). El nivell **no és la
+nota**.
 
 En acabar sabràs:
 
@@ -42,8 +43,8 @@ menys de 40 g** i la teva targeta és al kanban.
 
 8. ⑧ [Pràctica 8 · Postprocés i prova (producte)](Practica_8_Postproces_i_prova.md)
 
-🚩 **Final de la Sessió 4:** has provat l'objecte amb la teva cosa, és al rànquing i tens una
-millora per a la v3.
+🚩 **Final de la Sessió 4:** has provat l'objecte amb la teva cosa i tens una millora per a la
+v3.
 
 ## 🏁 Entrega final
 
@@ -55,7 +56,7 @@ millora per a la v3.
    amigable (🌱🙂💪🌟).
 
 > ✅ **Per aprovar n'hi ha prou amb:**
-> - un objecte 🌱 que **encaixa amb una cosa teva**;
+> - un objecte de **Nivell 1** que **encaixa amb una cosa teva**;
 > - la mida clau mesurada i provada amb la tira;
 > - una v2 amb un canvi explicat;
 > - menys d'1 hora i menys de 40 g;
@@ -65,10 +66,10 @@ millora per a la v3.
 
 | Quan | Què | On |
 |---|---|---|
-| S1 | Objecte, nivell, mides, la v1 i la v2, i `ElTeuNom_SA5_tira.stl` | Diari + fitxa + Drive |
-| S2 | La mida bona de la tira, `ElTeuNom_SA5_v2.stl` i captura del laminat | Drive de la SA5 + diari |
+| S1 | Objecte, nivell, mides, la v1 i `ElTeuNom_SA5_tira.stl` | Diari + fitxa + Drive |
+| S2 | La v2 i què has canviat, la mida bona de la tira, `ElTeuNom_SA5_v2.stl` i captura del laminat | Drive de la SA5 + diari |
 | S3 | Fitxa tècnica i rutina d'error | Fitxa + diari |
-| S4 | Foto de l'objecte funcionant, grams al rànquing i la millora per a la v3 | Diari + pissarra |
+| S4 | Foto de l'objecte funcionant i la millora per a la v3 (⭐ grams al rànquing, si vols) | Diari + pissarra |
 
 ## 📚 Per repassar a casa
 

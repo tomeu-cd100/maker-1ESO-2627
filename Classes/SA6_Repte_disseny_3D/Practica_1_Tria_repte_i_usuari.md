@@ -16,7 +16,7 @@
 
 ### Pas 1 · Repartiu els rols
 
-Cada membre de l'equip té un **rol** (una feina):
+Cada membre de l'equip té un **rol** (una feina). En aquesta SA, els rols són:
 
 - ⚙️ **operador/a:** la màquina i el semàfor;
 - 📏 **mesures:** mesura i revisa els números;
@@ -35,7 +35,7 @@ Hi ha 3 tipus de repte:
 - un **joc**: per exemple, un trencaclosques o unes peces d'escacs;
 - una **millora del centre**: per exemple, un porta-cartells o un calendari per a una classe.
 
-![Exemple de solució: un engruixidor de llapis](../../Recursos/imatges/exemple_SA6_agafador.svg)
+![Exemple de solució: un calendari giratori de 4 peces, amb una roda que gira](../../Recursos/imatges/sa6_exemple_calendari.svg)
 
 ✅ **Comprova:** l'equip ha triat **un** tipus de repte.
 

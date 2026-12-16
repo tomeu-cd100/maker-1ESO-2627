@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** una peça 3D que entra a l'osca en cua d'oronella de la rajola i fa una feina.
 
-⏱️ 50 min (ampliació 🌟, fora de la ruta)
+⏱️ 50 min (ampliació de Nivell 4, fora de la ruta)
 
 📦 Chromebook, peu de rei, una rajola, la mostra de connectors de la SA3
 

@@ -35,6 +35,7 @@
 ### Codis ràpids d'observació (per agilitzar)
 - `+` destaca positivament · `-` cal millorar · `!` incidència de seguretat
 - `A` ajuda companys · `B` bloquejat/da, necessita suport · `★` aportació excel·lent
+- Un dia amb pressa, n'hi ha prou amb `+`, `-` i `!`. Els altres tres són opcionals.
 
 ### 🎯 Radar dels invisibles (contra el biaix de visibilitat)
 

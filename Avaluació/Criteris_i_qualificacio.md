@@ -25,7 +25,7 @@ dels productes, el procés i l'actitud al taller.
 
 ## 2·bis. Jerarquia d'instruments (perquè l'avaluació sigui sostenible)
 
-Amb ~25 alumnes i 9 SA, aplicar **tots** els instruments a **totes** les SA no és realista i
+Amb 20 alumnes i 9 SA, aplicar **tots** els instruments a **totes** les SA no és realista i
 acaba degradant-los tots alhora. Prioritzeu així (la matriu del §4 garanteix que cap criteri
 queda sense avaluar):
 
@@ -135,8 +135,8 @@ l'alumnat, a la seva **fitxa** — secció «Com m'avaluaran?» — i a `Avaluac
 | SA1 | Clauer fabricat | Diari, carnet 🔴 | Checklist criteris d'èxit + 2 files clau de la rúbrica | Docents + autoaval. |
 | SA2 | Marcapàgines | Diari, aprofitament de material | Checklist criteris d'èxit + files CA2.1/CA6.2 | Docents + autoaval. |
 | SA3 ⭐ | Rajola hexagonal + bresca d'equip (rusc de la classe) | Mostra de connectors/kerf, presentació, portafoli T1 | **Rúbrica completa** + `Rubrica_producte_final.md` + calibratge i coavaluació | Docents + equip + alumne |
-| SA4 | STL propi (imprès en batch) | Diari amb captures | Checklist criteris d'èxit + fila CA2.2 | Docents + autoaval. |
-| SA5 | Peça funcional impresa | v1→v2 documentada, fitxa tècnica, carnet 🟠 | Checklist + files CA1.4 (iteració) i CA3.2 | Docents + parella (revisió) |
+| SA4 | Medalló 3D (STL propi, imprès en batch) | Connector, diari amb captures | Checklist criteris d'èxit + fila CA2.2 | Docents + autoaval. |
+| SA5 | Peça funcional impresa | v1→v2 documentada, fitxa tècnica, carnet 🟠 | Checklist + files «Funcionalitat» i «Iteració digital» (CA1.4) | Docents + parella (revisió) |
 | SA6 ⭐ | Solució 3D per a usuari real (equip) | Prova amb l'usuari, presentació, portafoli T2 | **Rúbrica completa** + producte final + coavaluació calibrada | Docents + usuari + equip |
 | SA7 | Tour 360 **publicat** | Pla de rodatge, carnet 🟢, drets d'imatge | Checklist + files CA4.1/CA6.3 | Docents + autoaval. |
 | SA8 | Escena VR explorable | Fitxa d'anàlisi crítica, carnet 🔵 | Checklist + files CA4.2/CA4.3 | Docents + autoaval. |

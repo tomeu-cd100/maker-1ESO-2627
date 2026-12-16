@@ -23,7 +23,7 @@ Convenció de capes: TALL = traç vermell (#FF0000), 0.1 mm · GRAVAT = negre (#
     python generador_rajola_hexagonal.py --tipus rajola --format dxf --forat 10 --salida rajola_llisa_forat10_SA4.dxf
 
 SA4 (medalló 3D): la rajola llisa és la del DXF (només contorn). Amb --forat D s'hi afegeix un
-forat central de D mm, al centre del cercle del símbol, per al pern del medalló (nivell 💪).
+forat central de D mm, al centre del cercle del símbol, per al pern del medalló (Nivell 3).
 
 xTool Studio: importa el DXF (surt a mida real). No copiïs i enganxis des d'Inkscape: canvia l'escala.
 

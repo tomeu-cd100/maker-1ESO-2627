@@ -3,7 +3,7 @@
 **Equip:** ______________  **Espais assignats:** ____________________________
 
 ## El repte
-Captureu en 360 i munteu un **tour virtual** del centre, visible amb les ulleres VR.
+Captureu en 360 i munteu un **tour virtual** del centre. Tothom l'ha de poder veure **en pantalla**.
 
 ## Abans de capturar — Ètica i privadesa
 - [ ] Demanem permís per entrar als espais
@@ -28,8 +28,9 @@ Captureu en 360 i munteu un **tour virtual** del centre, visible amb les ulleres
 - Ampliació ⭐: àudio o punts d'informació
 
 ## Visualització
-- Amb ulleres VR per torns (recorda el `Normativa/Protocol_us_VR.md`: temps limitat, neteja,
-  seure si et marejes) **o en pantalla** — explorar el tour a l'ordinador és igual de vàlid.
+- Mireu el tour **en pantalla**: a l'ordinador o al projector.
+- Les ulleres VR són **voluntàries**. Només les fa servir qui té l'edat i l'autorització de la
+  família. Recorda les 4 regles (`Normativa/Protocol_us_VR.md`). La nota és la mateixa.
 
 ## Reflexió
 - Què ha quedat millor del nostre tour? ____________________

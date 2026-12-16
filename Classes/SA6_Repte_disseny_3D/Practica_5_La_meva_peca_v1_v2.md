@@ -27,7 +27,7 @@ Per exemple: l'Èric fa la roda. El forat del mig fa **8,6 mm**, perquè ho diu 
 
 Mira 3 coses:
 
-1. Les parets fan **3 mm o més**.
+1. Les parets fan **3 mm o més**. Només la llengüeta del clip és més prima: fa **2 mm**.
 2. **Res no queda a l'aire.**
 3. La peça fa **menys d'1 hora i menys de 40 g**.
 
@@ -62,7 +62,7 @@ Després, passa a la [Pràctica 6](Practica_6_Imprimim_en_equip.md).
 |-----------|---------|----------------|
 | No sé quin número posar a la unió | No tinc el contracte | Mira la fitxa d'equip. Si dubtes, pregunta al 📏 |
 | Layerling ha perdut el disseny | S'ha esborrat el navegador | Obre l'últim fitxer que vas exportar |
-| La meva peça passa de 40 g | És massa gran o massa plena | Fes-la buida per dins o més petita |
+| La meva peça passa de 40 g | És massa gran o massa plena | Fes-la més petita, o buida per dins i **oberta per dalt**, com un got |
 
 </details>
 

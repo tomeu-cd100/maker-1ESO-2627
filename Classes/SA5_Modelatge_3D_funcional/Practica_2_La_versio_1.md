@@ -43,13 +43,13 @@ Per exemple: el mòbil de l'Ona fa 11,4 mm. La ranura fa **11,8 mm**.
 
 Mira què demana el teu nivell:
 
-- 🌱🙂 **Una sola peça:** afegeix els forats o ganxos del teu nivell. Després, **agrupa-ho** tot.
-- 💪 **Peces planes que s'encaixen:** fes cada peça **plana**, de 3 mm de gruix. Fes una
+- Nivells 1 i 2 · **Una sola peça:** afegeix els forats o ganxos del teu nivell. Després, **agrupa-ho** tot.
+- Nivell 3 · **Peces planes que s'encaixen:** fes cada peça **plana**, de 3 mm de gruix. Fes una
   **ranura fins a la meitat**: en una peça, des de dalt; en l'altra, des de baix. La ranura fa
   el gruix de la peça més 0,2 o 0,4 mm.
-- 💪 **Mòduls:** fes un mòdul amb una **cua d'oronella** a un costat i l'osca a l'altre, com les
+- Nivell 3 · **Mòduls:** fes un mòdul amb una **cua d'oronella** a un costat i l'osca a l'altre, com les
   rajoles del rusc.
-- 🌟 **Una part que es mou:** fes-la a part. Deixa **0,4 mm d'aire** al voltant.
+- Nivell 4 · **Una part que es mou:** fes-la a part. Deixa **0,4 mm d'aire** al voltant.
 
 Per exemple: dues peces de 3 mm → ranures de **3,4 mm**.
 

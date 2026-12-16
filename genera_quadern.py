@@ -95,7 +95,8 @@ ws["A3"] = ("Com fer-la: inseriu una taula dinàmica sobre Carnets (files: alumn
 ws["A5"] = "Total d'usos de làser T1 del grup:"
 ws["C5"] = "=SUM(Carnets!F2:F21)"
 ws["A6"] = "Alumnes amb ZERO usos de cap màquina al T1:"
-ws["C6"] = '=COUNTIFS(Carnets!F2:F21,0,Carnets!I2:I21,0)'
+# cel·la buida = 0 usos: COUNTIFS(...,0) no la comptaria
+ws["C6"] = '=SUMPRODUCT((Carnets!A2:A21<>"")*(Carnets!F2:F21=0)*(Carnets!I2:I21=0))'
 ws["A8"] = ("Pregunta clau: hi ha alumnes que no han operat mai res? El repartiment reflecteix "
             "el grup o el biaix «ell talla / ella documenta»? → correcció via criteri d'ordre "
             "del kanban (vegeu Equitat_genere_STEAM.md §3·bis).")

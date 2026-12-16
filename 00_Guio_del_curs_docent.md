@@ -15,6 +15,10 @@
 
 ## El ritme setmanal invariant (val per a totes les sessions)
 
+> ⏱️ **Enguany: dimarts 1 h + dijous 1 h.** Aquesta taula és per a una sessió de 2 h. Partida en dos
+> dies: dimarts, torn 1 · dijous, torn 2; cada hora, 5' d'obertura i 5' de diari. Detall:
+> `00_Diari_de_classe_docent.md`, «Com llegir cada fitxa».
+
 | Moment | Què passa | On està explicat |
 |--------|-----------|-------------------|
 | **0-10'** | Obertura conjunta: 🎯 *feed-forward* (si comença SA) + pregunta guia + criteris d'èxit + 🧭 Gran Idea | `Avaluació/Instruments_formatius.md` §1 |
@@ -33,8 +37,8 @@ l'alumnat escriu el seu 🎯 al diari. **En tancar cada trimestre:** vegeu «fit
 ### SA0 · setmanes 1-2 — Punt de partida (`Classes/SA0_Punt_de_partida/SA0.md`)
 | Setm. | Abans | Sessió | En acabar |
 |:--:|-------|--------|-----------|
-| 1 | Imprimir: fitxes SA0, material de la **dinàmica de cohesió** (bingo maker, `Dinamica_cohesio_grup.md`). Vídeo activador i pòster de les Grans Idees. | Benvinguda → mapa del curs → recorregut taller (Veig-Penso-Em pregunto) → **dinàmica de cohesió de grup** → com funciona tot (passaport, diari, avaluació, web) → 1r diari | **Avui no es formen equips**: només cohesió de grup-classe |
-| 2 | Imprimir: contracte, passaports, material de la **gimcana** (escenes fotografiades!), avaluació 0. Quadern digital creat. | Grups aleatoris ràpids → **gimcana** + signatura del contracte → **avaluació 0** → diari | Buidar l'avaluació 0 a la graella C → **formar grups A/B i equips T1** (s'usen a la SA1). Res no es qualifica. |
+| 1 | Imprimir: fitxes SA0, passaports, material de la **dinàmica de cohesió** (bingo maker, `Dinamica_cohesio_grup.md`). Vídeo activador i pòster de les Grans Idees. | Benvinguda → mapa del curs → recorregut taller (Veig-Penso-Em pregunto) → **dinàmica de cohesió de grup** → com funciona tot (passaport, diari, avaluació, web) → 1r diari | **Avui no es formen equips**: només cohesió de grup-classe |
+| 2 | Imprimir: contracte, material de la **gimcana** (escenes fotografiades!), avaluació 0. Quadern digital creat. | Grups aleatoris ràpids → **gimcana** + signatura del contracte → **avaluació 0** → diari | Buidar l'avaluació 0 a la graella C → **formar grups A/B i equips T1** (s'usen a la SA1). Res no es qualifica. |
 
 ### SA1 · setmanes 3-5 — El clauer (`Classes/SA1_Benvinguts_Aula_Maker/SA1.md`)
 > 💻 Les setmanes 3 i 4 de curs l'alumnat **encara no té ordinador**: la sessió de la setmana
@@ -67,25 +71,25 @@ l'alumnat escriu el seu 🎯 al diari. **En tancar cada trimestre:** vegeu «fit
 ### SA4 · setmanes 14-16 — Del 2D al 3D (`Classes/SA4_Del_2D_al_3D/SA4.md`)
 | Setm. | Abans | Sessió | En acabar |
 |:--:|-------|--------|-----------|
-| 14 | Comptes Tinkercad de classe | Pensament 3D + interfície + reptes guiats | Seguiment |
-| 15 | — | Forats i agrupacions (reptes de `Reptes/Reptes_3D.md`) | Seguiment |
-| 16 | PLA carregat, placa neta | Disseny lliure (⏸️ mínim: 3 cossos+1 forat exportat) → **batch de placa** de mostres | STL amb noms a Drive → checklist → progrés |
+| 14 | Comptes Tinkercad; rajoles del rusc i peus de rei; quadern del T2 | 👥 Mesurar el rusc (①) + disc de 56 mm (②). Dimarts 8 de desembre, festiu | Seguiment |
+| 15 | Impressió de mostra; mostra de perns | 🔁 Aula: cos + forat (③) · Maker: demo P2S + connector del rusc (④) | Imprimir i provar un connector abans de la placa |
+| 16 | PLA carregat, placa neta | 🔁 El meu medalló (⑤, ⏸️ mínim: Nivell 1 exportat) → **batch de placa** (⑥) | STL amb noms a Drive → checklist → progrés |
 
-### SA5 · setmanes 17-20 — Peça útil (`Classes/SA5_Modelatge_3D_funcional/SA5.md`)
+### SA5 · setmanes 17-20 — Una peça per a tu (`Classes/SA5_Modelatge_3D_funcional/SA5.md`)
 | Setm. | Abans | Sessió | En acabar |
 |:--:|-------|--------|-----------|
-| 17 | Regles i peus de rei; banc de problemes-tipus | Mesurar la realitat → modelar v1 → **revisió per parelles → v2** (⏸️ mínim: mides+v1) | Seguiment |
-| 18 | Kanban a la paret | Laminat (límits < 1 h/< 40 g!) → **checkpoint carnet 🟠** → cua per batches de placa | Kanban al dia; plaques fora d'horari |
+| 17 | Peus de rei; que portin la cosa que ha d'encaixar | 👥 Medalló a la rajola → mida clau + **tira de toleràncies** (①) → v1 (②) (⏸️ mínim: tira+v1) | Imprimir totes les tires |
+| 18 | Tires impreses; kanban a la paret | 🔁 Aula: **revisió per parelles → v2** (③) · Maker: prova de la tira (④) + laminat (⑤, límits < 1 h/< 40 g!) → **checkpoint carnet 🟠** → cua per batches de placa | Kanban al dia; plaques fora d'horari |
 | 19 | Impressions en marxa | Seguiment de primera capa + treball paral·lel (reptes/museu/projecte personal) | Kanban |
-| 20 | Alicates, llimes | Postprocés → prova de funcionalitat → galeria | Checklist + fitxa tècnica → progrés |
+| 20 | Alicates, llimes, **ulleres de protecció** | Postprocés → prova de funcionalitat (⑧) → galeria | Checklist + fitxa tècnica → progrés |
 
 ### SA6 · setmanes 21-25 — ⭐ Repte amb usuari real (`Classes/SA6_Repte_disseny_3D/SA6.md`)
 | Setm. | Abans | Sessió | En acabar |
 |:--:|-------|--------|-----------|
-| 21 | Catàleg de reptes; contactar usuaris reals si APS | Tria + **empatia i requisits** + pla amb signatura de peça | Validar plans |
-| 22 | — | Modelatge per membre + revisió conjunta → v2 (⏸️ mínim: cada peça imprimible) | Validació docent |
-| 23 | Kanban; **invitacions de la Fira T2 enviades** | Laminat + batches + impressió | Plaques fora d'horari |
-| 24 | Usuari disponible! | Muntatge + **prova amb l'usuari** + iteració | Evidència del feedback |
+| 21 | Catàlegs de reptes i de mecanismes; contactar usuaris reals si APS | Tria (①) + **requisits amb números** (②) + mecanisme i **contracte** (③) | Validar contractes |
+| 22 | Placa reservada per a provetes | **Proveta** (④) → contracte v2 → cadascú la seva peça, v1 → v2 (⑤) (⏸️ mínim: cada peça imprimible) | Validació docent |
+| 23 | Kanban; **invitacions de la Fira T2 enviades** | Laminat + batches + impressió (⑥) · full de proves a punt | Plaques fora d'horari |
+| 24 | Usuari disponible!; **ulleres de protecció** | **Integració** + **full de proves amb l'usuari** (⑦) + millora | Fulls de proves i d'integració |
 | 25 | Espai de la Fira a punt | 🎪 **Fira de mostres T2 amb famílies** + coavaluació + **Tancament T2** (⏹️ fites) | **Rúbrica completa** → progrés + valoració T2 |
 
 ## 3r TRIMESTRE — Immersiu + projecte final
@@ -94,13 +98,13 @@ l'alumnat escriu el seu 🎯 al diari. **En tancar cada trimestre:** vegeu «fit
 | Setm. | Abans | Sessió | En acabar |
 |:--:|-------|--------|-----------|
 | 26 | Càmera carregada, targeta buida; permisos d'espais | Concepte 360 + **checkpoint carnet 🟢** + pla de rodatge per equips | Validar plans de rodatge |
-| 27 | Full de reserva de torns | **Captura per torns de ~12'** + estacions (guió, selecció, reptes) (⏸️ mínim: 2 espais/equip) | Imatges transferides i triades |
-| 28 | Espai web/QR preparat (ets el TIC!) | Muntatge del tour → **PUBLICACIÓ** → visualització VR per torns | Checklist → progrés |
+| 27 | Full de reserva de torns | **Captura per torns de ~15'** + estacions (guió, selecció, reptes) (⏸️ mínim: 2 espais/equip) | Imatges transferides i triades |
+| 28 | Espai web/QR preparat (ets el TIC!) | Muntatge del tour → **PUBLICACIÓ** → visualització en pantalla (ulleres: complement) | Checklist → progrés |
 
 ### SA8 · setmanes 29-30 — Escena VR (`Classes/SA8_Explorem_la_VR/SA8.md`)
 | Setm. | Abans | Sessió | En acabar |
 |:--:|-------|--------|-----------|
-| 29 | Ulleres carregades i netes (microfibra!); fitxa §8 protocol VR omplerta | Protocol + **checkpoint carnet 🔵** + exploració per estacions (5 rondes ~10') + debat + tria del tema | Fitxes d'anàlisi recollides |
+| 29 | Experiències provades en pantalla; ulleres netes (microfibra!); fitxa §8 del protocol VR (l'omple el docent) | Protocol + **checkpoint carnet 🔵** + exploració **en pantalla** per estacions; ulleres només amb edat i autorització + debat + tria del tema | Fitxes d'anàlisi recollides |
 | 30 | Comptes CoSpaces | Demo → construcció (⏸️ mínim: 3-4 objectes explorables) → visualització creuada → galeria | Checklist → progrés |
 
 ### SA9 · setmanes 31-35 — ⭐ FIRA (`Classes/SA9_Projecte_final/SA9.md`)
@@ -108,7 +112,7 @@ l'alumnat escriu el seu 🎯 al diari. **En tancar cada trimestre:** vegeu «fit
 |:--:|-------|--------|-----------|
 | 31 | Data de la Fira reservada i convidats avisats | Pla de projecte per equips (fabricació + immersiu + rols) | **Validar el pla** (document) |
 | 32 | Màquines a punt | Disseny i fabricació (⏸️ mínim: objecte principal enviat) | Batches/cua en marxa |
-| 33 | — | Component immersiu (tour/escena) | Seguiment |
+| 33 | **Invitacions de la Gran Fira** | Component immersiu (tour/escena) | Seguiment |
 | 34 | Material de retolació | Muntatge de l'estand + assaig de presentació | Seguiment |
 | 35 | Aforament de l'aula Maker organitzat (grups ≤10) | 🎪 **FIRA AULA MAKER** + coavaluació + **tancament de curs** (portafoli + retorn de l'avaluació 0: «mira les teves respostes de setembre») | **Rúbrica completa** + portafoli + valoració T3 + columna «Global curs» + memòria final |
 

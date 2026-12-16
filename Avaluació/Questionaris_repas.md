@@ -197,12 +197,12 @@
    - Queda massa fort.
    - No es pot tallar.
    💡 *El tall surt més ample del dibuixat: sense preveure el kerf, l'encaix balla.*
-3. Per què la ranura es dissenya una mica més estreta que el gruix del material?
+3. Per què provem 4 connectors de mides diferents abans de tallar el rusc?
    - Per error.
-   - **Perquè la làser es menja material (kerf) i així l'encaix queda ferm.** ✔️
-   - Per gastar menys fusta.
-   - Perquè és més ràpid de tallar.
-   💡 *Ranura una mica més estreta + kerf que eixampla = encaix ferm.*
+   - **Per trobar el kerf: el connector bo entra amb el polze i no cau.** ✔️
+   - Per gastar més fusta.
+   - Perquè cada color és diferent.
+   💡 *La mostra és petita i ràpida: t'estalvia tallar malament el rusc sencer.*
 4. L'ordre del procés tecnològic és…
    - Fabricar → pensar → dibuixar.
    - **Necessitat → idea → disseny → fabricació → millora.** ✔️
@@ -221,12 +221,12 @@
    - Copiar el disseny d'un altre equip.
    - Esborrar el fitxer.
    💡 *Iterar = provar, detectar què falla i fer la versió millorada: el cor del disseny.*
-7. Una unió per encaix…
+7. El connector de cua d'oronella del rusc…
    - Necessita cola sempre.
-   - **Uneix peces amb pestanyes i ranures ajustades al gruix del material, sense cola.** ✔️
+   - **Uneix dues rajoles sense cola: és més ample als extrems i no surt estirant.** ✔️
    - Només funciona amb metall.
    - És un tipus de gravat.
-   💡 *Pestanyes i ranures a mida del gruix del material: unió ferma sense cola.*
+   💡 *L'osca és més ampla per dins que a la vora: el connector queda agafat.*
 8. Els rols d'equip (i la seva rotació) serveixen per…
    - Que mani sempre el mateix.
    - **Que tothom tingui una responsabilitat clara i tothom passi per tot.** ✔️
@@ -268,22 +268,22 @@
    💡 *.STL és el format que el laminador entén.*
 6. El model d'aquesta SA ha de tenir…
    - Un sol cub gegant.
-   - **≥3 cossos i ≥1 forat, màxim ~50 mm.** ✔️
+   - **≥3 cossos i ≥1 forat, com a màxim 56 mm.** ✔️
    - Com a mínim 20 peces.
    - Colors ben triats.
-   💡 *≥3 cossos + ≥1 forat i màxim ~50 mm: els límits que fan possible el batch.*
+   💡 *≥3 cossos + ≥1 forat i màxim 56 mm: així el medalló cap al cercle de la rajola i a la placa.*
 7. Per què el model s'ha d'imprimir pla i sense suports?
    - Perquè quedi més bonic.
    - **Perquè entri al batch de placa amb els dels companys: menys temps i material.** ✔️
    - Perquè Tinkercad no en sap més.
    - És una superstició.
    💡 *Pla i sense suports = entra a la placa compartida: menys temps i menys material.*
-8. Escalar "amb sentit" vol dir…
-   - Fer-ho tot el més gran possible.
-   - **Comprovar les mides reals (amb regle) i mantenir les proporcions.** ✔️
-   - Duplicar la peça.
-   - Girar-la 90 graus.
-   💡 *Escalar amb sentit = mides reals comprovades amb regle i proporcions mantingudes.*
+8. Fas dos connectors del rusc: un de 15 mm i un de 14,6 mm. Per què?
+   - Perquè un és de recanvi.
+   - **Per provar quin entra bé a l'osca: cal una mica de joc.** ✔️
+   - Perquè la impressora només fa mides parells.
+   - Perquè un és més bonic.
+   💡 *Una peça de la mateixa mida que el forat no hi entra: proves i tries.*
 
 ### SA5 — Impressió 3D funcional
 
@@ -329,12 +329,12 @@
    - El volum de l'altaveu.
    - Res: ja s'apanya sola.
    💡 *Si la primera capa s'enganxa bé, la resta va sola; si no, espagueti.*
-8. La tolerància és…
-   - Un error de disseny.
-   - **El petit marge de mida que cal perquè dues peces encaixin de veritat.** ✔️
-   - La paciència del docent.
-   - Un paràmetre del color.
-   💡 *La impressió mai és exacta: sense marge, dues peces "perfectes" no encaixen.*
+8. Per a què serveix la tira de toleràncies?
+   - Per decorar la peça.
+   - **Per provar tres mides (+0,2 / +0,4 / +0,6 mm) i triar la que entra i no balla.** ✔️
+   - Per mesurar la temperatura.
+   - Per gastar el filament vell.
+   💡 *La tolerància és el petit marge perquè dues peces encaixin. La tira et diu quin marge va bé.*
 
 ### SA6 — Disseny centrat en l'usuari
 
@@ -344,18 +344,18 @@
    - Copiar solucions d'internet.
    - Acabar el primer.
    💡 *Empatitzar = observar i escoltar l'usuari: la necessitat real, no la imaginada.*
-2. Els requisits del vostre disseny surten de…
-   - El que l'equip troba més fàcil.
-   - **El que l'usuari necessita (entrevista i observació).** ✔️
-   - La primera idea que surt.
-   - El color favorit de l'equip.
-   💡 *Els requisits surten de l'entrevista i l'observació, no del que és fàcil de fer.*
-3. Per què repartim les peces en un calendari d'impressió?
-   - Per fer bonic.
-   - **Perquè la impressora és el coll d'ampolla: cal planificar la cua.** ✔️
-   - Perquè ho diu el conserge.
-   - Per imprimir-ho tot l'últim dia.
-   💡 *La impressora és el coll d'ampolla: la cua es planifica o algú es queda sense peça.*
+2. Quin d'aquests requisits està ben escrit?
+   - «Ha de ser fàcil.»
+   - **«Es fa girar amb un dit, 10 vegades de 10.»** ✔️
+   - «Ha de ser bonic.»
+   - «Ha d'agradar a l'equip.»
+   💡 *Un bon requisit surt de l'usuari i porta un número: així el pots provar (✔ o ✘).*
+3. Què és una proveta?
+   - La peça final, però pintada.
+   - **Una prova petita, només de les unions, per veure si encaixen.** ✔️
+   - Un full amb la nota.
+   - Un tipus de filament.
+   💡 *La proveta gasta poc i avisa aviat: si no encaixa, es corregeix el contracte.*
 4. Cada peça de l'equip ha de complir…
    - **Menys d'1 h i menys de 40 g.** ✔️
    - Més de 2 hores.
@@ -379,7 +379,7 @@
    - **Un conjunt de peces coordinades que encaixen entre elles.** ✔️
    - Un tipus de filament.
    - Una reunió d'equip.
-   💡 *Assemblatge = peces coordinades que encaixen: cal la mida comuna acordada abans.*
+   💡 *Assemblatge = peces coordinades que encaixen: cal el contracte d'interfície (tipus d'unió, mida i tolerància).*
 8. Comunicar l'impacte de la solució vol dir explicar…
    - Quant hem trigat.
    - **Què millora en la vida de l'usuari real.** ✔️
@@ -560,12 +560,12 @@
    - La fusta era massa fina.
    - Les lletres eren massa petites.
    💡 *El vermell (tall) que queda solt cau; el gravat negre no cau mai.*
-3. En Pau dissenya una ranura de 3 mm exactes per a fusta de 3 mm, i l'encaix queda fluix. Per què?
+3. En Pau talla un connector amb la mateixa mida exacta que l'osca, i li queda fluix. Per què?
    - Ha mesurat malament la fusta.
-   - **La làser es "menja" material en tallar (kerf): la ranura es dissenya una mica més estreta.** ✔️
+   - **La làser es "menja" material en tallar (kerf): el connector es dibuixa una mica més gran.** ✔️
    - La fusta s'ha encongit.
    - Els encaixos sempre queden fluixos.
-   💡 *El kerf fa el tall més ample: la ranura es dissenya més estreta que el material.*
+   💡 *El kerf aprima el connector i eixampla l'osca: per això el connector es dibuixa més gran.*
 4. Obres el teu fitxer i la peça és diminuta a la previsualització de la làser. El sospitós número 1 és…
    - El fitxer és massa vell.
    - **El document estava en píxels en lloc de mil·límetres.** ✔️
@@ -617,18 +617,18 @@
    - Pintar el forat de negre.
    - Fer el cilindre més alt.
    💡 *El forat només buida quan AGRUPES peça + forat.*
-2. La peça queda flotant sobre el pla de treball. La manera ràpida de baixar-la és…
-   - Arrossegar-la a ull.
-   - **Seleccionar-la i prémer la tecla D (drop).** ✔️
-   - Reiniciar Tinkercad.
-   - Girar-la 180°.
-   💡 *D de "drop": la peça baixa al pla de treball.*
-3. Per passar el model a la impressora, l'exportes en…
-   - .SVG
-   - **.STL** ✔️
-   - .JPG
-   - .DOCX
-   💡 *.STL per imprimir (com .SVG per a la làser).*
+2. L'Ona fa la base i en Biel, la roda. Com saben que encaixaran sense mirar la peça de l'altre?
+   - Ho proven quan tot està imprès.
+   - **Escriuen un contracte: quina unió és, quina mida té i quina tolerància.** ✔️
+   - Fan les dues peces de la mateixa mida exacta.
+   - Hi posen cola.
+   💡 *Tothom mira el contracte: tipus d'unió, mida i tolerància.*
+3. La vostra solució té una roda que gira i una tapa que fa clic. Com es diu la part que es mou?
+   - Farciment.
+   - **Mecanisme.** ✔️
+   - Brim.
+   - Kanban.
+   💡 *Un mecanisme és una part que es mou: gir, clip, lliscament o frontissa.*
 4. Bambu Studio et marca 1 h 20 min i 55 g. Què toca?
    - Imprimir igualment, què vols fer-hi.
    - **Iterar: reduir mida/farciment fins a complir el límit del curs (< 1 h i < 40 g).** ✔️
@@ -643,10 +643,10 @@
    💡 *≥3 mm de paret: el llindar del curs perquè la peça no es trenqui.*
 6. Vols que un llapis de Ø8 mm entri en un forat de la teva peça. El forat es dissenya de…
    - 8 mm exactes.
-   - **~8,5 mm: tolerància perquè encaixi de veritat.** ✔️
+   - **8,4 mm (o el que et digui la teva tira): tolerància perquè encaixi.** ✔️
    - 7,5 mm ben ajustat.
    - 12 mm, com més gran millor.
-   💡 *El forat una mica més gran que l'objecte (~0,5 mm de marge) o no hi entrarà.*
+   💡 *El forat, una mica més gran que l'objecte (+0,2 a +0,6 mm). La tira et diu quant.*
 7. Les vores de la peça s'aixequen de la placa (warping). El moment crític que calia vigilar era…
    - L'última capa.
    - **La primera capa (adherència: placa neta, brim si cal).** ✔️

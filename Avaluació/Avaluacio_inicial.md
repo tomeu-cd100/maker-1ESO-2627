@@ -47,7 +47,7 @@ Petit repte sense ensenyar res abans, per observar punts de partida (no es quali
 - **Esbós:** "Dibuixa en paper una idea per a un clauer amb el teu nom" → observa creativitat i
   noció d'espai/mesura.
 
-- **Exploració:** obrir Inkscape i fer una forma + escriure el nom → observa familiaritat digital.
+- **Exploració** (a partir de la **setmana 4**: a la SA0 encara no hi ha ordinadors): obrir Inkscape i fer una forma + escriure el nom → observa familiaritat digital.
 
 ## C) Graella de buidatge per al docent
 | Alumne/a | Exp. digital (1-4) | Exp. fabricació (1-4) | Visió espacial (1-4) | Actitud/persev. (1-4) | Treball equip (1-4) | Notes / NESE |

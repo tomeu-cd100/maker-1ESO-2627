@@ -27,10 +27,9 @@
 
 - [ ] **20 Passaports maker** (A5, 2 per full; plastificats aguanten el curs).
 - [ ] **20 quaderns del diari de taller T1** (16 pàgines = 8 fulls a doble cara, grapats:
-  `web_assets/impressos/diari_taller_T1.html`) — el diari és en paper fins que aprenguin a
-  fer el portafoli digital a Tecnologia (final del T1). Els quaderns del **T2 i T3**
-  (`diari_taller_T2.html`, `diari_taller_T3.html`) s'imprimeixen al desembre/març i **només
-  per a qui segueixi en paper** (opció DUA / pla B).
+  `web_assets/impressos/diari_taller_T1.html`). El quadern del **T2** (`diari_taller_T2.html`,
+  setmanes 14-25) s'imprimeix al desembre **per a tothom**; el del **T3** (`diari_taller_T3.html`),
+  al març, per a qui segueixi en paper.
 
 - [ ] **2 pòsters de les 5 Grans Idees** (un per a l'aula Maker, un per a l'estudi de disseny).
 - [ ] **Calendari visual del curs** (3 pòsters A4 apaïsats, un per trimestre): imprimir T1 al
@@ -65,14 +64,16 @@
   **microfibra per a les lents VR** + tovalloletes per a la interfície facial, funda/càrrega
   de les ulleres.
 
-- [ ] **Muntar el banc d'imatges per vectoritzar** (SA2, setmanes 5-6): 10-15 imatges
+- [ ] **Muntar el banc d'imatges per vectoritzar** (SA2, setmanes 6-8): 10-15 imatges
   rasteritzades **simples, d'alt contrast i lliures de drets** (siluetes d'animals, icones,
   escuts…) a la carpeta `SA2/banc_imatges/` del Drive. Les **fonts verificades, els criteris
   de tria i el flux** són a `Recursos/Enllacos_i_tutorials.md` §«Banc d'imatges per
   vectoritzar». És el material de la demo de vectorització (`Recursos/Guions_de_demo.md` §3)
   i el pla B de qui no se'n surt amb la imatge pròpia (el ⏸️ mínim de la SA2 hi compta).
 
-- [ ] Comptes de classe: **Tinkercad** i **CoSpaces Edu**; XCS i Bambu Studio actualitzats.
+- [ ] **Qüestionaris de repàs SA3-SA6, T1 i T2**: passar els canvis de `Avaluació/Questionaris_repas.md`
+  al generador (`crear_questionaris_repas_maker.js`) i actualitzar els Forms de Classroom.
+- [ ] Comptes de classe: **Tinkercad** i **CoSpaces Edu** (ara, Delightex Edu); XCS i Bambu Studio actualitzats.
 
 - [ ] **Completar els enllaços del centre** a `Recursos/00_Index_recursos.md` (model de càmera
   360, comptes Tinkercad/CoSpaces, canals de tutorials del centre) — la web els mostra com a
@@ -87,8 +88,8 @@
   enviar-les (afegiu-hi l'enllaç de la web i la pàgina Famílies).
 
 - [ ] **Ajustar la temporització** al calendari real del centre (festius, sortides) —
-  atenció: **ja no hi ha coixí de juny** (la SA0 de 2 setmanes l'absorbeix); la Gran Fira és la
-  setmana 35. Si el calendari ho permet, mireu de guanyar una **36a setmana** de marge.
+  la Gran Fira és la setmana 35 (1-3 de juny de 2027) i queden unes **2 setmanes de marge** fins al
+  21 de juny. Falta descomptar-hi els **festius locals i els dies de lliure disposició**.
 
 - [ ] **Reservar les 3 dates de la Fira trimestral** al calendari del centre (setmanes 13,
   25 i 35) i anunciar-les a la carta d'inici de curs — la Fira és trimestral per portar les

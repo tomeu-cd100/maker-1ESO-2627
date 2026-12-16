@@ -36,8 +36,8 @@ Calcula sempre: **temps per peça × nre. d'alumnes del torn vs. minuts reals de
 ## 2. Quatre estratègies (combina-les)
 
 ### A) Batch / *nesting* (làser) — la que més temps estalvia
-- **Col·loca molts dissenys en una sola planxa i fes una única passada.** 25 clauers junts =
-  una passada de pocs minuts, en comptes de 25 passades.
+- **Col·loca molts dissenys en una sola planxa i fes una única passada.** 20 clauers junts =
+  una passada de pocs minuts, en comptes de 20 passades.
 
 - A Inkscape/XCS: cada alumne/a lliura el seu disseny en una **mida i posició acordades**; el
   docent (o l'equip de "preparació de planxa") els munta en una sola làmina.
@@ -47,8 +47,8 @@ Calcula sempre: **temps per peça × nre. d'alumnes del torn vs. minuts reals de
 
 ### B) Batch de placa (impressió 3D) — el "nesting" de la impressora
 - **Agrupa 4–8 peces petites de diversos alumnes en una sola placa** i llança-les com una única
-  impressió. La placa de la P2S (256×256 mm) admet pràcticament tots els clauers de SA4 en
-  **2–3 plaques**, i les peces petites de SA5 en 4–6 tandes.
+  impressió. La placa de la P2S (256×256 mm) admet pràcticament tots els medallons de SA4 en
+  **2 plaques** (12-16 per placa), i les peces petites de SA5 en 4–6 tandes.
 
 - Com fer-ho a Bambu Studio: importa els STL a un mateix projecte, **Organitza automàticament**
   (*Arrange*) i revisa que cap peça no necessiti suports que toquin una altra. Anota al kanban
@@ -61,7 +61,7 @@ Calcula sempre: **temps per peça × nre. d'alumnes del torn vs. minuts reals de
   es rellança sense la peça problemàtica. Explica-ho a l'alumnat: és un motiu més per validar
   la **imprimibilitat** abans d'enviar (vegeu la revisió v1→v2 a SA5).
 
-- Converteix "25 impressions individuals impossibles" en **3–6 tandes viables** (algunes fora
+- Converteix "20 impressions individuals impossibles" en **3–6 tandes viables** (algunes fora
   d'horari) i fa complible el compromís d'equitat de la cua (C).
 
 ### C) Cua d'impressió 3D visible (kanban)
@@ -144,11 +144,10 @@ Al 3r trimestre la mateixa matemàtica s'aplica a uns altres recursos escassos:
 | Recurs | Disponible | Demanda típica (torn de 10) | Conclusió |
 |--------|-----------|----------------|-----------|
 | Càmera 360 | **1** | ~3 equips per torn a SA7 (torn de 50') | ~**15 min de càmera per equip**: cal reserva de torns i treball paral·lel |
-| Ulleres VR | **5** | 10 alumnes per torn (`Normativa/Protocol_us_VR.md`) | **parelles usuari-guia perfectes** (5 parelles): 2–3 rondes de ~12' en un torn de 50' |
+| Ulleres VR (complement) | **5** | Només qui té l'edat i l'autorització (`Normativa/Protocol_us_VR.md` §1) | La **pantalla** és la via principal i no fa cua. Amb ulleres: parella usuari-guia, rondes de ~10' |
 
-> 👥 El desdoblament (torns de 10, `Codocencia_desdoblament.md`) fa que 5 ulleres per a 10
-> alumnes surtin a **parella usuari-guia** exacta — just el que demana el protocol. Amb el grup
-> sencer de 20, dobleu les rondes o feu servir més la pantalla.
+> 👥 Tothom fa la mateixa experiència **en pantalla**, per parelles. Qui pot fer servir ulleres ho fa
+> dins d'aquest mateix temps, sempre amb un company de guia. El producte i la nota no en depenen.
 
 ### Rotació per estacions (la clau del 3r trimestre)
 Organitza la sessió en **estacions simultànies** per les quals roten els equips amb temps fixat
@@ -160,16 +159,16 @@ Organitza la sessió en **estacions simultànies** per les quals roten els equip
   (`Reptes/Reptes_immersius_360_VR.md`). Full de **reserva de torns** públic (com el kanban):
   cap equip surt a capturar sense pla escrit.
 
-- **SA8, exploració VR (torn de 50' ≈ 2–3 rondes de ~12'):** 5 alumnes amb ulleres (un guia per
-  parella, vegeu el protocol); la resta a les estacions: *fitxa d'anàlisi crítica* · *exploració
-  de l'experiència en pantalla* · *preparació del debat* · *primeres proves amb CoSpaces*.
+- **SA8, exploració VR (torn de 50', rondes de ~10'):** exploració de l'experiència **en pantalla**
+  per parelles · *fitxa d'anàlisi crítica* · *preparació del debat* · *primeres proves amb
+  CoSpaces*. Complement: ulleres, amb guia, per a qui té l'edat i l'autorització.
 
 - Encadena la rotació amb el **carnet de màquina** (`Normativa/Carnet_de_maquina.md`): el primer
   torn de cada equip inclou el checkpoint de càmera/VR.
 
 > ⚠️ El mateix principi d'**equitat** que a la fabricació: registra qui ha passat per la càmera
-> i per les ulleres; qui no hi ha passat té **prioritat** la sessió següent. L'alternativa en
-> pantalla no és un càstig: a la VR és la **via principal** si el model d'ulleres ho requereix
+> i, si en fa servir, per les ulleres; qui no hi ha passat té **prioritat** la sessió següent. A la VR,
+> la pantalla no és un càstig: és la **via principal**
 > (vegeu `Normativa/Protocol_us_VR.md` §1).
 
 ---
