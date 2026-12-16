@@ -393,9 +393,9 @@ rajola** (rajola llisa: `Recursos/Plantilles_disseny/rajola_hexagonal_SA3.dxf`, 
 una); equips T2 anunciats; retorn del tiquet T1 preparat.
 **📅 Enguany:** el dimarts 8 de desembre és festiu i només hi ha la sessió de dijous. Fes l'obertura
 curta i les pràctiques ① i ②. El que falti del disc (②) es recupera a l'obertura de la setmana 15.
-**📔 Quadern del T2:** reparteix-lo avui (setmanes 14-25). Si ja el tens imprès, pot dur les cares
-velles (😟🙂😀🤩) i els nivells de producte amb 🌱🙂💪🌟. Avisa'n a classe: «🌱🙂💪🌟 són per a la
-**nota**; el producte té **Nivell 1, 2, 3 o 4**, i un Nivell 1 ben fet aprova».
+**📔 Quadern del T2:** reparteix-lo avui (setmanes 14-25; si no hi ets a temps, a la setmana 15).
+Recorda a classe: «🌱🙂💪🌟 són per a la **nota**; el producte té **Nivell 1, 2, 3 o 4**, i un Nivell 1
+ben fet aprova».
 **▶️ Obertura (10'):** retorn del tiquet del T1 («ens heu dit que els projectes eren massa
 iguals: ara canviem la manera de començar») + repte: «fes que la teva cel·la surti de la paret».
 Qui no té rajola: «el teu medalló serà el teu símbol».

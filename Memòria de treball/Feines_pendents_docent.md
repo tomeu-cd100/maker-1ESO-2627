@@ -71,8 +71,8 @@
   vectoritzar». És el material de la demo de vectorització (`Recursos/Guions_de_demo.md` §3)
   i el pla B de qui no se'n surt amb la imatge pròpia (el ⏸️ mínim de la SA2 hi compta).
 
-- [ ] **Qüestionaris de repàs SA3-SA6, T1 i T2**: passar els canvis de `Avaluació/Questionaris_repas.md`
-  al generador (`crear_questionaris_repas_maker.js`) i actualitzar els Forms de Classroom.
+- [x] **Qüestionaris de repàs SA3-SA6, T1 i T2**: generador i Forms de Google al dia amb
+  `Avaluació/Questionaris_repas.md` (16-12-2026).
 - [ ] Comptes de classe: **Tinkercad** i **CoSpaces Edu** (ara, Delightex Edu); XCS i Bambu Studio actualitzats.
 
 - [ ] **Completar els enllaços del centre** a `Recursos/00_Index_recursos.md` (model de càmera
